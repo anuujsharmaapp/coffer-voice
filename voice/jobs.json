@@ -1,7 +1,25 @@
 {
- "note": "Test 1 (9 Nov 2026): Episode 1 opening, Hindi in Devanagari + English words in Latin (Veena's own code-mixed style).",
+ "note": "Test 3 (5 Dec 2026): a NEW free voice for the reels (Anuj 4 Dec 11:59 PM: \"create a new voice ... Share sample first\"). Svara-TTS v1 (kenpath, Apache-2.0) stock speakers - Hindi (Male), Punjabi (Male), English (Male) - reading the same short Indian-English reel lines (numbers spelled out).",
  "lines": [
-  {"id": "hook", "max_tokens": 900,
-   "text": "अगर मैं बोलूँ कि आप India से London fly कर सकते हो, सिर्फ़ twelve thousand points में? हाँ, exactly."}
+  {
+   "id": "l1",
+   "max_tokens": 700,
+   "text": "Stop paying for a credit card that gives you nothing back."
+  },
+  {
+   "id": "l2",
+   "max_tokens": 900,
+   "text": "If you spend ten thousand rupees a month, the right card can return almost three thousand rupees a year."
+  },
+  {
+   "id": "l3",
+   "max_tokens": 700,
+   "text": "Not points you forget. Real money, in the bank's own words."
+  },
+  {
+   "id": "l4",
+   "max_tokens": 700,
+   "text": "Find your card in thirty seconds, on coffer dot gold."
+  }
  ]
 }

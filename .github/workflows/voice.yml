@@ -17,12 +17,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {model: veena, speaker: kavya}
-          - {model: veena, speaker: agastya}
-          - {model: veena, speaker: maitri}
-          - {model: veena, speaker: vinaya}
           - {model: svara, speaker: "Hindi (Male)"}
-          - {model: svara, speaker: "Hindi (Female)"}
+          - {model: svara, speaker: "Punjabi (Male)"}
+          - {model: svara, speaker: "English (Male)"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
