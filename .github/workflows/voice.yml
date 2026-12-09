@@ -17,13 +17,31 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {model: svara, speaker: "English (Male)", lines: "h1,c1"}
-          - {model: svara, speaker: "English (Male)", lines: "h2,c2"}
-          - {model: svara, speaker: "English (Male)", lines: "h3,c3"}
-          - {model: svara, speaker: "English (Male)", lines: "h4,c4"}
-          - {model: svara, speaker: "English (Male)", lines: "h5,c5"}
-          - {model: svara, speaker: "English (Male)", lines: "h6,c6"}
-          - {model: svara, speaker: "English (Male)", lines: "h7,c7"}
+          - {model: maya1, speaker: "m1", lines: "t1"}
+          - {model: maya1, speaker: "m1", lines: "t2"}
+          - {model: maya1, speaker: "m1", lines: "t3"}
+          - {model: maya1, speaker: "m1", lines: "t6"}
+          - {model: maya1, speaker: "m1", lines: "t7"}
+          - {model: maya1, speaker: "m2", lines: "t1"}
+          - {model: maya1, speaker: "m2", lines: "t2"}
+          - {model: maya1, speaker: "m2", lines: "t3"}
+          - {model: maya1, speaker: "m2", lines: "t6"}
+          - {model: maya1, speaker: "m2", lines: "t7"}
+          - {model: maya1, speaker: "m3", lines: "t1"}
+          - {model: maya1, speaker: "m3", lines: "t2"}
+          - {model: maya1, speaker: "m3", lines: "t3"}
+          - {model: maya1, speaker: "m3", lines: "t6"}
+          - {model: maya1, speaker: "m3", lines: "t7"}
+          - {model: veena, speaker: "agastya", lines: "t1"}
+          - {model: veena, speaker: "agastya", lines: "t2"}
+          - {model: veena, speaker: "agastya", lines: "t3"}
+          - {model: veena, speaker: "agastya", lines: "t6"}
+          - {model: veena, speaker: "agastya", lines: "t7"}
+          - {model: veena, speaker: "vinaya", lines: "t1"}
+          - {model: veena, speaker: "vinaya", lines: "t2"}
+          - {model: veena, speaker: "vinaya", lines: "t3"}
+          - {model: veena, speaker: "vinaya", lines: "t6"}
+          - {model: veena, speaker: "vinaya", lines: "t7"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
@@ -42,7 +60,7 @@ jobs:
           HF_HUB_ENABLE_HF_TRANSFER: '1'
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
-          python -c "from huggingface_hub import snapshot_download as s; r={'veena':'maya-research/Veena','svara':'kenpath/svara-tts-v1'}['${{ matrix.model }}']; s(r, allow_patterns=['*.json','*.safetensors','*.jinja','tokenizer*']); s('hubertsiuzdak/snac_24khz')"
+          python -c "from huggingface_hub import snapshot_download as s; r={'veena':'maya-research/Veena','svara':'kenpath/svara-tts-v1','maya1':'maya-research/maya1'}['${{ matrix.model }}']; s(r, allow_patterns=['*.json','*.safetensors','*.jinja','tokenizer*']); s('hubertsiuzdak/snac_24khz')"
       - name: Speak
         run: python voice/gen.py ${{ matrix.model }} "${{ matrix.speaker }}" out "${{ matrix.lines }}"
       - uses: actions/upload-artifact@v4

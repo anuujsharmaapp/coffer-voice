@@ -3,6 +3,8 @@ usage: python voice/gen.py <model: veena|svara> <speaker> <outdir> [line ids, co
 Reads voice/jobs.json: {"lines": [{"id": ..., "text": ...}], ...}. Prompt formats follow each model's own published code:
 - Veena (maya-research/Veena, Apache-2.0): [SOH] "<spk_{speaker}> {text}" [EOH][SOA][SOS] (model card example)
 - Svara (kenpath/svara-tts-v1, Apache-2.0): [BOS][SOH][AUDIO] "{speaker}: {text}" [EOH][EOT][SOA][SOS] (svara-tts-inference encoder.py)
+- Maya1 (maya-research/maya1, Apache-2.0): [SOH][BOS] '<description="{voice in words}"> {text}' [EOT][EOH][SOA][SOS] (model card);
+  <speaker> is a key of jobs.json "voices"; the first 2048 samples are warm-up and are cut (model card).
 Audio tokens -> SNAC 24 kHz (hubertsiuzdak/snac_24khz), 7 tokens per frame with per-position offsets 128266 + k*4096."""
 import json, os, sys, time
 import numpy as np, soundfile as sf, torch
@@ -12,11 +14,15 @@ from snac import SNAC
 SOS, EOS_SPEECH, SOH, EOH, SOA, EOA = 128257, 128258, 128259, 128260, 128261, 128262
 BOS, EOT, AUDIO = 128000, 128009, 156939
 BASE = 128266
-REPO = {'veena': 'maya-research/Veena', 'svara': 'kenpath/svara-tts-v1'}
+REPO = {'veena': 'maya-research/Veena', 'svara': 'kenpath/svara-tts-v1', 'maya1': 'maya-research/maya1'}
 SAMPLING = {'veena': dict(temperature=0.4, top_p=0.9, repetition_penalty=1.05),
-            'svara': dict(temperature=0.6, top_p=0.95, repetition_penalty=1.1)}
+            'svara': dict(temperature=0.6, top_p=0.95, repetition_penalty=1.1),
+            'maya1': dict(temperature=0.4, top_p=0.9, repetition_penalty=1.1, min_new_tokens=28)}
 
-def prompt_ids(tok, model, speaker, text):
+def prompt_ids(tok, model, speaker, text, voices=None):
+    if model == 'maya1':
+        desc = (voices or {}).get(speaker, speaker)
+        return [SOH, BOS, *tok.encode(f'<description="{desc}"> {text}', add_special_tokens=False), EOT, EOH, SOA, SOS]
     if model == 'veena':
         return [SOH, *tok.encode(f'<spk_{speaker}> {text}', add_special_tokens=False), EOH, SOA, SOS]
     return [BOS, SOH, AUDIO, *tok.encode(f'{speaker}: {text}', add_special_tokens=False), EOH, EOT, SOA, SOS]
@@ -48,7 +54,7 @@ def main():
     print(f'loaded in {time.time() - t0:.0f}s', flush=True)
     report = []
     for line in jobs['lines']:
-        ids = prompt_ids(tok, model_name, speaker, line['text'])
+        ids = prompt_ids(tok, model_name, speaker, line['text'], jobs.get('voices'))
         x = torch.tensor([ids])
         t1 = time.time()
         with torch.no_grad():
@@ -57,6 +63,7 @@ def main():
         gen = y[0][len(ids):].tolist()
         dt = time.time() - t1
         audio = decode(snac, gen)
+        if audio is not None and model_name == 'maya1': audio = audio[2048:]
         slug = speaker.replace(' ', '').replace('(', '_').replace(')', '').lower()
         fn = f"{out}/{model_name}_{slug}_{line['id']}.wav"
         if audio is not None: sf.write(fn, audio, 24000)

@@ -1,75 +1,45 @@
 {
- "note": "Test 4 (9 Dec 2026): voice C (Svara English (Male)) again, with Svara's own end-of-line style tags - Anuj 8 Dec 6:33 PM: \"Voice c is good but it is still not emotional ... no emphasise no annotations no enunciations\"; 9 Dec 8:10 PM: \"Is there none which is free and your own that you can use ? Or maybe use and open GitHub respositofy for voices ?\". Lines = Thursday 10 Dec reel (District dinner offer), each ending <happy> (h, feeling) and <clear> (c, crisp words). One job per line, all at once.",
+ "note": "Test 5 (9 Dec 2026, 9 PM): a heavier, deeper, emotional voice. Anuj 9 Dec 8:41 PM on voice C takes A/B: \"None\"; 8:42 PM: \"The voice should be heavy should have depth and should be emotional and connecting\". Earlier (8 Dec 6:33 PM): \"Voice c is good but it is still not emotional ... no emphasise no annotations no enunciations\". Rules: English only, North Indian accent a must, never clone anyone, Kokoro out. Tried here: Maya1 (voice described in words, 3 descriptions) and Veena's two male speakers, on 5 of Thursday's 7 lines; one job per line.",
+ "voices": {
+  "m1": "Male voice in his 40s with a North Indian accent. Deep heavy baritone, low pitch, rich warm timbre, emotional and heartfelt tone at medium intensity, slow storytelling pacing.",
+  "m2": "Realistic male voice in the 30s age with Indian accent. Low pitch, deep resonant voice, warm and connecting, sincere emotional tone, calm conversational pacing, clear diction.",
+  "m3": "Mature male narrator in his 50s with an Indian accent, very deep and heavy voice, warm gravelly timbre, emotional and caring tone like a trusted elder brother, slow pacing with pauses."
+ },
  "lines": [
   {
-   "id": "h1",
-   "max_tokens": 1078,
-   "text": "One thousand rupees off one dinner bill. Only if you pay with the right card. <happy>"
+   "id": "t1",
+   "text": "One thousand rupees off one dinner bill. Only if you pay with the right card.",
+   "max_tokens": 1232
   },
   {
-   "id": "c1",
-   "max_tokens": 1078,
-   "text": "One thousand rupees off one dinner bill. Only if you pay with the right card. <clear>"
+   "id": "t2",
+   "text": "Pay on the District app with a RuPay credit card. Fifteen percent off, up to one thousand.",
+   "max_tokens": 1440
   },
   {
-   "id": "h2",
-   "max_tokens": 1260,
-   "text": "Pay on the District app with a RuPay credit card. Fifteen percent off, up to one thousand. <happy>"
+   "id": "t3",
+   "text": "Kotak Cashback Plus? Also fifteen percent. But it stops at seven hundred and fifty. Once a month.",
+   "max_tokens": 1552
   },
   {
-   "id": "c2",
-   "max_tokens": 1260,
-   "text": "Pay on the District app with a RuPay credit card. Fifteen percent off, up to one thousand. <clear>"
+   "id": "t4",
+   "text": "RBL? Capped at five hundred. And the bill must cross four thousand. Once, this December only.",
+   "max_tokens": 1488
   },
   {
-   "id": "h3",
-   "max_tokens": 1358,
-   "text": "Kotak Cashback Plus? Also fifteen percent. But it stops at seven hundred and fifty. Once a month. <happy>"
+   "id": "t5",
+   "text": "A seven thousand rupee dinner? One thousand off. Seven hundred and fifty. Or five hundred.",
+   "max_tokens": 1440
   },
   {
-   "id": "c3",
-   "max_tokens": 1358,
-   "text": "Kotak Cashback Plus? Also fifteen percent. But it stops at seven hundred and fifty. Once a month. <clear>"
+   "id": "t6",
+   "text": "Every card offer, in the bank's own words, is on coffer dot gold.",
+   "max_tokens": 1040
   },
   {
-   "id": "h4",
-   "max_tokens": 1302,
-   "text": "RBL? Capped at five hundred. And the bill must cross four thousand. Once, this December only. <happy>"
-  },
-  {
-   "id": "c4",
-   "max_tokens": 1302,
-   "text": "RBL? Capped at five hundred. And the bill must cross four thousand. Once, this December only. <clear>"
-  },
-  {
-   "id": "h5",
-   "max_tokens": 1260,
-   "text": "A seven thousand rupee dinner? One thousand off. Seven hundred and fifty. Or five hundred. <happy>"
-  },
-  {
-   "id": "c5",
-   "max_tokens": 1260,
-   "text": "A seven thousand rupee dinner? One thousand off. Seven hundred and fifty. Or five hundred. <clear>"
-  },
-  {
-   "id": "h6",
-   "max_tokens": 910,
-   "text": "Every card offer, in the bank's own words, is on coffer dot gold. <happy>"
-  },
-  {
-   "id": "c6",
-   "max_tokens": 910,
-   "text": "Every card offer, in the bank's own words, is on coffer dot gold. <clear>"
-  },
-  {
-   "id": "h7",
-   "max_tokens": 900,
-   "text": "Send this to the friend who always picks the restaurant. <happy>"
-  },
-  {
-   "id": "c7",
-   "max_tokens": 900,
-   "text": "Send this to the friend who always picks the restaurant. <clear>"
+   "id": "t7",
+   "text": "Send this to the friend who always picks the restaurant.",
+   "max_tokens": 900
   }
  ]
 }
