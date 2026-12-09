@@ -1,86 +1,20 @@
 {
- "note": "Test 9 (10 Dec 2026, 12:25 AM): the final voice (Test 8 f3: round 2's voice 3 + persuasive, stressing key words, a few emotion tags, seed 20261210) on two more reels for Anuj's sample reels - Fri 11 Dec Lenovo Axis (L1-L7) and Sun 13 Dec interest 42% (I1-I8). Words and figures are the stories' own; only punctuation and tags added.",
+ "note": "Test 9b (10 Dec 2026, 12:50 AM): Thursday's line 4 again without the <disappointed> tag - in the rendered reel the speech checker heard \"ill capped at 500\": the bank's name must be heard. Final voice settings (f3), three seeds.",
  "voices": {
-  "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers."
+  "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
+  "f3b": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
+  "f3c": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers."
  },
  "seeds": {
-  "f3": 20261210
+  "f3": 20261210,
+  "f3b": 20261211,
+  "f3c": 20261212
  },
  "lines": [
   {
-   "id": "L1",
-   "text": "<excited> Five thousand rupees off... a new laptop! Even with an Axis debit card.",
-   "max_tokens": 1215
-  },
-  {
-   "id": "L2",
-   "text": "Axis's own terms: credit and debit cards, on Lenovo's online store.",
-   "max_tokens": 1005
-  },
-  {
-   "id": "L3",
-   "text": "Open Axis's Lenovo link, add the laptop, use the code... before you pay.",
-   "max_tokens": 1080
-  },
-  {
-   "id": "L4",
-   "text": "The catch: Legion, Yoga and ThinkPad models... may not get it. And not on a RuPay credit card through UPI.",
-   "max_tokens": 1590
-  },
-  {
-   "id": "L5",
-   "text": "The last day... is the thirty first of December!",
-   "max_tokens": 900
-  },
-  {
-   "id": "L6",
-   "text": "Every card offer, in the bank's own words, is on coffer dot gold.",
-   "max_tokens": 975
-  },
-  {
-   "id": "L7",
-   "text": "Send this to the friend buying a laptop this month! <chuckle>",
-   "max_tokens": 915
-  },
-  {
-   "id": "I1",
-   "text": "Forty two percent... a year. Two starter credit products are moving to it.",
-   "max_tokens": 1110
-  },
-  {
-   "id": "I2",
-   "text": "YES Bank's credit line on UPI was three percent a month. From the fourteenth December bill... three point five.",
-   "max_tokens": 1665
-  },
-  {
-   "id": "I3",
-   "text": "And EMI now needs a bill above five thousand. It was one thousand.",
-   "max_tokens": 990
-  },
-  {
-   "id": "I4",
-   "text": "DCB novio card: the same forty two percent from first January. <sigh> And its fuel surcharge waiver ends.",
-   "max_tokens": 1575
-  },
-  {
-   "id": "I5",
-   "text": "Close it within two years? Five hundred and ninety nine rupees.",
-   "max_tokens": 945
-  },
-  {
-   "id": "I6",
-   "text": "The fix: pay the full bill. Carry a balance, and DCB charges interest... from the day you swiped.",
+   "id": "k4",
+   "text": "RBL... capped at five hundred! And the bill must cross four thousand. Once... this December only.",
    "max_tokens": 1455
-  },
-  {
-   "id": "I7",
-   "text": "Every change, before it hits your bill, is on coffer dot gold.",
-   "max_tokens": 930
-  },
-  {
-   "id": "I8",
-   "text": "Send this to the friend who pays only the minimum.",
-   "max_tokens": 900
   }
  ]
 }
