@@ -1,90 +1,84 @@
 {
- "note": "Test 7 (9 Dec 2026, 9:20 PM): voice 3 only - Anuj 9:04 PM: \"It was the third only let's just work on that more and more\" (his 9:02 PM wish: faster, clearer, more emotion, crisp, dominating, fascinating). Round 2 (Test 6 d3) was faster and more emotional but lighter (median pitch 107-125 Hz vs round 1's 97-99) and line 4's \"Capped\" was unclear. Round 3: the same voice asked for very low pitch and a heavy bass voice again, two seeds (r3a, r3b) on the plain lines, and r3a again with a few of Maya1's own emotion tags (e lines: excited, sigh, disappointed, chuckle). Test 7b (9:45 PM): line 2's \"RuPay\" came back as \"Rupe\" - the same voice and tagged line 2 again with four more seeds, to keep the take whose RuPay is clear.",
+ "note": "Test 8 (9 Dec 2026, 11:15 PM): the final voice. Anuj 11:09 PM: \"Voice 3 faster and crisper is great just add some emotion and convincing with emphasis rest is all good / Send me one last sample with this\". Round 2's voice kept (Test 6 d3 description, seed 20261210); emphasis by punctuation only (pauses before the payoff, exclamations) - the words and figures are the reel's own; f1 = round 2's description + persuasive, stressing key words; f2 = round 2's description + Maya1 emotion tags; f3 = both.",
  "voices": {
-  "r3a": "Mature male narrator in his 50s with an Indian accent. Very low pitch, very deep, heavy and powerful bass voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing.",
-  "r3b": "Mature male narrator in his 50s with an Indian accent. Very low pitch, very deep, heavy and powerful bass voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing.",
-  "r3a1": "Mature male narrator in his 50s with an Indian accent. Very low pitch, very deep, heavy and powerful bass voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing.",
-  "r3a2": "Mature male narrator in his 50s with an Indian accent. Very low pitch, very deep, heavy and powerful bass voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing.",
-  "r3a3": "Mature male narrator in his 50s with an Indian accent. Very low pitch, very deep, heavy and powerful bass voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing.",
-  "r3a4": "Mature male narrator in his 50s with an Indian accent. Very low pitch, very deep, heavy and powerful bass voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing."
+  "f1": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
+  "f2": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing.",
+  "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers."
  },
  "seeds": {
-  "r3a": 5310,
-  "r3b": 5320,
-  "r3a1": 5311,
-  "r3a2": 5312,
-  "r3a3": 5313,
-  "r3a4": 5314
+  "f1": 20261210,
+  "f2": 20261210,
+  "f3": 20261210
  },
  "lines": [
   {
-   "id": "t1",
-   "text": "One thousand rupees off one dinner bill. Only if you pay with the right card.",
-   "max_tokens": 1078
+   "id": "p1",
+   "text": "One thousand rupees off... one dinner bill! Only if you pay with the right card.",
+   "max_tokens": 1120
   },
   {
-   "id": "t2",
-   "text": "Pay on the District app with a RuPay credit card. Fifteen percent off, up to one thousand.",
-   "max_tokens": 1260
-  },
-  {
-   "id": "t3",
-   "text": "Kotak Cashback Plus? Also fifteen percent. But it stops at seven hundred and fifty. Once a month.",
-   "max_tokens": 1358
-  },
-  {
-   "id": "t4",
-   "text": "RBL? Capped at five hundred. And the bill must cross four thousand. Once, this December only.",
+   "id": "p2",
+   "text": "Pay on the District app, with a RuPay credit card. Fifteen percent off... up to one thousand!",
    "max_tokens": 1302
   },
   {
-   "id": "t5",
-   "text": "A seven thousand rupee dinner? One thousand off. Seven hundred and fifty. Or five hundred.",
-   "max_tokens": 1260
+   "id": "p3",
+   "text": "Kotak Cashback Plus? Also fifteen percent. But it stops... at seven hundred and fifty. Once a month.",
+   "max_tokens": 1400
   },
   {
-   "id": "t6",
+   "id": "p4",
+   "text": "RBL? Capped at five hundred! And the bill must cross four thousand. Once... this December only.",
+   "max_tokens": 1330
+  },
+  {
+   "id": "p5",
+   "text": "A seven thousand rupee dinner? One thousand off. Seven hundred and fifty. Or... five hundred.",
+   "max_tokens": 1302
+  },
+  {
+   "id": "p6",
    "text": "Every card offer, in the bank's own words, is on coffer dot gold.",
    "max_tokens": 910
   },
   {
-   "id": "t7",
-   "text": "Send this to the friend who always picks the restaurant.",
+   "id": "p7",
+   "text": "Send this to the friend who always picks the restaurant!",
    "max_tokens": 800
   },
   {
-   "id": "e1",
-   "text": "<excited> One thousand rupees off one dinner bill. Only if you pay with the right card.",
-   "max_tokens": 1305
-  },
-  {
-   "id": "e2",
-   "text": "Pay on the District app with a RuPay credit card. Fifteen percent off, up to one thousand.",
+   "id": "g1",
+   "text": "<excited> One thousand rupees off... one dinner bill! Only if you pay with the right card.",
    "max_tokens": 1350
   },
   {
-   "id": "e3",
-   "text": "Kotak Cashback Plus? Also fifteen percent. <sigh> But it stops at seven hundred and fifty. Once a month.",
-   "max_tokens": 1560
+   "id": "g2",
+   "text": "Pay on the District app, with a RuPay credit card. Fifteen percent off... up to one thousand!",
+   "max_tokens": 1395
   },
   {
-   "id": "e4",
-   "text": "RBL? <disappointed> Capped at five hundred. And the bill must cross four thousand. Once, this December only.",
-   "max_tokens": 1620
+   "id": "g3",
+   "text": "Kotak Cashback Plus? Also fifteen percent. <sigh> But it stops... at seven hundred and fifty. Once a month.",
+   "max_tokens": 1605
   },
   {
-   "id": "e5",
-   "text": "A seven thousand rupee dinner? One thousand off. Seven hundred and fifty. Or five hundred.",
-   "max_tokens": 1350
+   "id": "g4",
+   "text": "RBL? <disappointed> Capped at five hundred! And the bill must cross four thousand. Once... this December only.",
+   "max_tokens": 1650
   },
   {
-   "id": "e6",
+   "id": "g5",
+   "text": "A seven thousand rupee dinner? One thousand off. Seven hundred and fifty. Or... five hundred.",
+   "max_tokens": 1395
+  },
+  {
+   "id": "g6",
    "text": "Every card offer, in the bank's own words, is on coffer dot gold.",
    "max_tokens": 975
   },
   {
-   "id": "e7",
-   "text": "Send this to the friend who always picks the restaurant. <chuckle>",
+   "id": "g7",
+   "text": "Send this to the friend who always picks the restaurant! <chuckle>",
    "max_tokens": 990
   }
  ]

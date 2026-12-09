@@ -17,10 +17,27 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {model: maya1, speaker: "r3a1", lines: "e2"}
-          - {model: maya1, speaker: "r3a2", lines: "e2"}
-          - {model: maya1, speaker: "r3a3", lines: "e2"}
-          - {model: maya1, speaker: "r3a4", lines: "e2"}
+          - {model: maya1, speaker: "f1", lines: "p1"}
+          - {model: maya1, speaker: "f1", lines: "p2"}
+          - {model: maya1, speaker: "f1", lines: "p3"}
+          - {model: maya1, speaker: "f1", lines: "p4"}
+          - {model: maya1, speaker: "f1", lines: "p5"}
+          - {model: maya1, speaker: "f1", lines: "p6"}
+          - {model: maya1, speaker: "f1", lines: "p7"}
+          - {model: maya1, speaker: "f2", lines: "g1"}
+          - {model: maya1, speaker: "f2", lines: "g2"}
+          - {model: maya1, speaker: "f2", lines: "g3"}
+          - {model: maya1, speaker: "f2", lines: "g4"}
+          - {model: maya1, speaker: "f2", lines: "g5"}
+          - {model: maya1, speaker: "f2", lines: "g6"}
+          - {model: maya1, speaker: "f2", lines: "g7"}
+          - {model: maya1, speaker: "f3", lines: "g1"}
+          - {model: maya1, speaker: "f3", lines: "g2"}
+          - {model: maya1, speaker: "f3", lines: "g3"}
+          - {model: maya1, speaker: "f3", lines: "g4"}
+          - {model: maya1, speaker: "f3", lines: "g5"}
+          - {model: maya1, speaker: "f3", lines: "g6"}
+          - {model: maya1, speaker: "f3", lines: "g7"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
