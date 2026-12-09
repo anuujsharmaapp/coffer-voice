@@ -1,5 +1,5 @@
 """Generate test voice clips with open Indian TTS models on a GitHub runner (CPU).
-usage: python voice/gen.py <model: veena|svara> <speaker> <outdir>
+usage: python voice/gen.py <model: veena|svara> <speaker> <outdir> [line ids, comma-separated]
 Reads voice/jobs.json: {"lines": [{"id": ..., "text": ...}], ...}. Prompt formats follow each model's own published code:
 - Veena (maya-research/Veena, Apache-2.0): [SOH] "<spk_{speaker}> {text}" [EOH][SOA][SOS] (model card example)
 - Svara (kenpath/svara-tts-v1, Apache-2.0): [BOS][SOH][AUDIO] "{speaker}: {text}" [EOH][EOT][SOA][SOS] (svara-tts-inference encoder.py)
@@ -38,6 +38,9 @@ def main():
     os.makedirs(out, exist_ok=True)
     torch.set_num_threads(os.cpu_count() or 4)
     jobs = json.load(open('voice/jobs.json'))
+    only = set(sys.argv[4].split(',')) if len(sys.argv) > 4 and sys.argv[4] else None
+    if only:
+        jobs['lines'] = [ln for ln in jobs['lines'] if ln['id'] in only]
     t0 = time.time()
     tok = AutoTokenizer.from_pretrained(REPO[model_name])
     lm = AutoModelForCausalLM.from_pretrained(REPO[model_name], torch_dtype=torch.bfloat16, low_cpu_mem_usage=True).eval()
@@ -60,7 +63,8 @@ def main():
         r = {'file': os.path.basename(fn), 'tokens': len(gen), 'secs': round(dt, 1), 'tok_per_s': round(len(gen) / max(dt, 1e-6), 2),
              'audio_s': round(len(audio) / 24000, 2) if audio is not None else 0, 'ended': bool(gen and gen[-1] in (EOS_SPEECH, EOA))}
         report.append(r); print(json.dumps(r), flush=True)
-    json.dump(report, open(f'{out}/{model_name}_{speaker.replace(" ", "").lower()}_report.json', 'w'), indent=1)
+    tag = ('_' + '-'.join(sorted(only))) if only else ''
+    json.dump(report, open(f'{out}/{model_name}_{speaker.replace(" ", "").lower()}{tag}_report.json', 'w'), indent=1)
 
 if __name__ == '__main__':
     main()

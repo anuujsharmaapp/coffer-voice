@@ -17,9 +17,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {model: svara, speaker: "Hindi (Male)"}
-          - {model: svara, speaker: "Punjabi (Male)"}
-          - {model: svara, speaker: "English (Male)"}
+          - {model: svara, speaker: "English (Male)", lines: "h1,c1"}
+          - {model: svara, speaker: "English (Male)", lines: "h2,c2"}
+          - {model: svara, speaker: "English (Male)", lines: "h3,c3"}
+          - {model: svara, speaker: "English (Male)", lines: "h4,c4"}
+          - {model: svara, speaker: "English (Male)", lines: "h5,c5"}
+          - {model: svara, speaker: "English (Male)", lines: "h6,c6"}
+          - {model: svara, speaker: "English (Male)", lines: "h7,c7"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
@@ -36,10 +40,11 @@ jobs:
       - name: Download model
         env:
           HF_HUB_ENABLE_HF_TRANSFER: '1'
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           python -c "from huggingface_hub import snapshot_download as s; r={'veena':'maya-research/Veena','svara':'kenpath/svara-tts-v1'}['${{ matrix.model }}']; s(r, allow_patterns=['*.json','*.safetensors','*.jinja','tokenizer*']); s('hubertsiuzdak/snac_24khz')"
       - name: Speak
-        run: python voice/gen.py ${{ matrix.model }} "${{ matrix.speaker }}" out
+        run: python voice/gen.py ${{ matrix.model }} "${{ matrix.speaker }}" out "${{ matrix.lines }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -1,25 +1,75 @@
 {
- "note": "Test 3 (5 Dec 2026): a NEW free voice for the reels (Anuj 4 Dec 11:59 PM: \"create a new voice ... Share sample first\"). Svara-TTS v1 (kenpath, Apache-2.0) stock speakers - Hindi (Male), Punjabi (Male), English (Male) - reading the same short Indian-English reel lines (numbers spelled out).",
+ "note": "Test 4 (9 Dec 2026): voice C (Svara English (Male)) again, with Svara's own end-of-line style tags - Anuj 8 Dec 6:33 PM: \"Voice c is good but it is still not emotional ... no emphasise no annotations no enunciations\"; 9 Dec 8:10 PM: \"Is there none which is free and your own that you can use ? Or maybe use and open GitHub respositofy for voices ?\". Lines = Thursday 10 Dec reel (District dinner offer), each ending <happy> (h, feeling) and <clear> (c, crisp words). One job per line, all at once.",
  "lines": [
   {
-   "id": "l1",
-   "max_tokens": 700,
-   "text": "Stop paying for a credit card that gives you nothing back."
+   "id": "h1",
+   "max_tokens": 1078,
+   "text": "One thousand rupees off one dinner bill. Only if you pay with the right card. <happy>"
   },
   {
-   "id": "l2",
+   "id": "c1",
+   "max_tokens": 1078,
+   "text": "One thousand rupees off one dinner bill. Only if you pay with the right card. <clear>"
+  },
+  {
+   "id": "h2",
+   "max_tokens": 1260,
+   "text": "Pay on the District app with a RuPay credit card. Fifteen percent off, up to one thousand. <happy>"
+  },
+  {
+   "id": "c2",
+   "max_tokens": 1260,
+   "text": "Pay on the District app with a RuPay credit card. Fifteen percent off, up to one thousand. <clear>"
+  },
+  {
+   "id": "h3",
+   "max_tokens": 1358,
+   "text": "Kotak Cashback Plus? Also fifteen percent. But it stops at seven hundred and fifty. Once a month. <happy>"
+  },
+  {
+   "id": "c3",
+   "max_tokens": 1358,
+   "text": "Kotak Cashback Plus? Also fifteen percent. But it stops at seven hundred and fifty. Once a month. <clear>"
+  },
+  {
+   "id": "h4",
+   "max_tokens": 1302,
+   "text": "RBL? Capped at five hundred. And the bill must cross four thousand. Once, this December only. <happy>"
+  },
+  {
+   "id": "c4",
+   "max_tokens": 1302,
+   "text": "RBL? Capped at five hundred. And the bill must cross four thousand. Once, this December only. <clear>"
+  },
+  {
+   "id": "h5",
+   "max_tokens": 1260,
+   "text": "A seven thousand rupee dinner? One thousand off. Seven hundred and fifty. Or five hundred. <happy>"
+  },
+  {
+   "id": "c5",
+   "max_tokens": 1260,
+   "text": "A seven thousand rupee dinner? One thousand off. Seven hundred and fifty. Or five hundred. <clear>"
+  },
+  {
+   "id": "h6",
+   "max_tokens": 910,
+   "text": "Every card offer, in the bank's own words, is on coffer dot gold. <happy>"
+  },
+  {
+   "id": "c6",
+   "max_tokens": 910,
+   "text": "Every card offer, in the bank's own words, is on coffer dot gold. <clear>"
+  },
+  {
+   "id": "h7",
    "max_tokens": 900,
-   "text": "If you spend ten thousand rupees a month, the right card can return almost three thousand rupees a year."
+   "text": "Send this to the friend who always picks the restaurant. <happy>"
   },
   {
-   "id": "l3",
-   "max_tokens": 700,
-   "text": "Not points you forget. Real money, in the bank's own words."
-  },
-  {
-   "id": "l4",
-   "max_tokens": 700,
-   "text": "Find your card in thirty seconds, on coffer dot gold."
+   "id": "c7",
+   "max_tokens": 900,
+   "text": "Send this to the friend who always picks the restaurant. <clear>"
   }
  ]
 }
