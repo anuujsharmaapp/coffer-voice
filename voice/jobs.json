@@ -1,12 +1,20 @@
 {
- "note": "Test 7 (9 Dec 2026, 9:20 PM): voice 3 only - Anuj 9:04 PM: \"It was the third only let's just work on that more and more\" (his 9:02 PM wish: faster, clearer, more emotion, crisp, dominating, fascinating). Round 2 (Test 6 d3) was faster and more emotional but lighter (median pitch 107-125 Hz vs round 1's 97-99) and line 4's \"Capped\" was unclear. Round 3: the same voice asked for very low pitch and a heavy bass voice again, two seeds (r3a, r3b) on the plain lines, and r3a again with a few of Maya1's own emotion tags (e lines: excited, sigh, disappointed, chuckle).",
+ "note": "Test 7 (9 Dec 2026, 9:20 PM): voice 3 only - Anuj 9:04 PM: \"It was the third only let's just work on that more and more\" (his 9:02 PM wish: faster, clearer, more emotion, crisp, dominating, fascinating). Round 2 (Test 6 d3) was faster and more emotional but lighter (median pitch 107-125 Hz vs round 1's 97-99) and line 4's \"Capped\" was unclear. Round 3: the same voice asked for very low pitch and a heavy bass voice again, two seeds (r3a, r3b) on the plain lines, and r3a again with a few of Maya1's own emotion tags (e lines: excited, sigh, disappointed, chuckle). Test 7b (9:45 PM): line 2's \"RuPay\" came back as \"Rupe\" - the same voice and tagged line 2 again with four more seeds, to keep the take whose RuPay is clear.",
  "voices": {
   "r3a": "Mature male narrator in his 50s with an Indian accent. Very low pitch, very deep, heavy and powerful bass voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing.",
-  "r3b": "Mature male narrator in his 50s with an Indian accent. Very low pitch, very deep, heavy and powerful bass voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing."
+  "r3b": "Mature male narrator in his 50s with an Indian accent. Very low pitch, very deep, heavy and powerful bass voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing.",
+  "r3a1": "Mature male narrator in his 50s with an Indian accent. Very low pitch, very deep, heavy and powerful bass voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing.",
+  "r3a2": "Mature male narrator in his 50s with an Indian accent. Very low pitch, very deep, heavy and powerful bass voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing.",
+  "r3a3": "Mature male narrator in his 50s with an Indian accent. Very low pitch, very deep, heavy and powerful bass voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing.",
+  "r3a4": "Mature male narrator in his 50s with an Indian accent. Very low pitch, very deep, heavy and powerful bass voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing."
  },
  "seeds": {
   "r3a": 5310,
-  "r3b": 5320
+  "r3b": 5320,
+  "r3a1": 5311,
+  "r3a2": 5312,
+  "r3a3": 5313,
+  "r3a4": 5314
  },
  "lines": [
   {
