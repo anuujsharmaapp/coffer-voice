@@ -56,6 +56,8 @@ def main():
     for line in jobs['lines']:
         ids = prompt_ids(tok, model_name, speaker, line['text'], jobs.get('voices'))
         x = torch.tensor([ids])
+        seed = (jobs.get('seeds') or {}).get(speaker)
+        if seed is not None: torch.manual_seed(int(seed))  # same seed for every line of a voice: steadier voice across lines
         t1 = time.time()
         with torch.no_grad():
             y = lm.generate(x, attention_mask=torch.ones_like(x), max_new_tokens=int(line.get('max_tokens', 900)), do_sample=True,

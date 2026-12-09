@@ -17,31 +17,20 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {model: maya1, speaker: "m1", lines: "t1"}
-          - {model: maya1, speaker: "m1", lines: "t2"}
-          - {model: maya1, speaker: "m1", lines: "t3"}
-          - {model: maya1, speaker: "m1", lines: "t6"}
-          - {model: maya1, speaker: "m1", lines: "t7"}
-          - {model: maya1, speaker: "m2", lines: "t1"}
-          - {model: maya1, speaker: "m2", lines: "t2"}
-          - {model: maya1, speaker: "m2", lines: "t3"}
-          - {model: maya1, speaker: "m2", lines: "t6"}
-          - {model: maya1, speaker: "m2", lines: "t7"}
-          - {model: maya1, speaker: "m3", lines: "t1"}
-          - {model: maya1, speaker: "m3", lines: "t2"}
-          - {model: maya1, speaker: "m3", lines: "t3"}
-          - {model: maya1, speaker: "m3", lines: "t6"}
-          - {model: maya1, speaker: "m3", lines: "t7"}
-          - {model: veena, speaker: "agastya", lines: "t1"}
-          - {model: veena, speaker: "agastya", lines: "t2"}
-          - {model: veena, speaker: "agastya", lines: "t3"}
-          - {model: veena, speaker: "agastya", lines: "t6"}
-          - {model: veena, speaker: "agastya", lines: "t7"}
-          - {model: veena, speaker: "vinaya", lines: "t1"}
-          - {model: veena, speaker: "vinaya", lines: "t2"}
-          - {model: veena, speaker: "vinaya", lines: "t3"}
-          - {model: veena, speaker: "vinaya", lines: "t6"}
-          - {model: veena, speaker: "vinaya", lines: "t7"}
+          - {model: maya1, speaker: "d2", lines: "t1"}
+          - {model: maya1, speaker: "d2", lines: "t2"}
+          - {model: maya1, speaker: "d2", lines: "t3"}
+          - {model: maya1, speaker: "d2", lines: "t4"}
+          - {model: maya1, speaker: "d2", lines: "t5"}
+          - {model: maya1, speaker: "d2", lines: "t6"}
+          - {model: maya1, speaker: "d2", lines: "t7"}
+          - {model: maya1, speaker: "d3", lines: "t1"}
+          - {model: maya1, speaker: "d3", lines: "t2"}
+          - {model: maya1, speaker: "d3", lines: "t3"}
+          - {model: maya1, speaker: "d3", lines: "t4"}
+          - {model: maya1, speaker: "d3", lines: "t5"}
+          - {model: maya1, speaker: "d3", lines: "t6"}
+          - {model: maya1, speaker: "d3", lines: "t7"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space

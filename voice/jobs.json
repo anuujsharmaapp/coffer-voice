@@ -1,45 +1,48 @@
 {
- "note": "Test 5 (9 Dec 2026, 9 PM): a heavier, deeper, emotional voice. Anuj 9 Dec 8:41 PM on voice C takes A/B: \"None\"; 8:42 PM: \"The voice should be heavy should have depth and should be emotional and connecting\". Earlier (8 Dec 6:33 PM): \"Voice c is good but it is still not emotional ... no emphasise no annotations no enunciations\". Rules: English only, North Indian accent a must, never clone anyone, Kokoro out. Tried here: Maya1 (voice described in words, 3 descriptions) and Veena's two male speakers, on 5 of Thursday's 7 lines; one job per line.",
+ "note": "Test 6 (9 Dec 2026, 9:05 PM): Anuj 9:02 PM on Test 5's three deep voices: \"4 is better make it faster and more clearer with more emotion and crisp voice dominating and fascinating\". Only 3 were sent, so \"4\" is Deep voice 2 (the 4th clip sent that evening) or Deep voice 3 (3 sits next to 4 on the keyboard): both remade, all 7 lines, faster, crisper, more emotion, commanding; one seed per voice for a steadier voice across lines.",
  "voices": {
-  "m1": "Male voice in his 40s with a North Indian accent. Deep heavy baritone, low pitch, rich warm timbre, emotional and heartfelt tone at medium intensity, slow storytelling pacing.",
-  "m2": "Realistic male voice in the 30s age with Indian accent. Low pitch, deep resonant voice, warm and connecting, sincere emotional tone, calm conversational pacing, clear diction.",
-  "m3": "Mature male narrator in his 50s with an Indian accent, very deep and heavy voice, warm gravelly timbre, emotional and caring tone like a trusted elder brother, slow pacing with pauses."
+  "d2": "Realistic male voice in the 30s age with Indian accent. Low pitch, deep resonant powerful voice, commanding and dramatic tone at high intensity, crisp clear diction, fast energetic pacing.",
+  "d3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing."
+ },
+ "seeds": {
+  "d2": 20261209,
+  "d3": 20261210
  },
  "lines": [
   {
    "id": "t1",
    "text": "One thousand rupees off one dinner bill. Only if you pay with the right card.",
-   "max_tokens": 1232
+   "max_tokens": 1078
   },
   {
    "id": "t2",
    "text": "Pay on the District app with a RuPay credit card. Fifteen percent off, up to one thousand.",
-   "max_tokens": 1440
+   "max_tokens": 1260
   },
   {
    "id": "t3",
    "text": "Kotak Cashback Plus? Also fifteen percent. But it stops at seven hundred and fifty. Once a month.",
-   "max_tokens": 1552
+   "max_tokens": 1358
   },
   {
    "id": "t4",
    "text": "RBL? Capped at five hundred. And the bill must cross four thousand. Once, this December only.",
-   "max_tokens": 1488
+   "max_tokens": 1302
   },
   {
    "id": "t5",
    "text": "A seven thousand rupee dinner? One thousand off. Seven hundred and fifty. Or five hundred.",
-   "max_tokens": 1440
+   "max_tokens": 1260
   },
   {
    "id": "t6",
    "text": "Every card offer, in the bank's own words, is on coffer dot gold.",
-   "max_tokens": 1040
+   "max_tokens": 910
   },
   {
    "id": "t7",
    "text": "Send this to the friend who always picks the restaurant.",
-   "max_tokens": 900
+   "max_tokens": 800
   }
  ]
 }
