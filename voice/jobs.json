@@ -1,5 +1,5 @@
 {
-  "note": "Test 18c (11 Dec 2026, ~1:20 AM IST): voice D retake of the Blinkit hook - 'one Blink-it order' was still heard as 'blanket' by both models in Test 18b, so the line now says 'one order on Blinkit' (Blinkit at a phrase end reads right, as in R12c and Test 19). Three seeds: k1, k1s, k1t (20261215).",
+  "note": "Test 18c (11 Dec 2026, ~1:20 AM IST; R11c3 added 1:17 AM): voice D retakes - R12a3 'one order on Blinkit' (Test 18b 'one Blink-it order' was still 'blanket' in both models) in k1/k1s/k1t; R11c3 = R11c's words again in k1s/k1t (Test 18 k1: base.en heard 'coffer.gond'). k1t = k1's description, seed 20261215.",
   "voices": {
     "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
     "f3d": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
@@ -44,6 +44,11 @@
     {
       "id": "R12a3",
       "text": "<excited> You can get... seven hundred and fifty rupees off... one order on Blinkit! If you pay with an RBL credit card this December. But RBL's terms say the order has to be... five thousand nine hundred and ninety nine or more.",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R11c3",
+      "text": "And the last day? The thirty first of December! Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who's buying a laptop this month!",
       "max_tokens": 2600
     }
   ],

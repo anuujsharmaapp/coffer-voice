@@ -20,6 +20,8 @@ jobs:
           - {model: maya1, speaker: "k1", lines: "R12a3"}
           - {model: maya1, speaker: "k1s", lines: "R12a3"}
           - {model: maya1, speaker: "k1t", lines: "R12a3"}
+          - {model: maya1, speaker: "k1s", lines: "R11c3"}
+          - {model: maya1, speaker: "k1t", lines: "R11c3"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
