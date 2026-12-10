@@ -1,14 +1,16 @@
 {
- "note": "Test 10 (10 Dec 2026, 8:40 AM): Anuj 8:26 AM - 'make it like he's telling something instead of ... a lot of lines being read one by one. Make it sound conversational'. Thursday's script rewritten as talk (same facts), spoken in 3 flowing parts (P1-P3) and in one take (W) instead of 7 separate lines. f3 = the approved voice 3; f4/f4b = the same voice described as conversational.",
+ "note": "Test 10b (10 Dec 2026, 9:15 AM): part 2 again with 'Only up to five hundred' instead of 'capped at' (the read-back heard 'kept' in every take), conversational voice, two seeds.",
  "voices": {
   "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
   "f4": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, crisp clear diction, fast pacing. Natural and conversational, like telling a close friend something exciting he just found, one flowing thought. Persuasive and convincing, stressing the key words and numbers.",
-  "f4b": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, crisp clear diction, fast pacing. Natural and conversational, like telling a close friend something exciting he just found, one flowing thought. Persuasive and convincing, stressing the key words and numbers."
+  "f4b": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, crisp clear diction, fast pacing. Natural and conversational, like telling a close friend something exciting he just found, one flowing thought. Persuasive and convincing, stressing the key words and numbers.",
+  "f4c": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, crisp clear diction, fast pacing. Natural and conversational, like telling a close friend something exciting he just found, one flowing thought. Persuasive and convincing, stressing the key words and numbers."
  },
  "seeds": {
   "f3": 20261210,
   "f4": 20261210,
-  "f4b": 20261211
+  "f4b": 20261211,
+  "f4c": 20261212
  },
  "lines": [
   {
@@ -30,6 +32,11 @@
    "id": "W",
    "text": "<excited> You can get one thousand rupees off one dinner bill... but only if you pay with the right card. Pay on the District app with a RuPay credit card, and you get fifteen percent off, up to one thousand! Now, Kotak Cashback Plus gives you fifteen percent too, but it stops at seven hundred and fifty, and only once a month. And RBL? It's capped at five hundred, your bill has to cross four thousand, and it's just once, this December. So on a seven thousand rupee dinner, that's one thousand off, seven hundred and fifty, or just five hundred. Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who always picks the restaurant! <chuckle>",
    "max_tokens": 5400
+  },
+  {
+   "id": "P2b",
+   "text": "Now, Kotak Cashback Plus gives you fifteen percent too, but it stops at seven hundred and fifty, and only once a month. And RBL? Only up to five hundred, your bill has to cross four thousand, and it's just once, this December.",
+   "max_tokens": 2100
   }
  ]
 }
