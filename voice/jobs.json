@@ -1,5 +1,5 @@
 {
- "note": "Test 16 (10 Dec 2026, 5:45 PM): Anuj 5:16 PM \"the voice 3 excited is better but still not perfection ... sounds like a real human with emotions and not at all robotic or AI ... your script needs to sound completley human too\". The same Blinkit RBL facts rewritten the way a person talks. h1 = B (f3x) as sent at 4:20 PM; h2 = a 'realistic' description with the depth back, temperature 0.5; h3 = B at temperature 0.55. All seed 20261213. f3/f3d/f3x unchanged. Test 16b (6:35 PM): part 1 again for h2 with 'off' said apart ('rupees... off! On one order'), seeds 20261213 (h2) and 20261210 (h2b) - both models heard 'of'.",
+ "note": "Test 17 (10 Dec 2026, 11:50 PM): Anuj 11:43 PM \"Voice 3 more human is too slow now. You gotta keep the pace and excitement. The sigh in between is too weird and awkward ... absolutely human and emotional basis what you're trying to tell the customer. Exactly like a friend.\" Shorter script, no sigh, emotion from the words. k1/k3 = C's realistic description with B's fast lively pacing (seeds 20261213 / 20261210), k2 = B's description; all temperature 0.45. f3/f3d unchanged.",
  "voices": {
   "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
   "f3d": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
@@ -7,7 +7,10 @@
   "h1": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement.",
   "h2": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and expressive, talking to a close friend with genuine emotion, natural conversational pacing.",
   "h3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement.",
-  "h2b": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and expressive, talking to a close friend with genuine emotion, natural conversational pacing."
+  "h2b": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and expressive, talking to a close friend with genuine emotion, natural conversational pacing.",
+  "k1": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion.",
+  "k2": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement.",
+  "k3": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion."
  },
  "seeds": {
   "f3": 20261210,
@@ -16,23 +19,26 @@
   "h1": 20261213,
   "h2": 20261213,
   "h3": 20261213,
-  "h2b": 20261210
+  "h2b": 20261210,
+  "k1": 20261213,
+  "k2": 20261213,
+  "k3": 20261210
  },
  "lines": [
   {
-   "id": "Y1",
-   "text": "<excited> Okay, so this one's actually good. If you've got an RBL credit card... Blinkit is giving you seven hundred and fifty rupees off! On one order. All of December.",
-   "max_tokens": 2400
+   "id": "Z1",
+   "text": "<excited> Okay listen, RBL credit card users! Blinkit is giving you seven hundred and fifty rupees off! On one order, all of December.",
+   "max_tokens": 2000
   },
   {
-   "id": "Y2",
-   "text": "Now, there's a catch. <sigh> We read RBL's own terms... and the order has to be five thousand nine hundred and ninety nine or more. Anything smaller? Just one hundred and fifty off. And you can use it only once a month.",
+   "id": "Z2",
+   "text": "But there's a catch. We read RBL's own terms. Your order has to be five thousand nine hundred and ninety nine or more. Anything smaller? Only one hundred and fifty off. And it works just once a month.",
+   "max_tokens": 2800
+  },
+  {
+   "id": "Z3",
+   "text": "So do the whole month's groceries in one go. Six thousand rupees, one order, and boom... seven hundred and fifty off! Milk and gift cards don't count, so leave them out. Every card's offers are on coffer dot gold. Send this to your friend who orders from Blinkit every single day!",
    "max_tokens": 3200
-  },
-  {
-   "id": "Y3",
-   "text": "So here's what I'd do. Do the whole month's groceries in one go. Six thousand rupees, one order... <excited> seven hundred and fifty off! Just don't count milk or gift cards, those are left out. Every card's offers are on coffer dot gold. Send this to the friend who orders from Blinkit every single day. <chuckle>",
-   "max_tokens": 3600
   }
  ],
  "sampling": {
@@ -44,6 +50,15 @@
   },
   "h2b": {
    "temperature": 0.5
+  },
+  "k1": {
+   "temperature": 0.45
+  },
+  "k2": {
+   "temperature": 0.45
+  },
+  "k3": {
+   "temperature": 0.45
   }
  }
 }
