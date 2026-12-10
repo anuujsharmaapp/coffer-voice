@@ -1,10 +1,10 @@
 {
- "note": "Test 1 (10 Dec 2026, 6:20 PM): can an open model on free GPU minutes make b-roll that looks real? Three everyday shots for the Rs 10-20K audience; no logos, no brands, no real person.",
- "space": "Lightricks/ltx-video-distilled",
- "negative": "worst quality, inconsistent motion, blurry, jittery, distorted, cartoon, CGI, 3d render, text, watermark, logo, extra fingers, deformed hands",
+ "note": "Test 2 (10 Dec 2026, 6:45 PM): the same three everyday shots on LTX-2.3 (22B, free GPU minutes), 9:16, 4 s. Licence: LTX-2 community licence - free for companies under USD 10M a year.",
+ "space": "Lightricks/LTX-2-3",
+ "negative": "",
  "clips": [
-  {"id": "v1-card-tap", "prompt": "Handheld phone video, close-up of a young Indian woman's hand tapping a plain dark blue credit card on a card machine at a small grocery shop counter in India, warm evening light, shallow depth of field, natural colours, realistic", "secs": 4, "h": 704, "w": 512, "seed": 1210},
-  {"id": "v2-phone-smile", "prompt": "Handheld phone video, a young Indian man in a plain t-shirt sitting on a sofa at home looks at his phone and breaks into a surprised smile, soft window light, natural skin texture, realistic, documentary style", "secs": 4, "h": 704, "w": 512, "seed": 1211},
-  {"id": "v3-groceries", "prompt": "Slow push-in shot of a plain brown paper grocery bag with vegetables and milk being placed on a kitchen counter in an Indian apartment, morning light, realistic, documentary style", "secs": 4, "h": 704, "w": 512, "seed": 1212}
+  {"id": "w1-card-tap", "prompt": "Handheld phone video, close-up: a young Indian woman's hand holds a thin flat plain dark blue plastic credit card with no logo and taps it on a small card payment machine at a grocery shop counter in India. Warm evening light, shallow depth of field, natural colours, realistic, no text.", "secs": 4, "h": 1536, "w": 1024, "seed": 1210},
+  {"id": "w2-phone-smile", "prompt": "Handheld phone video, medium shot: a young Indian man in a plain grey t-shirt sits on a sofa at home, reads something on his phone and breaks into a surprised smile, then looks up. Soft window light, natural skin texture, realistic, documentary style, no text.", "secs": 4, "h": 1536, "w": 1024, "seed": 1211},
+  {"id": "w3-groceries", "prompt": "Handheld phone video: a person's hands place a plain brown paper grocery bag with vegetables and a milk packet on a kitchen counter in an Indian apartment, then take out a tomato. Morning light, realistic, documentary style, no logos, no text.", "secs": 4, "h": 1536, "w": 1024, "seed": 1212}
  ]
 }
