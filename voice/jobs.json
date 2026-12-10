@@ -1,42 +1,32 @@
 {
- "note": "Test 10b (10 Dec 2026, 9:15 AM): part 2 again with 'Only up to five hundred' instead of 'capped at' (the read-back heard 'kept' in every take), conversational voice, two seeds.",
+ "note": "Test 11 (10 Dec 2026, 9:40 AM): Anuj 9:32 AM - 'I like voice 3 conversational ... add the surprise elements or emphasise where you think it's needed ... ensure the pronunciation of cards and the names etc is proper'. Voice 3 (f3, 3 seeds) in the 3-part talk, with emphasis (pauses before the money, '!' on it, <excited> hook, <sigh> after RBL's cap - never right after 'RBL?', <chuckle> at the end) and names spelled as said: Koh-tuck (Kotak), Roo-pay (RuPay). f4b = the relaxed voice with the same changes, in case.",
  "voices": {
   "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
-  "f4": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, crisp clear diction, fast pacing. Natural and conversational, like telling a close friend something exciting he just found, one flowing thought. Persuasive and convincing, stressing the key words and numbers.",
-  "f4b": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, crisp clear diction, fast pacing. Natural and conversational, like telling a close friend something exciting he just found, one flowing thought. Persuasive and convincing, stressing the key words and numbers.",
-  "f4c": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, crisp clear diction, fast pacing. Natural and conversational, like telling a close friend something exciting he just found, one flowing thought. Persuasive and convincing, stressing the key words and numbers."
+  "f3d": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
+  "f3e": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
+  "f4b": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, crisp clear diction, fast pacing. Natural and conversational, like telling a close friend something exciting he just found, one flowing thought. Persuasive and convincing, stressing the key words and numbers."
  },
  "seeds": {
   "f3": 20261210,
-  "f4": 20261210,
-  "f4b": 20261211,
-  "f4c": 20261212
+  "f3d": 20261213,
+  "f3e": 20261214,
+  "f4b": 20261211
  },
  "lines": [
   {
-   "id": "P1",
-   "text": "<excited> You can get one thousand rupees off one dinner bill... but only if you pay with the right card. Pay on the District app with a RuPay credit card, and you get fifteen percent off, up to one thousand!",
+   "id": "Q1",
+   "text": "<excited> You can get one thousand rupees off... one dinner bill! But only if you pay with the right card. Pay on the District app with a Roo-pay credit card, and you get fifteen percent off... up to one thousand!",
    "max_tokens": 2100
   },
   {
-   "id": "P2",
-   "text": "Now, Kotak Cashback Plus gives you fifteen percent too, but it stops at seven hundred and fifty, and only once a month. And RBL? It's capped at five hundred, your bill has to cross four thousand, and it's just once, this December.",
-   "max_tokens": 2100
+   "id": "Q2",
+   "text": "Now, Koh-tuck Cashback Plus gives you fifteen percent too... but it stops at seven hundred and fifty, and only once a month. And RBL? Only up to five hundred! <sigh> Your bill has to cross four thousand, and it's just once, this December.",
+   "max_tokens": 2200
   },
   {
-   "id": "P3",
-   "text": "So on a seven thousand rupee dinner, that's one thousand off, seven hundred and fifty, or just five hundred. Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who always picks the restaurant! <chuckle>",
-   "max_tokens": 2100
-  },
-  {
-   "id": "W",
-   "text": "<excited> You can get one thousand rupees off one dinner bill... but only if you pay with the right card. Pay on the District app with a RuPay credit card, and you get fifteen percent off, up to one thousand! Now, Kotak Cashback Plus gives you fifteen percent too, but it stops at seven hundred and fifty, and only once a month. And RBL? It's capped at five hundred, your bill has to cross four thousand, and it's just once, this December. So on a seven thousand rupee dinner, that's one thousand off, seven hundred and fifty, or just five hundred. Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who always picks the restaurant! <chuckle>",
-   "max_tokens": 5400
-  },
-  {
-   "id": "P2b",
-   "text": "Now, Kotak Cashback Plus gives you fifteen percent too, but it stops at seven hundred and fifty, and only once a month. And RBL? Only up to five hundred, your bill has to cross four thousand, and it's just once, this December.",
-   "max_tokens": 2100
+   "id": "Q3",
+   "text": "So on a seven thousand rupee dinner... that's one thousand off! Seven hundred and fifty... or just five hundred. Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who always picks the restaurant! <chuckle>",
+   "max_tokens": 2200
   }
  ]
 }
