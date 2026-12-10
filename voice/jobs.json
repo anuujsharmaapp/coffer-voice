@@ -1,5 +1,5 @@
 {
-  "note": "Test 20b (11 Dec 2026, ~1:55 AM IST): Voice E (m1a) and E2 (m2b) retake of the Blinkit hook - Test 20 'one Blinkit order' was heard as 'blanket' (as with D), so the line says 'one order on Blinkit' (R12a3, same words as Test 18c).",
+  "note": "Test 20c (11 Dec 2026, ~2:05 AM IST): Voice E2 (m2b) retakes, ready in case Anuj picks E2 - base.en heard 'puffer.gold' (R11c), 'koffa.gold' + 'bell' (R13c), 'IDFC first soft first page' in both models (R14a), a trailing sound after R14b, and '750 rupees of one order' in both (R12a3). Same words, same seed.",
   "voices": {
     "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
     "f3d": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
@@ -44,6 +44,26 @@
     {
       "id": "R12a3",
       "text": "<excited> You can get... seven hundred and fifty rupees off... one order on Blinkit! If you pay with an RBL credit card this December. But RBL's terms say the order has to be... five thousand nine hundred and ninety nine or more.",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R11c",
+      "text": "And the last day? The thirty first of December! Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who's buying a laptop this month!",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R13c",
+      "text": "Every change, before it hits your bill, is on coffer dot gold. Now send this to the friend who pays only the minimum!",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R14a",
+      "text": "<excited> You get three X rewards on UPI! But only if you pay more than... two thousand at a time. IDFC FIRST's offers page just says three X reward points on UPI transactions.",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R14b",
+      "text": "But the card's own page says three X only on UPI spends above two thousand, and one X on everything at two thousand or less. So your three hundred rupee food order? One X. Your chai, your auto, your recharge? Just one X. And every reward point is worth... twenty five paise.",
       "max_tokens": 2600
     }
   ],
