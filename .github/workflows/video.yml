@@ -1,0 +1,45 @@
+name: video
+# COFFER's own free "Higgsfield" (10 Dec 2026): open video models run on Hugging Face's free GPU minutes (ZeroGPU) through
+# public Spaces, called with Anuj's own Hugging Face account (secret HF_TOKEN, never printed). Free accounts get a few GPU
+# minutes a day. Mode is the first line of video/now: "probe" lists the Spaces' inputs (no GPU used); "make" renders
+# video/jobs.json and commits the clips to branch video-out.
+on:
+  push:
+    branches: [main]
+    paths: ['video/now']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: video
+  cancel-in-progress: false
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install
+        run: pip install -q gradio_client
+      - name: Run
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          mode=$(head -1 video/now | tr -dc 'a-z')
+          case "$mode" in
+            probe) python video/probe.py ;;
+            make) python video/make.py out ;;
+            *) echo "video/now must start with probe or make"; exit 1 ;;
+          esac
+      - name: Keep the clips on branch video-out
+        if: always()
+        run: |
+          [ -d out ] || exit 0
+          git config user.name "coffer-video-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B video-out
+          git add out && git commit -m "Video clips from run ${{ github.run_id }}" || exit 0
+          git push -f origin video-out
