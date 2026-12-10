@@ -1,73 +1,30 @@
 {
- "note": "Test 14 (10 Dec 2026, 11:30 AM): the 12-15 Dec reels told as one talk each in voice 3 with emphasis, the way Anuj approved Thursday's (9:32 AM). P1/P2 in two seeds; P3 (coffer dot gold) in seed f3d only (seed f3 says 'cold').",
+ "note": "Test 15 (10 Dec 2026, 4:20 PM): Anuj 3:36 PM \"keep enhancing voice making it more conversational and narrative and make it more excited\". The 12 Dec Blinkit RBL facts told as a story (setup, twist, payoff) in voice 3 as approved (f3d) and in an excited version of its description (f3x, same seed). Nothing is posted with f3x unless Anuj approves it.",
  "voices": {
   "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
-  "f3d": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers."
+  "f3d": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
+  "f3x": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement."
  },
  "seeds": {
   "f3": 20261210,
-  "f3d": 20261213
+  "f3d": 20261213,
+  "f3x": 20261213
  },
  "lines": [
   {
-   "id": "S1",
-   "text": "<excited> You can get... seven hundred and fifty rupees off one Blinkit order! If you pay with an RBL credit card this December. But RBL's terms say the order has to be... five thousand nine hundred and ninety nine or more.",
-   "max_tokens": 2600
+   "id": "X1",
+   "text": "<excited> Okay, listen... if you have an RBL credit card, Blinkit will give you seven hundred and fifty rupees off! One order, this December.",
+   "max_tokens": 2200
   },
   {
-   "id": "S2",
-   "text": "A smaller order gets just one hundred and fifty off, and that code also works just once a month. So do the whole month's groceries in one go: six thousand in one order, and you get... seven hundred and fifty off! Just remember, it doesn't work on milk, gift cards, gold and silver coins, or baby products.",
+   "id": "X2",
+   "text": "But here's the thing... RBL's terms say that order has to be five thousand nine hundred and ninety nine or more. <sigh> A smaller order gets just one hundred and fifty off. And the code works only once a month.",
    "max_tokens": 3000
   },
   {
-   "id": "S3",
-   "text": "Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who orders from Blinkit every single day! <chuckle>",
-   "max_tokens": 2000
-  },
-  {
-   "id": "U1",
-   "text": "Forty two percent a year! That's where two starter credit products are moving. YES Bank's credit line on UPI was three percent a month, and from the fourteenth December bill, it's... three point five! And EMI now needs a bill above five thousand, when it used to be one thousand.",
+   "id": "X3",
+   "text": "So do the whole month's groceries in one go! Six thousand in one order, and you save... seven hundred and fifty rupees! Every card's offers are on coffer dot gold. Send this to the friend who lives on Blinkit. <chuckle>",
    "max_tokens": 3000
-  },
-  {
-   "id": "U2",
-   "text": "DCB's Novio card goes to the same... forty two percent from first January, and its fuel surcharge waiver ends. <sigh> Close it within two years, and you pay... five hundred and ninety nine rupees. So here's the fix: pay the full bill, because if you carry a balance, DCB charges interest from the day you swiped.",
-   "max_tokens": 3000
-  },
-  {
-   "id": "U3",
-   "text": "Every change, before it hits your bill, is on coffer dot gold. Now send this to the friend who pays only the minimum! <chuckle>",
-   "max_tokens": 2000
-  },
-  {
-   "id": "M1",
-   "text": "<excited> You get three X rewards on UPI! But only if you pay more than... two thousand at a time. IDFC FIRST's offers page just says three X reward points on UPI transactions.",
-   "max_tokens": 2400
-  },
-  {
-   "id": "M2",
-   "text": "But the card's own page says three X only on UPI spends above two thousand, and one X on everything at two thousand or less. So your three hundred rupee food order? One X. Your chai, your auto, your recharge? <sigh> Just one X. And every reward point is worth... twenty five paise.",
-   "max_tokens": 3000
-  },
-  {
-   "id": "M3",
-   "text": "Every card's fine print is on coffer dot gold. Now send this to the friend who pays everything by UPI! <chuckle>",
-   "max_tokens": 1800
-  },
-  {
-   "id": "T1",
-   "text": "<excited> You can get... three hundred rupees off your Air India flight home with an HDFC card, and even a debit card works! HDFC's offer page says three hundred off domestic, one thousand off international, and up to... three thousand off business class!",
-   "max_tokens": 2800
-  },
-  {
-   "id": "T2",
-   "text": "It works on credit or debit, and only co-branded HDFC cards are left out. Just start from the Avail Now link on HDFC's offer page. And the last day? The thirty first of December!",
-   "max_tokens": 2400
-  },
-  {
-   "id": "T3",
-   "text": "Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who's flying home for New Year! <chuckle>",
-   "max_tokens": 2000
   }
  ]
 }
