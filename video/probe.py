@@ -8,7 +8,10 @@ tok = os.environ.get("HF_TOKEN") or None
 for s in SPACES:
     print(f"===== {s}", flush=True)
     try:
-        c = Client(s, hf_token=tok, verbose=False)
+        try:
+            c = Client(s, token=tok, verbose=False)
+        except TypeError:
+            c = Client(s, hf_token=tok, verbose=False)
         api = c.view_api(return_format="dict", print_info=False)
         for name, ep in (api.get("named_endpoints") or {}).items():
             ps = [(p.get("parameter_name") or p.get("label"), p.get("python_type", {}).get("type"), p.get("parameter_default")) for p in ep.get("parameters", [])]
