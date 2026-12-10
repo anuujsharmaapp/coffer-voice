@@ -17,36 +17,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {model: maya1, speaker: "m1a", lines: "R11a"}
-          - {model: maya1, speaker: "m1a", lines: "R11b2"}
-          - {model: maya1, speaker: "m1a", lines: "R11c"}
-          - {model: maya1, speaker: "m1a", lines: "R12a"}
-          - {model: maya1, speaker: "m1a", lines: "R12b"}
-          - {model: maya1, speaker: "m1a", lines: "R12c"}
-          - {model: maya1, speaker: "m1a", lines: "R13a"}
-          - {model: maya1, speaker: "m1a", lines: "R13b"}
-          - {model: maya1, speaker: "m1a", lines: "R13c"}
-          - {model: maya1, speaker: "m1a", lines: "R14a"}
-          - {model: maya1, speaker: "m1a", lines: "R14b"}
-          - {model: maya1, speaker: "m1a", lines: "R14c"}
-          - {model: maya1, speaker: "m1a", lines: "R15a"}
-          - {model: maya1, speaker: "m1a", lines: "R15b"}
-          - {model: maya1, speaker: "m1a", lines: "R15c"}
-          - {model: maya1, speaker: "m2b", lines: "R11a"}
-          - {model: maya1, speaker: "m2b", lines: "R11b2"}
-          - {model: maya1, speaker: "m2b", lines: "R11c"}
-          - {model: maya1, speaker: "m2b", lines: "R12a"}
-          - {model: maya1, speaker: "m2b", lines: "R12b"}
-          - {model: maya1, speaker: "m2b", lines: "R12c"}
-          - {model: maya1, speaker: "m2b", lines: "R13a"}
-          - {model: maya1, speaker: "m2b", lines: "R13b"}
-          - {model: maya1, speaker: "m2b", lines: "R13c"}
-          - {model: maya1, speaker: "m2b", lines: "R14a"}
-          - {model: maya1, speaker: "m2b", lines: "R14b"}
-          - {model: maya1, speaker: "m2b", lines: "R14c"}
-          - {model: maya1, speaker: "m2b", lines: "R15a"}
-          - {model: maya1, speaker: "m2b", lines: "R15b"}
-          - {model: maya1, speaker: "m2b", lines: "R15c"}
+          - {model: maya1, speaker: "k1", lines: "R12a3"}
+          - {model: maya1, speaker: "k1s", lines: "R12a3"}
+          - {model: maya1, speaker: "k1t", lines: "R12a3"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
