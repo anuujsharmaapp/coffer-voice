@@ -1,12 +1,13 @@
 {
- "note": "Test 16 (10 Dec 2026, 5:45 PM): Anuj 5:16 PM \"the voice 3 excited is better but still not perfection ... sounds like a real human with emotions and not at all robotic or AI ... your script needs to sound completley human too\". The same Blinkit RBL facts rewritten the way a person talks. h1 = B (f3x) as sent at 4:20 PM; h2 = a 'realistic' description with the depth back, temperature 0.5; h3 = B at temperature 0.55. All seed 20261213. f3/f3d/f3x unchanged.",
+ "note": "Test 16 (10 Dec 2026, 5:45 PM): Anuj 5:16 PM \"the voice 3 excited is better but still not perfection ... sounds like a real human with emotions and not at all robotic or AI ... your script needs to sound completley human too\". The same Blinkit RBL facts rewritten the way a person talks. h1 = B (f3x) as sent at 4:20 PM; h2 = a 'realistic' description with the depth back, temperature 0.5; h3 = B at temperature 0.55. All seed 20261213. f3/f3d/f3x unchanged. Test 16b (6:35 PM): part 1 again for h2 with 'off' said apart ('rupees... off! On one order'), seeds 20261213 (h2) and 20261210 (h2b) - both models heard 'of'.",
  "voices": {
   "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
   "f3d": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
   "f3x": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement.",
   "h1": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement.",
   "h2": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and expressive, talking to a close friend with genuine emotion, natural conversational pacing.",
-  "h3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement."
+  "h3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement.",
+  "h2b": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and expressive, talking to a close friend with genuine emotion, natural conversational pacing."
  },
  "seeds": {
   "f3": 20261210,
@@ -14,12 +15,13 @@
   "f3x": 20261213,
   "h1": 20261213,
   "h2": 20261213,
-  "h3": 20261213
+  "h3": 20261213,
+  "h2b": 20261210
  },
  "lines": [
   {
    "id": "Y1",
-   "text": "<excited> Okay, so this one's actually good. If you've got an RBL credit card... Blinkit is giving you seven hundred and fifty rupees off one order! All of December.",
+   "text": "<excited> Okay, so this one's actually good. If you've got an RBL credit card... Blinkit is giving you seven hundred and fifty rupees off! On one order. All of December.",
    "max_tokens": 2400
   },
   {
@@ -39,6 +41,9 @@
   },
   "h3": {
    "temperature": 0.55
+  },
+  "h2b": {
+   "temperature": 0.5
   }
  }
 }

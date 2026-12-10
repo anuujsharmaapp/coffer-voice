@@ -17,15 +17,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {model: maya1, speaker: "h1", lines: "Y1"}
           - {model: maya1, speaker: "h2", lines: "Y1"}
-          - {model: maya1, speaker: "h3", lines: "Y1"}
-          - {model: maya1, speaker: "h1", lines: "Y2"}
-          - {model: maya1, speaker: "h2", lines: "Y2"}
-          - {model: maya1, speaker: "h3", lines: "Y2"}
-          - {model: maya1, speaker: "h1", lines: "Y3"}
-          - {model: maya1, speaker: "h2", lines: "Y3"}
-          - {model: maya1, speaker: "h3", lines: "Y3"}
+          - {model: maya1, speaker: "h2b", lines: "Y1"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
