@@ -1,5 +1,5 @@
 {
- "note": "Test 12 (10 Dec 2026, 10:00 AM): part 1 and 2 again for the names only - 'RuPay' and 'Kotak' read back unclear ('rupee', 'Kota'). Four spellings each, voice 3 with two seeds; picked by two speech checkers agreeing.",
+ "note": "Test 13 (10 Dec 2026, 10:30 AM): Friday 11 Dec (Lenovo, Axis Rs 5,000) told as one talk in voice 3 with emphasis, the way Anuj approved Thursday's (9:32 AM). Two seeds; parts picked by two read-back models.",
  "voices": {
   "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
   "f3d": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers."
@@ -10,43 +10,18 @@
  },
  "lines": [
   {
-   "id": "R1",
-   "text": "<excited> You can get one thousand rupees off... one dinner bill! But only if you pay with the right card. Pay on the District app with a RuPay credit card, and you get fifteen percent off... up to one thousand!",
-   "max_tokens": 2100
-  },
-  {
-   "id": "R2",
-   "text": "<excited> You can get one thousand rupees off... one dinner bill! But only if you pay with the right card. Pay on the District app with a Rupay credit card, and you get fifteen percent off... up to one thousand!",
-   "max_tokens": 2100
-  },
-  {
-   "id": "R3",
-   "text": "<excited> You can get one thousand rupees off... one dinner bill! But only if you pay with the right card. Pay on the District app with a Roo-Pay credit card, and you get fifteen percent off... up to one thousand!",
-   "max_tokens": 2100
-  },
-  {
-   "id": "R4",
-   "text": "<excited> You can get one thousand rupees off... one dinner bill! But only if you pay with the right card. Pay on the District app with a Rue-pay credit card, and you get fifteen percent off... up to one thousand!",
-   "max_tokens": 2100
-  },
-  {
-   "id": "K1",
-   "text": "Now, Kotak Cashback Plus gives you fifteen percent too... but it stops at seven hundred and fifty, and only once a month. And RBL? Only up to five hundred! <sigh> Your bill has to cross four thousand, and it's just once, this December.",
+   "id": "F1",
+   "text": "<excited> Five thousand rupees off... a new laptop! And you can even use an Axis debit card. It's right there in Axis's own terms: credit and debit cards, on Lenovo's online store.",
    "max_tokens": 2200
   },
   {
-   "id": "K2",
-   "text": "Now, Koh-tak Cashback Plus gives you fifteen percent too... but it stops at seven hundred and fifty, and only once a month. And RBL? Only up to five hundred! <sigh> Your bill has to cross four thousand, and it's just once, this December.",
-   "max_tokens": 2200
+   "id": "F2",
+   "text": "So open Axis's Lenovo link, add the laptop, and use the code before you pay. Now, the catch... Legion, Yoga and ThinkPad models may not get it. <sigh> And it won't work on a Rue-pay credit card through UPI.",
+   "max_tokens": 2300
   },
   {
-   "id": "K3",
-   "text": "Now, Kotuk Cashback Plus gives you fifteen percent too... but it stops at seven hundred and fifty, and only once a month. And RBL? Only up to five hundred! <sigh> Your bill has to cross four thousand, and it's just once, this December.",
-   "max_tokens": 2200
-  },
-  {
-   "id": "K4",
-   "text": "Now, Kotak... Cashback Plus gives you fifteen percent too... but it stops at seven hundred and fifty, and only once a month. And RBL? Only up to five hundred! <sigh> Your bill has to cross four thousand, and it's just once, this December.",
+   "id": "F3",
+   "text": "And the last day? The thirty first of December! Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who's buying a laptop this month! <chuckle>",
    "max_tokens": 2200
   }
  ]

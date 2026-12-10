@@ -17,22 +17,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {model: maya1, speaker: "f3d", lines: "R1"}
-          - {model: maya1, speaker: "f3d", lines: "R2"}
-          - {model: maya1, speaker: "f3d", lines: "R3"}
-          - {model: maya1, speaker: "f3d", lines: "R4"}
-          - {model: maya1, speaker: "f3d", lines: "K1"}
-          - {model: maya1, speaker: "f3d", lines: "K2"}
-          - {model: maya1, speaker: "f3d", lines: "K3"}
-          - {model: maya1, speaker: "f3d", lines: "K4"}
-          - {model: maya1, speaker: "f3", lines: "R1"}
-          - {model: maya1, speaker: "f3", lines: "R2"}
-          - {model: maya1, speaker: "f3", lines: "R3"}
-          - {model: maya1, speaker: "f3", lines: "R4"}
-          - {model: maya1, speaker: "f3", lines: "K1"}
-          - {model: maya1, speaker: "f3", lines: "K2"}
-          - {model: maya1, speaker: "f3", lines: "K3"}
-          - {model: maya1, speaker: "f3", lines: "K4"}
+          - {model: maya1, speaker: "f3", lines: "F1"}
+          - {model: maya1, speaker: "f3", lines: "F2"}
+          - {model: maya1, speaker: "f3", lines: "F3"}
+          - {model: maya1, speaker: "f3d", lines: "F1"}
+          - {model: maya1, speaker: "f3d", lines: "F2"}
+          - {model: maya1, speaker: "f3d", lines: "F3"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
