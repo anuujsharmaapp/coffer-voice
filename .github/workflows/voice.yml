@@ -8,7 +8,7 @@ permissions:
   contents: write
 concurrency:
   group: voice
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   speak:
     runs-on: ubuntu-latest
@@ -17,29 +17,24 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {model: maya1, speaker: "k1", lines: "R11a"}
-          - {model: maya1, speaker: "k1", lines: "R11b"}
-          - {model: maya1, speaker: "k1", lines: "R11c"}
-          - {model: maya1, speaker: "k1", lines: "R12a"}
-          - {model: maya1, speaker: "k1", lines: "R12b"}
-          - {model: maya1, speaker: "k1", lines: "R12c"}
-          - {model: maya1, speaker: "k1", lines: "R13a"}
-          - {model: maya1, speaker: "k1", lines: "R13b"}
-          - {model: maya1, speaker: "k1", lines: "R13c"}
-          - {model: maya1, speaker: "k1", lines: "R14a"}
-          - {model: maya1, speaker: "k1", lines: "R14b"}
-          - {model: maya1, speaker: "k1", lines: "R14c"}
-          - {model: maya1, speaker: "k1", lines: "R15a"}
-          - {model: maya1, speaker: "k1", lines: "R15b"}
-          - {model: maya1, speaker: "k1", lines: "R15c"}
-          - {model: maya1, speaker: "f3", lines: "R11b"}
-          - {model: maya1, speaker: "f3", lines: "R13b"}
-          - {model: maya1, speaker: "f3", lines: "R14b"}
-          - {model: maya1, speaker: "f3d", lines: "R11c"}
-          - {model: maya1, speaker: "f3d", lines: "R12c"}
-          - {model: maya1, speaker: "f3d", lines: "R13c"}
-          - {model: maya1, speaker: "f3d", lines: "R14c"}
-          - {model: maya1, speaker: "f3d", lines: "R15c"}
+          - {model: maya1, speaker: "m1a", lines: "Z1e"}
+          - {model: maya1, speaker: "m1a", lines: "Z2e"}
+          - {model: maya1, speaker: "m1a", lines: "Z3e"}
+          - {model: maya1, speaker: "m1b", lines: "Z1e"}
+          - {model: maya1, speaker: "m1b", lines: "Z2e"}
+          - {model: maya1, speaker: "m1b", lines: "Z3e"}
+          - {model: maya1, speaker: "m2a", lines: "Z1e"}
+          - {model: maya1, speaker: "m2a", lines: "Z2e"}
+          - {model: maya1, speaker: "m2a", lines: "Z3e"}
+          - {model: maya1, speaker: "m2b", lines: "Z1e"}
+          - {model: maya1, speaker: "m2b", lines: "Z2e"}
+          - {model: maya1, speaker: "m2b", lines: "Z3e"}
+          - {model: maya1, speaker: "m3a", lines: "Z1e"}
+          - {model: maya1, speaker: "m3a", lines: "Z2e"}
+          - {model: maya1, speaker: "m3a", lines: "Z3e"}
+          - {model: maya1, speaker: "m3b", lines: "Z1e"}
+          - {model: maya1, speaker: "m3b", lines: "Z2e"}
+          - {model: maya1, speaker: "m3b", lines: "Z3e"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
