@@ -1,20 +1,35 @@
 {
- "note": "Test 9b (10 Dec 2026, 12:50 AM): Thursday's line 4 again without the <disappointed> tag - in the rendered reel the speech checker heard \"ill capped at 500\": the bank's name must be heard. Final voice settings (f3), three seeds.",
+ "note": "Test 10 (10 Dec 2026, 8:40 AM): Anuj 8:26 AM - 'make it like he's telling something instead of ... a lot of lines being read one by one. Make it sound conversational'. Thursday's script rewritten as talk (same facts), spoken in 3 flowing parts (P1-P3) and in one take (W) instead of 7 separate lines. f3 = the approved voice 3; f4/f4b = the same voice described as conversational.",
  "voices": {
   "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
-  "f3b": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
-  "f3c": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers."
+  "f4": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, crisp clear diction, fast pacing. Natural and conversational, like telling a close friend something exciting he just found, one flowing thought. Persuasive and convincing, stressing the key words and numbers.",
+  "f4b": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, crisp clear diction, fast pacing. Natural and conversational, like telling a close friend something exciting he just found, one flowing thought. Persuasive and convincing, stressing the key words and numbers."
  },
  "seeds": {
   "f3": 20261210,
-  "f3b": 20261211,
-  "f3c": 20261212
+  "f4": 20261210,
+  "f4b": 20261211
  },
  "lines": [
   {
-   "id": "k4",
-   "text": "RBL... capped at five hundred! And the bill must cross four thousand. Once... this December only.",
-   "max_tokens": 1455
+   "id": "P1",
+   "text": "<excited> You can get one thousand rupees off one dinner bill... but only if you pay with the right card. Pay on the District app with a RuPay credit card, and you get fifteen percent off, up to one thousand!",
+   "max_tokens": 2100
+  },
+  {
+   "id": "P2",
+   "text": "Now, Kotak Cashback Plus gives you fifteen percent too, but it stops at seven hundred and fifty, and only once a month. And RBL? It's capped at five hundred, your bill has to cross four thousand, and it's just once, this December.",
+   "max_tokens": 2100
+  },
+  {
+   "id": "P3",
+   "text": "So on a seven thousand rupee dinner, that's one thousand off, seven hundred and fifty, or just five hundred. Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who always picks the restaurant! <chuckle>",
+   "max_tokens": 2100
+  },
+  {
+   "id": "W",
+   "text": "<excited> You can get one thousand rupees off one dinner bill... but only if you pay with the right card. Pay on the District app with a RuPay credit card, and you get fifteen percent off, up to one thousand! Now, Kotak Cashback Plus gives you fifteen percent too, but it stops at seven hundred and fifty, and only once a month. And RBL? It's capped at five hundred, your bill has to cross four thousand, and it's just once, this December. So on a seven thousand rupee dinner, that's one thousand off, seven hundred and fifty, or just five hundred. Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who always picks the restaurant! <chuckle>",
+   "max_tokens": 5400
   }
  ]
 }
