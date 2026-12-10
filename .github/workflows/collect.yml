@@ -1,0 +1,30 @@
+name: collect
+# Keeps a finished voice run's clips (its artifacts) on branch voice-out-<run> - for runs whose own collect step could not push
+# (11 Dec 2026: Tests 18 and 19, whose branch cut from main carried a workflow change the job token may not push).
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "voice run id"
+        required: true
+permissions:
+  contents: write
+  actions: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download the run's clips and keep them on branch voice-out-<run>
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ inputs.run_id }}
+        run: |
+          set -euo pipefail
+          mkdir -p art out
+          gh run download "$RUN_ID" -R "$GITHUB_REPOSITORY" -D art
+          find art -type f -exec cp {} out/ \; ; ls -la out
+          git init -q keep && cp -r out keep/ && cd keep
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out && git commit -qm "Voice clips from run $RUN_ID"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/voice-out-$RUN_ID
