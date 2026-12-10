@@ -1,99 +1,159 @@
 {
- "note": "Test 18b (11 Dec 2026, 12:55 AM IST): voice D retakes for three booked-reel lines both read-back models heard wrong in Test 18 - 'Blinkit' (blanket / blinket; written Blink-it), 'coffer dot gold' (coffer.co / koffa.co; a fresh seed) and 'Axis's Lenovo link' (access is; now 'the Lenovo link from Axis'); k1 and k1s (same words and settings, seed 20261214).",
- "voices": {
-  "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
-  "f3d": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
-  "f3x": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement.",
-  "h1": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement.",
-  "h2": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and expressive, talking to a close friend with genuine emotion, natural conversational pacing.",
-  "h3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement.",
-  "h2b": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and expressive, talking to a close friend with genuine emotion, natural conversational pacing.",
-  "k1": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion.",
-  "k2": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement.",
-  "k3": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion.",
-  "m1a": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Very expressive and animated, like telling a close friend big news. Strong stress on key words and numbers, crisp clear enunciation, fast lively pacing with dynamic rises and falls in pitch.",
-  "m1b": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Very expressive and animated, like telling a close friend big news. Strong stress on key words and numbers, crisp clear enunciation, fast lively pacing with dynamic rises and falls in pitch.",
-  "m2a": "Charismatic Indian male content creator in his 40s with a North Indian accent. Deep, rich voice. High energy and genuine emotion, punchy delivery that stresses every important word and number. Crisp clear diction, fast pace, short dramatic pauses.",
-  "m2b": "Charismatic Indian male content creator in his 40s with a North Indian accent. Deep, rich voice. High energy and genuine emotion, punchy delivery that stresses every important word and number. Crisp clear diction, fast pace, short dramatic pauses.",
-  "m3a": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion.",
-  "m3b": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion.",
-  "k1s": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion."
- },
- "seeds": {
-  "f3": 20261210,
-  "f3d": 20261213,
-  "f3x": 20261213,
-  "h1": 20261213,
-  "h2": 20261213,
-  "h3": 20261213,
-  "h2b": 20261210,
-  "k1": 20261213,
-  "k2": 20261213,
-  "k3": 20261210,
-  "m1a": 20261213,
-  "m1b": 20261211,
-  "m2a": 20261213,
-  "m2b": 20261211,
-  "m3a": 20261213,
-  "m3b": 20261211,
-  "k1s": 20261214
- },
- "lines": [
-  {
-   "id": "R11b2",
-   "text": "So open the Lenovo link from Axis, add the laptop, and use the code before you pay. But there's a catch. Legion, Yoga and ThinkPad models may not get it. And it won't work on a Rue-pay credit card through UPI.",
-   "max_tokens": 2600
+  "note": "Test 20 (11 Dec 2026, ~1:05 AM IST): the five booked 11-15 Dec reels in Voice E (m1a) and Voice E2 (m2b), made ahead so the swap is quick if Anuj picks E or E2 before 2 PM. Same words as Test 18; R11b uses the Test 18b fix ('the Lenovo link from Axis'). No sound tags.",
+  "voices": {
+    "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
+    "f3d": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
+    "f3x": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement.",
+    "h1": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement.",
+    "h2": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and expressive, talking to a close friend with genuine emotion, natural conversational pacing.",
+    "h3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement.",
+    "h2b": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and expressive, talking to a close friend with genuine emotion, natural conversational pacing.",
+    "k1": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion.",
+    "k2": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, excited and enthusiastic storytelling tone at high intensity, like sharing great news with a friend. Crisp clear diction, fast lively pacing. Warm and conversational, stressing the key words and numbers with excitement.",
+    "k3": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion.",
+    "m1a": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Very expressive and animated, like telling a close friend big news. Strong stress on key words and numbers, crisp clear enunciation, fast lively pacing with dynamic rises and falls in pitch.",
+    "m1b": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Very expressive and animated, like telling a close friend big news. Strong stress on key words and numbers, crisp clear enunciation, fast lively pacing with dynamic rises and falls in pitch.",
+    "m2a": "Charismatic Indian male content creator in his 40s with a North Indian accent. Deep, rich voice. High energy and genuine emotion, punchy delivery that stresses every important word and number. Crisp clear diction, fast pace, short dramatic pauses.",
+    "m2b": "Charismatic Indian male content creator in his 40s with a North Indian accent. Deep, rich voice. High energy and genuine emotion, punchy delivery that stresses every important word and number. Crisp clear diction, fast pace, short dramatic pauses.",
+    "m3a": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion.",
+    "m3b": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion.",
+    "k1s": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion."
   },
-  {
-   "id": "R12a2",
-   "text": "<excited> You can get... seven hundred and fifty rupees off one Blink-it order! If you pay with an RBL credit card this December. But RBL's terms say the order has to be... five thousand nine hundred and ninety nine or more.",
-   "max_tokens": 2600
+  "seeds": {
+    "f3": 20261210,
+    "f3d": 20261213,
+    "f3x": 20261213,
+    "h1": 20261213,
+    "h2": 20261213,
+    "h3": 20261213,
+    "h2b": 20261210,
+    "k1": 20261213,
+    "k2": 20261213,
+    "k3": 20261210,
+    "m1a": 20261213,
+    "m1b": 20261211,
+    "m2a": 20261213,
+    "m2b": 20261211,
+    "m3a": 20261213,
+    "m3b": 20261211,
+    "k1s": 20261214
   },
-  {
-   "id": "R13c2",
-   "text": "Every change, before it hits your bill, is on coffer dot gold. Now send this to the friend who pays only the minimum!",
-   "max_tokens": 2600
+  "lines": [
+    {
+      "id": "R11a",
+      "text": "<excited> Five thousand rupees off... a new laptop! And you can even use an Axis debit card. It's right there in Axis's own terms: credit and debit cards, on Lenovo's online store.",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R11b2",
+      "text": "So open the Lenovo link from Axis, add the laptop, and use the code before you pay. But there's a catch. Legion, Yoga and ThinkPad models may not get it. And it won't work on a Rue-pay credit card through UPI.",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R11c",
+      "text": "And the last day? The thirty first of December! Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who's buying a laptop this month!",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R12a",
+      "text": "<excited> You can get... seven hundred and fifty rupees off one Blinkit order! If you pay with an RBL credit card this December. But RBL's terms say the order has to be... five thousand nine hundred and ninety nine or more.",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R12b",
+      "text": "A smaller order gets just one hundred and fifty off, and that code also works just once a month. So do the whole month's groceries in one go: six thousand in one order, and you get... seven hundred and fifty off! Just remember, it doesn't work on milk, gift cards, gold and silver coins, or baby products.",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R12c",
+      "text": "Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who orders from Blinkit every single day!",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R13a",
+      "text": "Forty two percent a year! That's where two starter credit products are moving. YES Bank's credit line on UPI was three percent a month, and from the fourteenth December bill, it's... three point five! And EMI now needs a bill above five thousand, when it used to be one thousand.",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R13b",
+      "text": "DCB's Novio card goes to the same... forty two percent from first January, and its fuel surcharge waiver ends. Close it within two years, and you pay... five hundred and ninety nine rupees. So pay the full bill, because if you carry a balance, DCB charges interest from the day you swiped.",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R13c",
+      "text": "Every change, before it hits your bill, is on coffer dot gold. Now send this to the friend who pays only the minimum!",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R14a",
+      "text": "<excited> You get three X rewards on UPI! But only if you pay more than... two thousand at a time. IDFC FIRST's offers page just says three X reward points on UPI transactions.",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R14b",
+      "text": "But the card's own page says three X only on UPI spends above two thousand, and one X on everything at two thousand or less. So your three hundred rupee food order? One X. Your chai, your auto, your recharge? Just one X. And every reward point is worth... twenty five paise.",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R14c",
+      "text": "Every card's fine print is on coffer dot gold. Now send this to the friend who pays everything by UPI!",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R15a",
+      "text": "<excited> You can get... three hundred rupees off your Air India flight home with an HDFC card, and even a debit card works! HDFC's offer page says three hundred off domestic, one thousand off international, and up to... three thousand off business class!",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R15b",
+      "text": "It works on credit or debit, and only co-branded HDFC cards are left out. Just start from the Avail Now link on HDFC's offer page. And the last day? The thirty first of December!",
+      "max_tokens": 2600
+    },
+    {
+      "id": "R15c",
+      "text": "Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who's flying home for New Year!",
+      "max_tokens": 2600
+    }
+  ],
+  "sampling": {
+    "h2": {
+      "temperature": 0.5
+    },
+    "h3": {
+      "temperature": 0.55
+    },
+    "h2b": {
+      "temperature": 0.5
+    },
+    "k1": {
+      "temperature": 0.45
+    },
+    "k2": {
+      "temperature": 0.45
+    },
+    "k3": {
+      "temperature": 0.45
+    },
+    "m1a": {
+      "temperature": 0.5
+    },
+    "m1b": {
+      "temperature": 0.5
+    },
+    "m2a": {
+      "temperature": 0.5
+    },
+    "m2b": {
+      "temperature": 0.5
+    },
+    "m3a": {
+      "temperature": 0.6
+    },
+    "m3b": {
+      "temperature": 0.6
+    },
+    "k1s": {
+      "temperature": 0.45
+    }
   }
- ],
- "sampling": {
-  "h2": {
-   "temperature": 0.5
-  },
-  "h3": {
-   "temperature": 0.55
-  },
-  "h2b": {
-   "temperature": 0.5
-  },
-  "k1": {
-   "temperature": 0.45
-  },
-  "k2": {
-   "temperature": 0.45
-  },
-  "k3": {
-   "temperature": 0.45
-  },
-  "m1a": {
-   "temperature": 0.5
-  },
-  "m1b": {
-   "temperature": 0.5
-  },
-  "m2a": {
-   "temperature": 0.5
-  },
-  "m2b": {
-   "temperature": 0.5
-  },
-  "m3a": {
-   "temperature": 0.6
-  },
-  "m3b": {
-   "temperature": 0.6
-  },
-  "k1s": {
-   "temperature": 0.45
-  }
- }
 }
