@@ -59,9 +59,10 @@ def main():
         seed = (jobs.get('seeds') or {}).get(speaker)
         if seed is not None: torch.manual_seed(int(seed))  # same seed for every line of a voice: steadier voice across lines
         t1 = time.time()
+        samp = dict(SAMPLING[model_name]); samp.update((jobs.get('sampling') or {}).get(speaker) or {})  # a test voice may set its own
         with torch.no_grad():
             y = lm.generate(x, attention_mask=torch.ones_like(x), max_new_tokens=int(line.get('max_tokens', 900)), do_sample=True,
-                            eos_token_id=[EOS_SPEECH, EOA], pad_token_id=tok.pad_token_id or 128263, **SAMPLING[model_name])
+                            eos_token_id=[EOS_SPEECH, EOA], pad_token_id=tok.pad_token_id or 128263, **samp)
         gen = y[0][len(ids):].tolist()
         dt = time.time() - t1
         audio = decode(snac, gen)
