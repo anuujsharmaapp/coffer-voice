@@ -1,5 +1,5 @@
 {
- "note": "Test 19 (11 Dec 2026, 12:35 AM IST): Anuj 12:24 AM 'Voice D is good. But it's flat. That's it. You gotta turn up the notch for emotions, empahsize, stress on words, enunciations etc' - D's script with more lift (<excited> also on the payoff, '!' on the money lines, '...' before each figure); m1 = D's description asking for expression, stress and enunciation, m2 = a creator-style description, m3 = D's own description at temperature 0.6; two seeds each. D (k1) and every earlier voice unchanged.",
+ "note": "Test 18b (11 Dec 2026, 12:55 AM IST): voice D retakes for three booked-reel lines both read-back models heard wrong in Test 18 - 'Blinkit' (blanket / blinket; written Blink-it), 'coffer dot gold' (coffer.co / koffa.co; a fresh seed) and 'Axis's Lenovo link' (access is; now 'the Lenovo link from Axis'); k1 and k1s (same words and settings, seed 20261214).",
  "voices": {
   "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
   "f3d": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
@@ -16,7 +16,8 @@
   "m2a": "Charismatic Indian male content creator in his 40s with a North Indian accent. Deep, rich voice. High energy and genuine emotion, punchy delivery that stresses every important word and number. Crisp clear diction, fast pace, short dramatic pauses.",
   "m2b": "Charismatic Indian male content creator in his 40s with a North Indian accent. Deep, rich voice. High energy and genuine emotion, punchy delivery that stresses every important word and number. Crisp clear diction, fast pace, short dramatic pauses.",
   "m3a": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion.",
-  "m3b": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion."
+  "m3b": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion.",
+  "k1s": "Realistic male voice in his late 40s with a North Indian accent. Low pitch, deep warm timbre. Excited and energetic, fast lively pacing, talking to a close friend with genuine emotion."
  },
  "seeds": {
   "f3": 20261210,
@@ -34,22 +35,23 @@
   "m2a": 20261213,
   "m2b": 20261211,
   "m3a": 20261213,
-  "m3b": 20261211
+  "m3b": 20261211,
+  "k1s": 20261214
  },
  "lines": [
   {
-   "id": "Z1e",
-   "text": "<excited> Okay listen, RBL credit card users! Blinkit is giving you... seven hundred and fifty rupees off! On one order, all of December!",
+   "id": "R11b2",
+   "text": "So open the Lenovo link from Axis, add the laptop, and use the code before you pay. But there's a catch. Legion, Yoga and ThinkPad models may not get it. And it won't work on a Rue-pay credit card through UPI.",
    "max_tokens": 2600
   },
   {
-   "id": "Z2e",
-   "text": "But there's a catch. We read RBL's own terms. Your order has to be... five thousand nine hundred and ninety nine or more! Anything smaller? Only one hundred and fifty off. And just once a month!",
+   "id": "R12a2",
+   "text": "<excited> You can get... seven hundred and fifty rupees off one Blink-it order! If you pay with an RBL credit card this December. But RBL's terms say the order has to be... five thousand nine hundred and ninety nine or more.",
    "max_tokens": 2600
   },
   {
-   "id": "Z3e",
-   "text": "So do the whole month's groceries in one go. Six thousand rupees, one order, and <excited> boom! Seven hundred and fifty off! Milk and gift cards don't count, so leave them out. Every card's offers are on coffer dot gold. Send this to your friend who orders from Blinkit every single day!",
+   "id": "R13c2",
+   "text": "Every change, before it hits your bill, is on coffer dot gold. Now send this to the friend who pays only the minimum!",
    "max_tokens": 2600
   }
  ],
@@ -89,6 +91,9 @@
   },
   "m3b": {
    "temperature": 0.6
+  },
+  "k1s": {
+   "temperature": 0.45
   }
  }
 }
