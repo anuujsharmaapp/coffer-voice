@@ -3,7 +3,7 @@
 import json, os, sys
 from gradio_client import Client
 
-SPACES = sys.argv[1:] or ["zerogpu-aoti/wan2-2-fp8da-aoti", "Lightricks/ltx-video-distilled", "zerogpu-aoti/wan2-2-fp8da-aoti-faster"]
+SPACES = sys.argv[1:] or ["Lightricks/LTX-2-3"]
 tok = os.environ.get("HF_TOKEN") or None
 for s in SPACES:
     print(f"===== {s}", flush=True)
