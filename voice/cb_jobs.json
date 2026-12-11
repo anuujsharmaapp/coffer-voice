@@ -1,9 +1,10 @@
 {
- "note": "Test 22 (11 Dec 2026 ~11:40 AM IST; Anuj 11:26 AM: \"Voice F-voice D is great but you have to make it more and more human, excited and narrative. It shouldn't sound at all robotic or AI. We are headed in the right direction.\"). Chatterbox again: the talk rewritten as a story a friend tells (same facts), stronger emotion (exaggeration 1.2 / 1.5, temperature 0.9), and a second reference cut from voice F's own take (ref f - our own synthetic voice, never a person). W = the whole talk in one go (no joins). Test 21d before it: 13-15 Dec retakes (run 48718722511). Test 22b (11 Dec ~12:00 PM IST): exaggeration 1.5 garbled words (ThinkBad, coffer.go) and the whole-talk takes looped or misread near the end, so: parts only, ref d, variants c (1.0) and g (1.1, cfg 0.3, temperature 0.85), three seeds, the story-like words kept, 'Every card offer' -> 'Every offer' (heard 'car offer'), UPI at the end as 'U. P. I.'. Test 23 (11 Dec ~12:35 PM IST): F2's hook with the money first (the reel's first words carry the money): N1b, three seeds, ref d, variant c - ready if Anuj picks F2. Test 23b (11 Dec ~12:35 PM IST): 14 Dec's M2 - 'U-P-I' mid-sentence came out 'UP. I' with a hitch; three spellings, two seeds each. Test 23c (11 Dec ~1:05 PM IST): 14 Dec's M1 - its second 'U-P-I' (mid-sentence) came out 'UP. I' and 'three X reward' as 'three act reward'; M2c's 'you-pee-eye' read clean in both models, so M1 retaken with it, three seeds. Test 24 (11 Dec ~3:10 PM IST): the reels agent's 16-17 Dec story parts (its 1:52 PM run could not push here), voiced by the main chat; Q1b/Q2b try ICICI as 'eye-see-eye-see-eye' beside 'I-C-I-C-I' (a mid-sentence hyphen spelling hitched for UPI).",
+ "note": "Test 22 (11 Dec 2026 ~11:40 AM IST; Anuj 11:26 AM: \"Voice F-voice D is great but you have to make it more and more human, excited and narrative. It shouldn't sound at all robotic or AI. We are headed in the right direction.\"). Chatterbox again: the talk rewritten as a story a friend tells (same facts), stronger emotion (exaggeration 1.2 / 1.5, temperature 0.9), and a second reference cut from voice F's own take (ref f - our own synthetic voice, never a person). W = the whole talk in one go (no joins). Test 21d before it: 13-15 Dec retakes (run 48718722511). Test 22b (11 Dec ~12:00 PM IST): exaggeration 1.5 garbled words (ThinkBad, coffer.go) and the whole-talk takes looped or misread near the end, so: parts only, ref d, variants c (1.0) and g (1.1, cfg 0.3, temperature 0.85), three seeds, the story-like words kept, 'Every card offer' -> 'Every offer' (heard 'car offer'), UPI at the end as 'U. P. I.'. Test 23 (11 Dec ~12:35 PM IST): F2's hook with the money first (the reel's first words carry the money): N1b, three seeds, ref d, variant c - ready if Anuj picks F2. Test 23b (11 Dec ~12:35 PM IST): 14 Dec's M2 - 'U-P-I' mid-sentence came out 'UP. I' with a hitch; three spellings, two seeds each. Test 23c (11 Dec ~1:05 PM IST): 14 Dec's M1 - its second 'U-P-I' (mid-sentence) came out 'UP. I' and 'three X reward' as 'three act reward'; M2c's 'you-pee-eye' read clean in both models, so M1 retaken with it, three seeds. Test 24 (11 Dec ~3:10 PM IST): the reels agent's 16-17 Dec story parts (its 1:52 PM run could not push here), voiced by the main chat; Q1b/Q2b try ICICI as 'eye-see-eye-see-eye' beside 'I-C-I-C-I' (a mid-sentence hyphen spelling hitched for UPI). Test 25 (11 Dec ~5:35 PM IST): Anuj 5:26 PM 'Voice F2 we are almost there. The starting part is a little robotic still... the script isn't good at all' -> a new Lenovo script (question/interjection hooks H1-H4, body B1/B2, close C) in ref d and in ref f2 (voice/ref/f2_10.wav: the first 10 s of F2's own lively middle part, Test 22b dc_N2_s20261231 - our own synthetic voice).",
  "refs": {
   "d": "voice/ref/d10.wav",
   "v3": "voice/ref/v3_10.wav",
-  "f": "voice/ref/f10.wav"
+  "f": "voice/ref/f10.wav",
+  "f2": "voice/ref/f2_10.wav"
  },
  "variants": {
   "a": {
@@ -38,42 +39,38 @@
   }
  },
  "seeds": [
-  20261242,
-  20261243,
-  20261244
+  20261245,
+  20261246,
+  20261247
  ],
  "lines": [
   {
-   "id": "P1",
-   "text": "Five percent back on food delivery and online groceries... and the card is free for the first year! That's Kotak's Cashback Plus card, for a limited time. It's right there on their own page!"
+   "id": "H1",
+   "text": "Buying a new laptop this December? Wait! Don't pay full price. Lenovo's own store has an extra five thousand rupees off... with an Axis card!"
   },
   {
-   "id": "P2",
-   "text": "But we read the fine print. Groceries in a shop? Just half a percent back. You can cash out only after five hundred points. And from the second year, it's seven hundred and fifty rupees... unless you spend two lakh in that year."
+   "id": "H2",
+   "text": "Hold on! If you're buying a laptop this month, don't pay full price. Lenovo's own store has an extra five thousand rupees off... with an Axis card!"
   },
   {
-   "id": "P3",
-   "text": "So if you order in every week, that's free money for a whole year! Just check your spends before the second year. Every card's fees and cashback, straight from the bank, are on coffer dot gold. Now send this to your roommate who orders dinner every single night!"
+   "id": "H3",
+   "text": "So listen... buying a new laptop this December? Don't pay full price! Lenovo's own store has an extra five thousand rupees off... with an Axis card!"
   },
   {
-   "id": "Q1",
-   "text": "Three hundred rupees off... your New Year's Eve food order! If you've got the Amazon Pay I-C-I-C-I card, there's a Swiggy offer for you, all of December."
+   "id": "H4",
+   "text": "Wait! Before you buy that new laptop... there's an extra five thousand rupees off on Lenovo's own store, with an Axis card!"
   },
   {
-   "id": "Q1b",
-   "text": "Three hundred rupees off... your New Year's Eve food order! If you've got the Amazon Pay eye-see-eye-see-eye card, there's a Swiggy offer for you, all of December."
+   "id": "B1",
+   "text": "And here's the best part... it works on your Axis debit card too! Not just credit. It's right there in Axis's own terms. Here's how. Open the Lenovo link on Axis Bank's offer page, add your laptop, and put in this code before you pay."
   },
   {
-   "id": "Q2",
-   "text": "We checked it on I-C-I-C-I Bank's own page. Seven point five percent off, up to three hundred rupees, on food orders of five hundred and ninety nine or more. So your usual six hundred rupee order? Just forty five off."
+   "id": "B2",
+   "text": "But there's a catch. Legion, Yoga and ThinkPad models may not get it. And paying with an Axis Roo-pay credit card on you-pee-eye? That won't work."
   },
   {
-   "id": "Q2b",
-   "text": "We checked it on eye-see-eye-see-eye Bank's own page. Seven point five percent off, up to three hundred rupees, on food orders of five hundred and ninety nine or more. So your usual six hundred rupee order? Just forty five off."
-  },
-  {
-   "id": "Q3",
-   "text": "So put the whole party in one order! Four thousand rupees in a single order, and you get the full three hundred off. This month's offers, from every bank, are on coffer dot gold. Now send this to whoever's hosting New Year's Eve!"
+   "id": "C",
+   "text": "You've got till the thirty first of December. Every offer like this, in the bank's own words, is on coffer dot gold. So send this to that one friend who keeps saying they'll buy a new laptop next month!"
   }
  ]
 }
