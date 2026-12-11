@@ -19,22 +19,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {ref: f2, variant: c, lines: "H01,H02,H03,H04", accent: ""}
-          - {ref: f2, variant: c, lines: "H05,H06,H07,H08", accent: ""}
-          - {ref: f2, variant: c, lines: "H09,H10,H11,H12", accent: ""}
-          - {ref: f2, variant: c, lines: "H13,X01,X02,X05", accent: ""}
-          - {ref: f2, variant: z, lines: "H01,H02,H03,H04", accent: ""}
-          - {ref: f2, variant: z, lines: "H05,H06,H07,H08", accent: ""}
-          - {ref: f2, variant: z, lines: "H09,H10,H11,H12", accent: ""}
-          - {ref: f2, variant: z, lines: "H13,X01,X02,X05", accent: ""}
-          - {ref: f2, variant: c, lines: "H01,H02,H03,H04", accent: "n1"}
-          - {ref: f2, variant: c, lines: "H05,H06,H07,H08", accent: "n1"}
-          - {ref: f2, variant: c, lines: "H09,H10,H11,H12", accent: "n1"}
-          - {ref: f2, variant: c, lines: "H13,X01,X02,X05", accent: "n1"}
-          - {ref: f2, variant: z, lines: "H01,H02,H03,H04", accent: "n1"}
-          - {ref: f2, variant: z, lines: "H05,H06,H07,H08", accent: "n1"}
-          - {ref: f2, variant: z, lines: "H09,H10,H11,H12", accent: "n1"}
-          - {ref: f2, variant: z, lines: "H13,X01,X02,X05", accent: "n1"}
+          - {ref: f2, variant: c, lines: "H12b,X12b", accent: ""}
+          - {ref: f2, variant: z, lines: "H12b,X12b", accent: ""}
+          - {ref: f2, variant: c, lines: "H12b,X12b", accent: "n1"}
+          - {ref: f2, variant: z, lines: "H12b,X12b", accent: "n1"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
@@ -84,7 +72,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: ['_H0', '_H1|_X']
+        part: ['12b']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
