@@ -19,11 +19,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {ref: d, variant: c, lines: "U"}
-          - {ref: d, variant: c, lines: "M"}
+          - {ref: d, variant: c, lines: "U1,M"}
           - {ref: d, variant: c, lines: "T"}
-          - {ref: v3, variant: b, lines: "U"}
-          - {ref: v3, variant: b, lines: "M"}
+          - {ref: v3, variant: b, lines: "U1,M"}
           - {ref: v3, variant: b, lines: "T"}
     steps:
       - uses: actions/checkout@v4
@@ -46,7 +44,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: out-${{ matrix.ref }}-${{ matrix.variant }}-${{ matrix.lines }}
+          name: out-${{ matrix.ref }}-${{ matrix.variant }}-${{ strategy.job-index }}
           path: out/
           if-no-files-found: warn
   collect:

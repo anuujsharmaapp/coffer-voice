@@ -1,5 +1,5 @@
 {
-  "note": "Test 21 (11 Dec 2026, Anuj 9:30 AM IST: \"The voice need more humanize it is still sounding AI and robotic. Add emotions, enunciations and keep it excited and conversational. Right now the voice is completley robotic. It has to be completely human.\"). Chatterbox (Resemble AI, MIT licence, English) with its emotion control. The voice comes from a 10-second clip of OUR OWN synthetic voices made by Maya1 from a text description - voice D (ref d) and voice 3 (ref v3) - never a real person. Lines = today's (Lenovo x Axis) and tomorrow's (Blinkit x RBL) reels, the same words as their voice D stories, no sound tags. Test 21b (11 Dec ~10:15 AM IST): retakes of today's Lenovo hook and catch for the three liveliest voices (dc, v3b, v3c) - 'off...' set apart (heard as 'of'), RuPay spelled Roo-pay (heard 'Rupe'), UPI as U. P. I. (heard 'UBI'). Test 21c (11 Dec ~10:35 AM IST): the 13, 14 and 15 Dec booked reels in voices F (ref d, variant c) and G (ref v3, variant b), ready for a quick swap if Anuj picks one; acronyms spelled out (U. P. I., E. M. I., I.D.F.C., H. D. F. C.) and 'off...' set apart.",
+  "note": "Test 21 (11 Dec 2026, Anuj 9:30 AM IST: \"The voice need more humanize it is still sounding AI and robotic. Add emotions, enunciations and keep it excited and conversational. Right now the voice is completley robotic. It has to be completely human.\"). Chatterbox (Resemble AI, MIT licence, English) with its emotion control. The voice comes from a 10-second clip of OUR OWN synthetic voices made by Maya1 from a text description - voice D (ref d) and voice 3 (ref v3) - never a real person. Lines = today's (Lenovo x Axis) and tomorrow's (Blinkit x RBL) reels, the same words as their voice D stories, no sound tags. Test 21b (11 Dec ~10:15 AM IST): retakes of today's Lenovo hook and catch for the three liveliest voices (dc, v3b, v3c) - 'off...' set apart (heard as 'of'), RuPay spelled Roo-pay (heard 'Rupe'), UPI as U. P. I. (heard 'UBI'). Test 21c (11 Dec ~10:35 AM IST): the 13, 14 and 15 Dec booked reels in voices F (ref d, variant c) and G (ref v3, variant b), ready for a quick swap if Anuj picks one; acronyms spelled out (U. P. I., E. M. I., I.D.F.C., H. D. F. C.) and 'off...' set apart. Test 21d (11 Dec ~10:45 AM IST): retakes for 13-15 Dec - UPI as U-P-I (U. P. I. came out spaced), I-D-F-C, paise as pie-say, 'off,' pauses on the Air India figures, new seeds for 'card offer' (dc said 'car offer').",
   "refs": {
     "d": "voice/ref/d10.wav",
     "v3": "voice/ref/v3_10.wav"
@@ -22,41 +22,29 @@
     }
   },
   "seeds": [
-    20261225,
-    20261226
+    20261227,
+    20261228
   ],
   "lines": [
     {
       "id": "U1",
-      "text": "Forty two percent a year! That's where two starter credit products are moving. YES Bank's credit line on U. P. I. was three percent a month, and from the fourteenth December bill, it's three point five."
-    },
-    {
-      "id": "U2",
-      "text": "And E. M. I. now needs a bill above five thousand, when it used to be one thousand. DCB's Novio card goes to the same forty two percent from first January, and its fuel surcharge waiver ends. Close it within two years, and you pay five hundred and ninety nine rupees."
-    },
-    {
-      "id": "U3",
-      "text": "So pay the full bill, because if you carry a balance, DCB charges interest from the day you swiped. Every change, before it hits your bill, is on coffer dot gold. Now send this to the friend who pays only the minimum!"
+      "text": "Forty two percent a year! That's where two starter credit products are moving. YES Bank's credit line on U-P-I was three percent a month, and from the fourteenth December bill, it's three point five."
     },
     {
       "id": "M1",
-      "text": "You get three X rewards on U. P. I.! But only if you pay more than two thousand at a time. I.D.F.C. First's offers page just says three X reward points on U. P. I. transactions."
+      "text": "You get three X rewards on U-P-I! But only if you pay more than two thousand at a time. I-D-F-C First's offers page just says three X reward points on U-P-I transactions."
     },
     {
       "id": "M2",
-      "text": "But the card's own page says three X only on U. P. I. spends above two thousand, and one X on everything at two thousand or less. So your three hundred rupee food order? One X! Your chai, your auto, your recharge? Just one X."
+      "text": "But the card's own page says three X only on U-P-I spends above two thousand, and one X on everything at two thousand or less. So your three hundred rupee food order? One X! Your chai, your auto, your recharge? Just one X."
     },
     {
       "id": "M3",
-      "text": "And every reward point is worth twenty five paise. Every card's fine print is on coffer dot gold. Now send this to the friend who pays everything by U. P. I.!"
+      "text": "And every reward point is worth twenty five pie-say. Every card's fine print is on coffer dot gold. Now send this to the friend who pays everything by U-P-I!"
     },
     {
       "id": "T1",
-      "text": "You can get three hundred rupees off... your Air India flight home with an H. D. F. C. card, and even a debit card works! H. D. F. C.'s offer page says three hundred off domestic, one thousand off international, and up to three thousand off business class."
-    },
-    {
-      "id": "T2",
-      "text": "It works on credit or debit, and only co-branded H. D. F. C. cards are left out. Just start from the Avail Now link on H. D. F. C.'s offer page."
+      "text": "You can get three hundred rupees off... your Air India flight home with an H. D. F. C. card, and even a debit card works! H. D. F. C.'s offer page says three hundred off, domestic. One thousand off, international. And up to three thousand off, business class."
     },
     {
       "id": "T3",
