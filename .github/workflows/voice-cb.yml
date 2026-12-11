@@ -19,12 +19,26 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {ref: d, variant: c, lines: "H"}
-          - {ref: f2, variant: c, lines: "H"}
-          - {ref: d, variant: c, lines: "B"}
-          - {ref: f2, variant: c, lines: "B"}
-          - {ref: d, variant: c, lines: "C"}
-          - {ref: f2, variant: c, lines: "C"}
+          - {ref: f2, variant: c, lines: "P1a"}
+          - {ref: d, variant: c, lines: "P1a"}
+          - {ref: f2, variant: c, lines: "P1b"}
+          - {ref: d, variant: c, lines: "P1b"}
+          - {ref: f2, variant: c, lines: "P2a"}
+          - {ref: d, variant: c, lines: "P2a"}
+          - {ref: f2, variant: c, lines: "P2k"}
+          - {ref: d, variant: c, lines: "P2k"}
+          - {ref: f2, variant: c, lines: "P3a"}
+          - {ref: d, variant: c, lines: "P3a"}
+          - {ref: f2, variant: c, lines: "P3k"}
+          - {ref: d, variant: c, lines: "P3k"}
+          - {ref: f2, variant: c, lines: "P4a"}
+          - {ref: d, variant: c, lines: "P4a"}
+          - {ref: f2, variant: c, lines: "P4k"}
+          - {ref: d, variant: c, lines: "P4k"}
+          - {ref: f2, variant: c, lines: "P5a"}
+          - {ref: d, variant: c, lines: "P5a"}
+          - {ref: f2, variant: c, lines: "P6a"}
+          - {ref: d, variant: c, lines: "P6a"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
