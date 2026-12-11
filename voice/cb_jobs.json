@@ -1,5 +1,5 @@
 {
- "note": "Test 31 (11 Dec 2026 ~9:35 PM IST): Anuj 9:23 PM picked B (accent clip n1, Maya1 described as a Delhi speaker, steering voice F's sound f2): \"B is great, just fix how they say thousand it sounds more like a South Indian. Only thousand isn't fine / Add proper spacing in the script / Add proper excitement / And finally improvise on script more too please\". Script F7 in 13 parts of one thought each (the join sets every pause); 'thousand' spelt five ways (thousand, thouzand, thouzend, thouzund, thou-zund) in U02/U04; variants c (1.0) and g (1.1) for more excitement; the phon job writes the sounds each 'thousand' take says (voice/phon.py).",
+ "note": "Test 31b (11 Dec 2026 ~9:55 PM IST): Test 31's 'thousand' takes all start with a plain t (Praat: 20-45 ms of breath after the release; the old B takes Anuj called South Indian: 20-30 ms) - North Indian 'thousand' is 'thau-zend' with a breathy th. Spellings that put an h after the t: t-housand, t'housand, thhousand. The phon job now writes timed sounds (phon2.py).",
  "refs": {
   "d": "voice/ref/d10.wav",
   "v3": "voice/ref/v3_10.wav",
@@ -53,89 +53,29 @@
  ],
  "lines": [
   {
-   "id": "U01",
-   "text": "Buying a Lenovo laptop this month? Stop!"
+   "id": "U02f",
+   "text": "Do this first... and save five t-housand rupees."
   },
   {
-   "id": "U02a",
-   "text": "Do this first... and save five thousand rupees."
+   "id": "U02g",
+   "text": "Do this first... and save five t'housand rupees."
   },
   {
-   "id": "U02b",
-   "text": "Do this first... and save five thouzand rupees."
+   "id": "U02h",
+   "text": "Do this first... and save five thhousand rupees."
   },
   {
-   "id": "U02c",
-   "text": "Do this first... and save five thouzend rupees."
+   "id": "U04f",
+   "text": "An extra five t-housand off, on Lenovo's own store..."
   },
   {
-   "id": "U02d",
-   "text": "Do this first... and save five thouzund rupees."
+   "id": "U04g",
+   "text": "An extra five t'housand off, on Lenovo's own store..."
   },
   {
-   "id": "U02e",
-   "text": "Do this first... and save five thou-zund rupees."
-  },
-  {
-   "id": "U03",
-   "text": "This is straight from Axis Bank's offer terms."
-  },
-  {
-   "id": "U04a",
-   "text": "An extra five thousand off, on Lenovo's own store..."
-  },
-  {
-   "id": "U04b",
-   "text": "An extra five thouzand off, on Lenovo's own store..."
-  },
-  {
-   "id": "U04c",
-   "text": "An extra five thouzend off, on Lenovo's own store..."
-  },
-  {
-   "id": "U04d",
-   "text": "An extra five thouzund off, on Lenovo's own store..."
-  },
-  {
-   "id": "U04e",
-   "text": "An extra five thou-zund off, on Lenovo's own store..."
-  },
-  {
-   "id": "U05",
-   "text": "And the best part? It works on Axis debit cards too!"
-  },
-  {
-   "id": "U06",
-   "text": "Here's how. Open Lenovo's site from the link in the offer terms."
-  },
-  {
-   "id": "U07",
-   "text": "Add your laptop. And when you check out... use this code."
-  },
-  {
-   "id": "U08",
-   "text": "Two small catches. Legion, Yoga and ThinkPad laptops may not get it."
-  },
-  {
-   "id": "U09",
-   "text": "And if you pay by credit card on U-P-I... it won't work."
-  },
-  {
-   "id": "U10",
-   "text": "The offer ends on the thirty first of December."
-  },
-  {
-   "id": "U11",
-   "text": "Most people will pay full price... don't be most people!"
-  },
-  {
-   "id": "U12",
-   "text": "Every offer like this, in the bank's own words, is on coffer dot gold."
-  },
-  {
-   "id": "U13",
-   "text": "Now send this to that one friend who's been buying a laptop next month... for a whole year!"
+   "id": "U04h",
+   "text": "An extra five thhousand off, on Lenovo's own store..."
   }
  ],
- "phon_match": "_U0[24][a-e]_"
+ "phon_match": "_U0[24][f-h]_"
 }

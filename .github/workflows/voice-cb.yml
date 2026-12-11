@@ -19,18 +19,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {ref: f2, variant: c, lines: "U01,U03,U05", accent: n1}
-          - {ref: f2, variant: c, lines: "U02a,U02b,U02c", accent: n1}
-          - {ref: f2, variant: c, lines: "U02d,U02e,U04a", accent: n1}
-          - {ref: f2, variant: c, lines: "U04b,U04c,U04d,U04e", accent: n1}
-          - {ref: f2, variant: c, lines: "U06,U07,U08,U09", accent: n1}
-          - {ref: f2, variant: c, lines: "U10,U11,U12,U13", accent: n1}
-          - {ref: f2, variant: g, lines: "U01,U03,U05", accent: n1}
-          - {ref: f2, variant: g, lines: "U02a,U02b,U02c", accent: n1}
-          - {ref: f2, variant: g, lines: "U02d,U02e,U04a", accent: n1}
-          - {ref: f2, variant: g, lines: "U04b,U04c,U04d,U04e", accent: n1}
-          - {ref: f2, variant: g, lines: "U06,U07,U08,U09", accent: n1}
-          - {ref: f2, variant: g, lines: "U10,U11,U12,U13", accent: n1}
+          - {ref: f2, variant: c, lines: "U02f,U04f", accent: n1}
+          - {ref: f2, variant: c, lines: "U02g,U04g", accent: n1}
+          - {ref: f2, variant: c, lines: "U02h,U04h", accent: n1}
+          - {ref: f2, variant: g, lines: "U02f,U04f", accent: n1}
+          - {ref: f2, variant: g, lines: "U02g,U04g", accent: n1}
+          - {ref: f2, variant: g, lines: "U02h,U04h", accent: n1}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
@@ -91,7 +85,7 @@ jobs:
           sudo apt-get install -y -q espeak-ng > /dev/null
           pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "transformers<5" phonemizer librosa soundfile
-          python voice/phon.py clips/out "$M" phon.json
+          python voice/phon2.py clips/out "$M" phon.json
           git init -q keep && cp phon.json keep/ && cd keep
           git config user.name "coffer-voice-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
