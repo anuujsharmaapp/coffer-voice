@@ -33,7 +33,8 @@ jobs:
         run: |
           git fetch -q origin "$BR"
           mkdir -p clips && GIT_INDEX_FILE=/tmp/phon-index git --work-tree=clips checkout FETCH_HEAD -- out
-          sudo apt-get install -y -q espeak-ng > /dev/null
+          sudo apt-get update -q > /dev/null || true
+          sudo apt-get install -y -q espeak-ng > /dev/null || (sleep 5; sudo apt-get install -y -q --fix-missing espeak-ng > /dev/null)
           pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "transformers<5" phonemizer librosa soundfile
           python voice/${SCRIPT:-phon.py} clips/out "$PAT" phon.json
