@@ -1,0 +1,21 @@
+{
+  "note": "Test 21 (11 Dec 2026, Anuj 9:30 AM IST: \"The voice need more humanize it is still sounding AI and robotic. Add emotions, enunciations and keep it excited and conversational. Right now the voice is completley robotic. It has to be completely human.\"). Chatterbox (Resemble AI, MIT licence, English) with its emotion control. The voice comes from a 10-second clip of OUR OWN synthetic voices made by Maya1 from a text description - voice D (ref d) and voice 3 (ref v3) - never a real person. Lines = today's (Lenovo x Axis) and tomorrow's (Blinkit x RBL) reels, the same words as their voice D stories, no sound tags.",
+  "refs": {
+    "d": "voice/ref/d10.wav",
+    "v3": "voice/ref/v3_10.wav"
+  },
+  "variants": {
+    "a": {"exaggeration": 0.6, "cfg_weight": 0.5, "temperature": 0.8},
+    "b": {"exaggeration": 0.8, "cfg_weight": 0.4, "temperature": 0.8},
+    "c": {"exaggeration": 1.0, "cfg_weight": 0.3, "temperature": 0.8}
+  },
+  "seeds": [20261221, 20261222],
+  "lines": [
+    {"id": "L1", "text": "Five thousand rupees off a new laptop! And you can even use an Axis debit card. It's right there in Axis's own terms: credit and debit cards, on Lenovo's online store."},
+    {"id": "L2", "text": "So open the Lenovo link from Axis, add the laptop, and use the code before you pay. But there's a catch: Legion, Yoga and ThinkPad models may not get it, and it won't work on a RuPay credit card through UPI."},
+    {"id": "L3", "text": "And the last day? The thirty first of December! Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who's buying a laptop this month!"},
+    {"id": "B1", "text": "You can get seven hundred and fifty rupees off one order on Blinkit, if you pay with an RBL credit card this December! But RBL's terms say the order has to be five thousand nine hundred and ninety nine or more."},
+    {"id": "B2", "text": "A smaller order gets just one hundred and fifty off, and that code also works just once a month. So do the whole month's groceries in one go: six thousand in one order, and you get seven hundred and fifty off!"},
+    {"id": "B3", "text": "Just remember, it doesn't work on milk, gift cards, gold and silver coins, or baby products. Every card offer, in the bank's own words, is on coffer dot gold. Now send this to the friend who orders from Blinkit every single day!"}
+  ]
+}
