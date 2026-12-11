@@ -1,0 +1,130 @@
+[
+ {
+  "file": "mtl_f2c-n1_H13_s20261267.wav",
+  "line": "H13",
+  "text": "और ये उस दोस्त को भेजो, जो साल भर से बोल रहा है, अगले महीने लैपटॉप ले लूँगा!",
+  "seed": 20261267,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 5.32,
+  "took": 32.1
+ },
+ {
+  "file": "mtl_f2c-n1_X01_s20261267.wav",
+  "line": "X01",
+  "text": "Axis Bank का card है, और Lenovo laptop लेने वाले हो?",
+  "seed": 20261267,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 3.96,
+  "took": 26.0
+ },
+ {
+  "file": "mtl_f2c-n1_X02_s20261267.wav",
+  "line": "X02",
+  "text": "एक second रुको! आपके five thousand rupees बच सकते हैं.",
+  "seed": 20261267,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 4.52,
+  "took": 27.8
+ },
+ {
+  "file": "mtl_f2c-n1_X05_s20261267.wav",
+  "line": "X05",
+  "text": "और सबसे मस्त बात? ये debit card पे भी चलेगा!",
+  "seed": 20261267,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 3.48,
+  "took": 23.8
+ },
+ {
+  "file": "mtl_f2c-n1_H13_s20261268.wav",
+  "line": "H13",
+  "text": "और ये उस दोस्त को भेजो, जो साल भर से बोल रहा है, अगले महीने लैपटॉप ले लूँगा!",
+  "seed": 20261268,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 9.84,
+  "took": 49.5
+ },
+ {
+  "file": "mtl_f2c-n1_X01_s20261268.wav",
+  "line": "X01",
+  "text": "Axis Bank का card है, और Lenovo laptop लेने वाले हो?",
+  "seed": 20261268,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 4.8,
+  "took": 28.8
+ },
+ {
+  "file": "mtl_f2c-n1_X02_s20261268.wav",
+  "line": "X02",
+  "text": "एक second रुको! आपके five thousand rupees बच सकते हैं.",
+  "seed": 20261268,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 4.4,
+  "took": 27.4
+ },
+ {
+  "file": "mtl_f2c-n1_X05_s20261268.wav",
+  "line": "X05",
+  "text": "और सबसे मस्त बात? ये debit card पे भी चलेगा!",
+  "seed": 20261268,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 4.36,
+  "took": 27.9
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "file": "mtl_f2z_H01_s20261267.wav",
+  "line": "H01",
+  "text": "एक्सिस बैंक का कार्ड है, और लेनोवो लैपटॉप लेने वाले हो?",
+  "seed": 20261267,
+  "ref": "f2",
+  "accent": null,
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 6.28,
+  "took": 59.6
+ },
+ {
+  "file": "mtl_f2z_H02_s20261267.wav",
+  "line": "H02",
+  "text": "एक सेकंड रुको! आपके फ़ाइव थाउज़ेंड रुपीज़ बच सकते हैं.",
+  "seed": 20261267,
+  "ref": "f2",
+  "accent": null,
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 4.24,
+  "took": 47.0
+ },
+ {
+  "file": "mtl_f2z_H03_s20261267.wav",
+  "line": "H03",
+  "text": "ये मैंने नहीं, एक्सिस बैंक ने खुद अपने ऑफ़र टर्म्स में लिखा है.",
+  "seed": 20261267,
+  "ref": "f2",
+  "accent": null,
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 6.12,
+  "took": 58.5
+ },
+ {
+  "file": "mtl_f2z_H04_s20261267.wav",
+  "line": "H04",
+  "text": "लेनोवो के अपने स्टोर पे, फ़ाइव थाउज़ेंड एक्स्ट्रा ऑफ़.",
+  "seed": 20261267,
+  "ref": "f2",
+  "accent": null,
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 4.36,
+  "took": 47.9
+ },
+ {
+  "file": "mtl_f2z_H01_s20261268.wav",
+  "line": "H01",
+  "text": "एक्सिस बैंक का कार्ड है, और लेनोवो लैपटॉप लेने वाले हो?",
+  "seed": 20261268,
+  "ref": "f2",
+  "accent": null,
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 4.28,
+  "took": 47.9
+ },
+ {
+  "file": "mtl_f2z_H02_s20261268.wav",
+  "line": "H02",
+  "text": "एक सेकंड रुको! आपके फ़ाइव थाउज़ेंड रुपीज़ बच सकते हैं.",
+  "seed": 20261268,
+  "ref": "f2",
+  "accent": null,
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 6.48,
+  "took": 61.7
+ },
+ {
+  "file": "mtl_f2z_H03_s20261268.wav",
+  "line": "H03",
+  "text": "ये मैंने नहीं, एक्सिस बैंक ने खुद अपने ऑफ़र टर्म्स में लिखा है.",
+  "seed": 20261268,
+  "ref": "f2",
+  "accent": null,
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 4.76,
+  "took": 50.1
+ },
+ {
+  "file": "mtl_f2z_H04_s20261268.wav",
+  "line": "H04",
+  "text": "लेनोवो के अपने स्टोर पे, फ़ाइव थाउज़ेंड एक्स्ट्रा ऑफ़.",
+  "seed": 20261268,
+  "ref": "f2",
+  "accent": null,
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 4.44,
+  "took": 47.7
+ }
+]

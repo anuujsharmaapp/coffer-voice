@@ -1,0 +1,130 @@
+[
+ {
+  "file": "mtl_f2z-n1_H09_s20261267.wav",
+  "line": "H09",
+  "text": "और यूपीआई पे क्रेडिट कार्ड से पे किया, तो नहीं चलेगा.",
+  "seed": 20261267,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 5.2,
+  "took": 54.7
+ },
+ {
+  "file": "mtl_f2z-n1_H10_s20261267.wav",
+  "line": "H10",
+  "text": "ऑफ़र थर्टी फ़र्स्ट दिसंबर तक ही है.",
+  "seed": 20261267,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 5.12,
+  "took": 53.8
+ },
+ {
+  "file": "mtl_f2z-n1_H11_s20261267.wav",
+  "line": "H11",
+  "text": "तो बाद में मत बोलना, किसी ने बताया नहीं!",
+  "seed": 20261267,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 4.52,
+  "took": 50.5
+ },
+ {
+  "file": "mtl_f2z-n1_H12_s20261267.wav",
+  "line": "H12",
+  "text": "ऐसे सारे ऑफ़र्स, बैंक के अपने शब्दों में, कॉफ़र डॉट गोल्ड पे मिलेंगे.",
+  "seed": 20261267,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 6.48,
+  "took": 62.5
+ },
+ {
+  "file": "mtl_f2z-n1_H09_s20261268.wav",
+  "line": "H09",
+  "text": "और यूपीआई पे क्रेडिट कार्ड से पे किया, तो नहीं चलेगा.",
+  "seed": 20261268,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 4.32,
+  "took": 46.6
+ },
+ {
+  "file": "mtl_f2z-n1_H10_s20261268.wav",
+  "line": "H10",
+  "text": "ऑफ़र थर्टी फ़र्स्ट दिसंबर तक ही है.",
+  "seed": 20261268,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 4.88,
+  "took": 52.0
+ },
+ {
+  "file": "mtl_f2z-n1_H11_s20261268.wav",
+  "line": "H11",
+  "text": "तो बाद में मत बोलना, किसी ने बताया नहीं!",
+  "seed": 20261268,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 4.08,
+  "took": 46.5
+ },
+ {
+  "file": "mtl_f2z-n1_H12_s20261268.wav",
+  "line": "H12",
+  "text": "ऐसे सारे ऑफ़र्स, बैंक के अपने शब्दों में, कॉफ़र डॉट गोल्ड पे मिलेंगे.",
+  "seed": 20261268,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "z",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.0,
+   "temperature": 0.8
+  },
+  "seconds": 5.12,
+  "took": 54.0
+ }
+]
