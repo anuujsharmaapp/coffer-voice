@@ -1,0 +1,114 @@
+[
+ {
+  "file": "cb_dc_U1_s20261227.wav",
+  "line": "U1",
+  "seed": 20261227,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 12.08,
+  "took": 108.8
+ },
+ {
+  "file": "cb_dc_M1_s20261227.wav",
+  "line": "M1",
+  "seed": 20261227,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 11.4,
+  "took": 90.0
+ },
+ {
+  "file": "cb_dc_M2_s20261227.wav",
+  "line": "M2",
+  "seed": 20261227,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 13.8,
+  "took": 111.3
+ },
+ {
+  "file": "cb_dc_M3_s20261227.wav",
+  "line": "M3",
+  "seed": 20261227,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 9.84,
+  "took": 82.7
+ },
+ {
+  "file": "cb_dc_U1_s20261228.wav",
+  "line": "U1",
+  "seed": 20261228,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 11.32,
+  "took": 94.8
+ },
+ {
+  "file": "cb_dc_M1_s20261228.wav",
+  "line": "M1",
+  "seed": 20261228,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 11.6,
+  "took": 99.6
+ },
+ {
+  "file": "cb_dc_M2_s20261228.wav",
+  "line": "M2",
+  "seed": 20261228,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 13.88,
+  "took": 114.6
+ },
+ {
+  "file": "cb_dc_M3_s20261228.wav",
+  "line": "M3",
+  "seed": 20261228,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 8.0,
+  "took": 68.4
+ }
+]
