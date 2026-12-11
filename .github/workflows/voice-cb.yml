@@ -4,7 +4,7 @@ name: voice-cb
 on:
   push:
     branches: [main]
-    paths: ['voice/cb_jobs.json', 'voice/gen_cb.py', '.github/workflows/voice-cb.yml']
+    paths: ['voice/cb_jobs.json', 'voice/gen_cb.py', 'voice/phon.py', '.github/workflows/voice-cb.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,18 +19,18 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {ref: f2, variant: c, lines: "S1,S2,S3", accent: n1}
-          - {ref: f2, variant: c, lines: "S4,S5,S6,S7", accent: n1}
-          - {ref: f2, variant: p, lines: "S1,S2,S3", accent: n1}
-          - {ref: f2, variant: p, lines: "S4,S5,S6,S7", accent: n1}
-          - {ref: f2, variant: c, lines: "S1,S2,S3", accent: n2}
-          - {ref: f2, variant: c, lines: "S4,S5,S6,S7", accent: n2}
-          - {ref: f2, variant: p, lines: "S1,S2,S3", accent: n2}
-          - {ref: f2, variant: p, lines: "S4,S5,S6,S7", accent: n2}
-          - {ref: f2, variant: c, lines: "S1,S2,S3", accent: ag}
-          - {ref: f2, variant: c, lines: "S4,S5,S6,S7", accent: ag}
-          - {ref: f2, variant: p, lines: "S1,S2,S3", accent: ag}
-          - {ref: f2, variant: p, lines: "S4,S5,S6,S7", accent: ag}
+          - {ref: f2, variant: c, lines: "U01,U03,U05", accent: n1}
+          - {ref: f2, variant: c, lines: "U02a,U02b,U02c", accent: n1}
+          - {ref: f2, variant: c, lines: "U02d,U02e,U04a", accent: n1}
+          - {ref: f2, variant: c, lines: "U04b,U04c,U04d,U04e", accent: n1}
+          - {ref: f2, variant: c, lines: "U06,U07,U08,U09", accent: n1}
+          - {ref: f2, variant: c, lines: "U10,U11,U12,U13", accent: n1}
+          - {ref: f2, variant: g, lines: "U01,U03,U05", accent: n1}
+          - {ref: f2, variant: g, lines: "U02a,U02b,U02c", accent: n1}
+          - {ref: f2, variant: g, lines: "U02d,U02e,U04a", accent: n1}
+          - {ref: f2, variant: g, lines: "U04b,U04c,U04d,U04e", accent: n1}
+          - {ref: f2, variant: g, lines: "U06,U07,U08,U09", accent: n1}
+          - {ref: f2, variant: g, lines: "U10,U11,U12,U13", accent: n1}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
@@ -71,3 +71,29 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add out && git commit -qm "Voice clips from run ${{ github.run_id }}"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/voice-out-${{ github.run_id }}
+  phon:
+    # Test 31: the sounds (IPA) the takes named by cb_jobs.json "phon_match" really say (voice/phon.py) -> branch phon-out-<run>
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Phonemes
+        run: |
+          M=$(python -c "import json;print(json.load(open('voice/cb_jobs.json')).get('phon_match',''))")
+          if [ -z "$M" ]; then echo "no phon_match"; exit 0; fi
+          git fetch -q origin voice-out-${{ github.run_id }}
+          mkdir -p clips && GIT_INDEX_FILE=/tmp/phon-index git --work-tree=clips checkout FETCH_HEAD -- out
+          sudo apt-get install -y -q espeak-ng > /dev/null
+          pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "transformers<5" phonemizer librosa soundfile
+          python voice/phon.py clips/out "$M" phon.json
+          git init -q keep && cp phon.json keep/ && cd keep
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add phon.json && git commit -qm "Phonemes for run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/phon-out-${{ github.run_id }}
