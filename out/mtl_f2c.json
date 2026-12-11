@@ -1,0 +1,66 @@
+[
+ {
+  "file": "mtl_f2c_H12b_s20261267.wav",
+  "line": "H12b",
+  "text": "ऐसे सारे ऑफ़र्स, बैंक के एग्ज़ैक्ट वर्ड्स में, कॉफ़र डॉट गोल्ड पे मिलेंगे.",
+  "seed": 20261267,
+  "ref": "f2",
+  "accent": null,
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 6.6,
+  "took": 31.0
+ },
+ {
+  "file": "mtl_f2c_X12b_s20261267.wav",
+  "line": "X12b",
+  "text": "ऐसे सारे offers, बैंक के exact words में, coffer dot gold पे मिलेंगे.",
+  "seed": 20261267,
+  "ref": "f2",
+  "accent": null,
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 6.92,
+  "took": 31.9
+ },
+ {
+  "file": "mtl_f2c_H12b_s20261268.wav",
+  "line": "H12b",
+  "text": "ऐसे सारे ऑफ़र्स, बैंक के एग्ज़ैक्ट वर्ड्स में, कॉफ़र डॉट गोल्ड पे मिलेंगे.",
+  "seed": 20261268,
+  "ref": "f2",
+  "accent": null,
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 6.36,
+  "took": 29.7
+ },
+ {
+  "file": "mtl_f2c_X12b_s20261268.wav",
+  "line": "X12b",
+  "text": "ऐसे सारे offers, बैंक के exact words में, coffer dot gold पे मिलेंगे.",
+  "seed": 20261268,
+  "ref": "f2",
+  "accent": null,
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 7.04,
+  "took": 32.1
+ }
+]
