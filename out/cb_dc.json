@@ -1,0 +1,72 @@
+[
+ {
+  "file": "cb_dc_Q2_s20261252.wav",
+  "line": "Q2",
+  "seed": 20261252,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 7.76,
+  "took": 84.1
+ },
+ {
+  "file": "cb_dc_Q2_s20261253.wav",
+  "line": "Q2",
+  "seed": 20261253,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 8.6,
+  "took": 76.3
+ },
+ {
+  "file": "cb_dc_Q2_s20261254.wav",
+  "line": "Q2",
+  "seed": 20261254,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 7.4,
+  "took": 67.3
+ },
+ {
+  "file": "cb_dc_Q2_s20261255.wav",
+  "line": "Q2",
+  "seed": 20261255,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 8.12,
+  "took": 73.1
+ },
+ {
+  "file": "cb_dc_Q2_s20261256.wav",
+  "line": "Q2",
+  "seed": 20261256,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 7.72,
+  "took": 70.1
+ }
+]
