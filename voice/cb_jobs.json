@@ -1,5 +1,5 @@
 {
-  "note": "Test 22 (11 Dec 2026 ~11:40 AM IST; Anuj 11:26 AM: \"Voice F-voice D is great but you have to make it more and more human, excited and narrative. It shouldn't sound at all robotic or AI. We are headed in the right direction.\"). Chatterbox again: the talk rewritten as a story a friend tells (same facts), stronger emotion (exaggeration 1.2 / 1.5, temperature 0.9), and a second reference cut from voice F's own take (ref f - our own synthetic voice, never a person). W = the whole talk in one go (no joins). Test 21d before it: 13-15 Dec retakes (run 48718722511). Test 22b (11 Dec ~12:00 PM IST): exaggeration 1.5 garbled words (ThinkBad, coffer.go) and the whole-talk takes looped or misread near the end, so: parts only, ref d, variants c (1.0) and g (1.1, cfg 0.3, temperature 0.85), three seeds, the story-like words kept, 'Every card offer' -> 'Every offer' (heard 'car offer'), UPI at the end as 'U. P. I.'. Test 23 (11 Dec ~12:35 PM IST): F2's hook with the money first (the reel's first words carry the money): N1b, three seeds, ref d, variant c - ready if Anuj picks F2.",
+  "note": "Test 22 (11 Dec 2026 ~11:40 AM IST; Anuj 11:26 AM: \"Voice F-voice D is great but you have to make it more and more human, excited and narrative. It shouldn't sound at all robotic or AI. We are headed in the right direction.\"). Chatterbox again: the talk rewritten as a story a friend tells (same facts), stronger emotion (exaggeration 1.2 / 1.5, temperature 0.9), and a second reference cut from voice F's own take (ref f - our own synthetic voice, never a person). W = the whole talk in one go (no joins). Test 21d before it: 13-15 Dec retakes (run 48718722511). Test 22b (11 Dec ~12:00 PM IST): exaggeration 1.5 garbled words (ThinkBad, coffer.go) and the whole-talk takes looped or misread near the end, so: parts only, ref d, variants c (1.0) and g (1.1, cfg 0.3, temperature 0.85), three seeds, the story-like words kept, 'Every card offer' -> 'Every offer' (heard 'car offer'), UPI at the end as 'U. P. I.'. Test 23 (11 Dec ~12:35 PM IST): F2's hook with the money first (the reel's first words carry the money): N1b, three seeds, ref d, variant c - ready if Anuj picks F2. Test 23b (11 Dec ~12:35 PM IST): 14 Dec's M2 - 'U-P-I' mid-sentence came out 'UP. I' with a hitch; three spellings, two seeds each.",
   "refs": {
     "d": "voice/ref/d10.wav",
     "v3": "voice/ref/v3_10.wav",
@@ -38,14 +38,21 @@
     }
   },
   "seeds": [
-    20261234,
-    20261235,
-    20261236
+    20261237,
+    20261238
   ],
   "lines": [
     {
-      "id": "N1b",
-      "text": "Five thousand rupees off... a new laptop! Okay, so this one's actually really good. You can even use an Axis debit card. Not just credit. Debit! It's right there in Axis's own terms."
+      "id": "M2a",
+      "text": "But the card's own page says three X only on UPI spends above two thousand, and one X on everything at two thousand or less. So your three hundred rupee food order? One X! Your chai, your auto, your recharge? Just one X."
+    },
+    {
+      "id": "M2b",
+      "text": "But the card's own page says three X only on U P I spends above two thousand, and one X on everything at two thousand or less. So your three hundred rupee food order? One X! Your chai, your auto, your recharge? Just one X."
+    },
+    {
+      "id": "M2c",
+      "text": "But the card's own page says three X only on you-pee-eye spends above two thousand, and one X on everything at two thousand or less. So your three hundred rupee food order? One X! Your chai, your auto, your recharge? Just one X."
     }
   ]
 }
