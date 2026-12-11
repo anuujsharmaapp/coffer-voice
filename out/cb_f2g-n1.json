@@ -1,0 +1,137 @@
+[
+ {
+  "file": "cb_f2g-n1_U01_s20261264.wav",
+  "line": "U01",
+  "seed": 20261264,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 2.76,
+  "took": 26.3
+ },
+ {
+  "file": "cb_f2g-n1_U03_s20261264.wav",
+  "line": "U03",
+  "seed": 20261264,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 3.84,
+  "took": 32.0
+ },
+ {
+  "file": "cb_f2g-n1_U05_s20261264.wav",
+  "line": "U05",
+  "seed": 20261264,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 3.32,
+  "took": 29.1
+ },
+ {
+  "file": "cb_f2g-n1_U01_s20261265.wav",
+  "line": "U01",
+  "seed": 20261265,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 2.52,
+  "took": 24.4
+ },
+ {
+  "file": "cb_f2g-n1_U03_s20261265.wav",
+  "line": "U03",
+  "seed": 20261265,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 3.6,
+  "took": 30.5
+ },
+ {
+  "file": "cb_f2g-n1_U05_s20261265.wav",
+  "line": "U05",
+  "seed": 20261265,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 3.4,
+  "took": 28.6
+ },
+ {
+  "file": "cb_f2g-n1_U01_s20261266.wav",
+  "line": "U01",
+  "seed": 20261266,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 3.12,
+  "took": 28.4
+ },
+ {
+  "file": "cb_f2g-n1_U03_s20261266.wav",
+  "line": "U03",
+  "seed": 20261266,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 3.76,
+  "took": 30.0
+ },
+ {
+  "file": "cb_f2g-n1_U05_s20261266.wav",
+  "line": "U05",
+  "seed": 20261266,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 3.48,
+  "took": 29.4
+ }
+]
