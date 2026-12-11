@@ -1,0 +1,128 @@
+[
+ {
+  "file": "cb_dg_N1_s20261231.wav",
+  "line": "N1",
+  "seed": 20261231,
+  "ref": "d",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 11.56,
+  "took": 101.2
+ },
+ {
+  "file": "cb_dg_N2_s20261231.wav",
+  "line": "N2",
+  "seed": 20261231,
+  "ref": "d",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 12.4,
+  "took": 95.7
+ },
+ {
+  "file": "cb_dg_N3_s20261231.wav",
+  "line": "N3",
+  "seed": 20261231,
+  "ref": "d",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 9.56,
+  "took": 74.3
+ },
+ {
+  "file": "cb_dg_N1_s20261232.wav",
+  "line": "N1",
+  "seed": 20261232,
+  "ref": "d",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 11.16,
+  "took": 86.2
+ },
+ {
+  "file": "cb_dg_N2_s20261232.wav",
+  "line": "N2",
+  "seed": 20261232,
+  "ref": "d",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 14.2,
+  "took": 110.6
+ },
+ {
+  "file": "cb_dg_N3_s20261232.wav",
+  "line": "N3",
+  "seed": 20261232,
+  "ref": "d",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 9.4,
+  "took": 75.4
+ },
+ {
+  "file": "cb_dg_N1_s20261233.wav",
+  "line": "N1",
+  "seed": 20261233,
+  "ref": "d",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 11.04,
+  "took": 86.0
+ },
+ {
+  "file": "cb_dg_N2_s20261233.wav",
+  "line": "N2",
+  "seed": 20261233,
+  "ref": "d",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 14.88,
+  "took": 116.9
+ },
+ {
+  "file": "cb_dg_N3_s20261233.wav",
+  "line": "N3",
+  "seed": 20261233,
+  "ref": "d",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 9.6,
+  "took": 81.3
+ }
+]

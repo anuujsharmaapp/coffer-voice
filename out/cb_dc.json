@@ -1,0 +1,128 @@
+[
+ {
+  "file": "cb_dc_N1_s20261231.wav",
+  "line": "N1",
+  "seed": 20261231,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 10.72,
+  "took": 93.7
+ },
+ {
+  "file": "cb_dc_N2_s20261231.wav",
+  "line": "N2",
+  "seed": 20261231,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 12.8,
+  "took": 96.3
+ },
+ {
+  "file": "cb_dc_N3_s20261231.wav",
+  "line": "N3",
+  "seed": 20261231,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 10.08,
+  "took": 76.5
+ },
+ {
+  "file": "cb_dc_N1_s20261232.wav",
+  "line": "N1",
+  "seed": 20261232,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 10.8,
+  "took": 81.6
+ },
+ {
+  "file": "cb_dc_N2_s20261232.wav",
+  "line": "N2",
+  "seed": 20261232,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 13.44,
+  "took": 100.6
+ },
+ {
+  "file": "cb_dc_N3_s20261232.wav",
+  "line": "N3",
+  "seed": 20261232,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 9.6,
+  "took": 74.5
+ },
+ {
+  "file": "cb_dc_N1_s20261233.wav",
+  "line": "N1",
+  "seed": 20261233,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 10.44,
+  "took": 79.3
+ },
+ {
+  "file": "cb_dc_N2_s20261233.wav",
+  "line": "N2",
+  "seed": 20261233,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 14.72,
+  "took": 110.7
+ },
+ {
+  "file": "cb_dc_N3_s20261233.wav",
+  "line": "N3",
+  "seed": 20261233,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 9.76,
+  "took": 74.7
+ }
+]
