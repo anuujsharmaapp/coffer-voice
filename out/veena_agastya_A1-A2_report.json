@@ -1,0 +1,18 @@
+[
+ {
+  "file": "veena_agastya_A1.wav",
+  "tokens": 561,
+  "secs": 135.0,
+  "tok_per_s": 4.16,
+  "audio_s": 6.83,
+  "ended": true
+ },
+ {
+  "file": "veena_agastya_A2.wav",
+  "tokens": 736,
+  "secs": 178.1,
+  "tok_per_s": 4.13,
+  "audio_s": 8.96,
+  "ended": true
+ }
+]

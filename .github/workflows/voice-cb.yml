@@ -19,16 +19,18 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {ref: f2, variant: c, lines: "R1"}
-          - {ref: f2, variant: p, lines: "R1"}
-          - {ref: f2, variant: c, lines: "R2"}
-          - {ref: f2, variant: p, lines: "R2"}
-          - {ref: f2, variant: c, lines: "R3"}
-          - {ref: f2, variant: p, lines: "R3"}
-          - {ref: f2, variant: c, lines: "R4"}
-          - {ref: f2, variant: p, lines: "R4"}
-          - {ref: f2, variant: c, lines: "R5"}
-          - {ref: f2, variant: p, lines: "R5"}
+          - {ref: f2, variant: c, lines: "S1,S2,S3", accent: n1}
+          - {ref: f2, variant: c, lines: "S4,S5,S6,S7", accent: n1}
+          - {ref: f2, variant: p, lines: "S1,S2,S3", accent: n1}
+          - {ref: f2, variant: p, lines: "S4,S5,S6,S7", accent: n1}
+          - {ref: f2, variant: c, lines: "S1,S2,S3", accent: n2}
+          - {ref: f2, variant: c, lines: "S4,S5,S6,S7", accent: n2}
+          - {ref: f2, variant: p, lines: "S1,S2,S3", accent: n2}
+          - {ref: f2, variant: p, lines: "S4,S5,S6,S7", accent: n2}
+          - {ref: f2, variant: c, lines: "S1,S2,S3", accent: ag}
+          - {ref: f2, variant: c, lines: "S4,S5,S6,S7", accent: ag}
+          - {ref: f2, variant: p, lines: "S1,S2,S3", accent: ag}
+          - {ref: f2, variant: p, lines: "S4,S5,S6,S7", accent: ag}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
@@ -46,11 +48,11 @@ jobs:
       - name: Speak
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
-        run: python voice/gen_cb.py ${{ matrix.ref }} ${{ matrix.variant }} out "${{ matrix.lines }}"
+        run: python voice/gen_cb.py ${{ matrix.ref }} ${{ matrix.variant }} out "${{ matrix.lines }}" "${{ matrix.accent }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: out-${{ matrix.ref }}-${{ matrix.variant }}-${{ strategy.job-index }}
+          name: out-${{ matrix.ref }}-${{ matrix.variant }}-${{ matrix.accent }}-${{ strategy.job-index }}
           path: out/
           if-no-files-found: warn
   collect:
