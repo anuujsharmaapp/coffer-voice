@@ -1,0 +1,137 @@
+[
+ {
+  "file": "cb_f2p-ag_S1_s20261261.wav",
+  "line": "S1",
+  "seed": 20261261,
+  "ref": "f2",
+  "accent": "ag",
+  "variant": "p",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.7
+  },
+  "seconds": 7.36,
+  "took": 41.1
+ },
+ {
+  "file": "cb_f2p-ag_S2_s20261261.wav",
+  "line": "S2",
+  "seed": 20261261,
+  "ref": "f2",
+  "accent": "ag",
+  "variant": "p",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.7
+  },
+  "seconds": 8.96,
+  "took": 48.8
+ },
+ {
+  "file": "cb_f2p-ag_S3_s20261261.wav",
+  "line": "S3",
+  "seed": 20261261,
+  "ref": "f2",
+  "accent": "ag",
+  "variant": "p",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.7
+  },
+  "seconds": 7.0,
+  "took": 40.4
+ },
+ {
+  "file": "cb_f2p-ag_S1_s20261262.wav",
+  "line": "S1",
+  "seed": 20261262,
+  "ref": "f2",
+  "accent": "ag",
+  "variant": "p",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.7
+  },
+  "seconds": 6.92,
+  "took": 39.4
+ },
+ {
+  "file": "cb_f2p-ag_S2_s20261262.wav",
+  "line": "S2",
+  "seed": 20261262,
+  "ref": "f2",
+  "accent": "ag",
+  "variant": "p",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.7
+  },
+  "seconds": 9.16,
+  "took": 51.3
+ },
+ {
+  "file": "cb_f2p-ag_S3_s20261262.wav",
+  "line": "S3",
+  "seed": 20261262,
+  "ref": "f2",
+  "accent": "ag",
+  "variant": "p",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.7
+  },
+  "seconds": 6.92,
+  "took": 38.6
+ },
+ {
+  "file": "cb_f2p-ag_S1_s20261263.wav",
+  "line": "S1",
+  "seed": 20261263,
+  "ref": "f2",
+  "accent": "ag",
+  "variant": "p",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.7
+  },
+  "seconds": 6.84,
+  "took": 39.0
+ },
+ {
+  "file": "cb_f2p-ag_S2_s20261263.wav",
+  "line": "S2",
+  "seed": 20261263,
+  "ref": "f2",
+  "accent": "ag",
+  "variant": "p",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.7
+  },
+  "seconds": 9.6,
+  "took": 52.6
+ },
+ {
+  "file": "cb_f2p-ag_S3_s20261263.wav",
+  "line": "S3",
+  "seed": 20261263,
+  "ref": "f2",
+  "accent": "ag",
+  "variant": "p",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.7
+  },
+  "seconds": 7.0,
+  "took": 39.1
+ }
+]
