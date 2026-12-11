@@ -1,5 +1,5 @@
 {
-  "note": "Test 22 (11 Dec 2026 ~11:40 AM IST; Anuj 11:26 AM: \"Voice F-voice D is great but you have to make it more and more human, excited and narrative. It shouldn't sound at all robotic or AI. We are headed in the right direction.\"). Chatterbox again: the talk rewritten as a story a friend tells (same facts), stronger emotion (exaggeration 1.2 / 1.5, temperature 0.9), and a second reference cut from voice F's own take (ref f - our own synthetic voice, never a person). W = the whole talk in one go (no joins). Test 21d before it: 13-15 Dec retakes (run 48718722511). Test 22b (11 Dec ~12:00 PM IST): exaggeration 1.5 garbled words (ThinkBad, coffer.go) and the whole-talk takes looped or misread near the end, so: parts only, ref d, variants c (1.0) and g (1.1, cfg 0.3, temperature 0.85), three seeds, the story-like words kept, 'Every card offer' -> 'Every offer' (heard 'car offer'), UPI at the end as 'U. P. I.'.",
+  "note": "Test 22 (11 Dec 2026 ~11:40 AM IST; Anuj 11:26 AM: \"Voice F-voice D is great but you have to make it more and more human, excited and narrative. It shouldn't sound at all robotic or AI. We are headed in the right direction.\"). Chatterbox again: the talk rewritten as a story a friend tells (same facts), stronger emotion (exaggeration 1.2 / 1.5, temperature 0.9), and a second reference cut from voice F's own take (ref f - our own synthetic voice, never a person). W = the whole talk in one go (no joins). Test 21d before it: 13-15 Dec retakes (run 48718722511). Test 22b (11 Dec ~12:00 PM IST): exaggeration 1.5 garbled words (ThinkBad, coffer.go) and the whole-talk takes looped or misread near the end, so: parts only, ref d, variants c (1.0) and g (1.1, cfg 0.3, temperature 0.85), three seeds, the story-like words kept, 'Every card offer' -> 'Every offer' (heard 'car offer'), UPI at the end as 'U. P. I.'. Test 23 (11 Dec ~12:35 PM IST): F2's hook with the money first (the reel's first words carry the money): N1b, three seeds, ref d, variant c - ready if Anuj picks F2.",
   "refs": {
     "d": "voice/ref/d10.wav",
     "v3": "voice/ref/v3_10.wav",
@@ -38,22 +38,14 @@
     }
   },
   "seeds": [
-    20261231,
-    20261232,
-    20261233
+    20261234,
+    20261235,
+    20261236
   ],
   "lines": [
     {
-      "id": "N1",
-      "text": "Okay, so this one's actually really good! Five thousand rupees off... a new laptop! And you can even use an Axis debit card. Not just credit. Debit! It's right there in Axis's own terms."
-    },
-    {
-      "id": "N2",
-      "text": "So all you do is open the Lenovo link from Axis, add the laptop, and put in the code before you pay. Just one catch though. Legion, Yoga and ThinkPad models? They may not get it. And it won't work on a Roo-pay credit card through U. P. I."
-    },
-    {
-      "id": "N3",
-      "text": "And you've got till the thirty first of December! Every offer, in the bank's own words, is on coffer dot gold. Now go send this to that one friend who's buying a laptop this month!"
+      "id": "N1b",
+      "text": "Five thousand rupees off... a new laptop! Okay, so this one's actually really good. You can even use an Axis debit card. Not just credit. Debit! It's right there in Axis's own terms."
     }
   ]
 }
