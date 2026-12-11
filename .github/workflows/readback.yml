@@ -1,0 +1,38 @@
+name: readback
+# Test 32 (11 Dec 2026): read Hinglish takes back in Hindi (voice/readback.py: Whisper large-v3-turbo, faster-whisper int8),
+# started by hand through the REST API: inputs branch = voice-out-<run id>, pattern = a file-name regex.
+# Results go to branch readback-<this run id>.
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: clips branch (voice-out-<run id>)
+        required: true
+      pattern:
+        description: file name regex
+        required: true
+permissions:
+  contents: write
+jobs:
+  readback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Read back
+        env:
+          BR: ${{ inputs.branch }}
+          PAT: ${{ inputs.pattern }}
+        run: |
+          git fetch -q origin "$BR"
+          mkdir -p clips && GIT_INDEX_FILE=/tmp/rb-index git --work-tree=clips checkout FETCH_HEAD -- out
+          pip install -q faster-whisper==1.1.1 requests
+          python voice/readback.py clips/out "$PAT" rb.json hi
+          git init -q keep && cp rb.json keep/ && cd keep
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rb.json && git commit -qm "Hindi read-back of $BR ($PAT)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/readback-${{ github.run_id }}
