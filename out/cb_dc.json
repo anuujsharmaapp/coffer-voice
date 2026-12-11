@@ -1,0 +1,44 @@
+[
+ {
+  "file": "cb_dc_M1a_s20261239.wav",
+  "line": "M1a",
+  "seed": 20261239,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 12.04,
+  "took": 85.0
+ },
+ {
+  "file": "cb_dc_M1a_s20261240.wav",
+  "line": "M1a",
+  "seed": 20261240,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 10.44,
+  "took": 65.4
+ },
+ {
+  "file": "cb_dc_M1a_s20261241.wav",
+  "line": "M1a",
+  "seed": 20261241,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 11.4,
+  "took": 71.6
+ }
+]
