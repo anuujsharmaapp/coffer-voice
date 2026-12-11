@@ -19,26 +19,24 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {ref: f2, variant: c, lines: "P1a"}
-          - {ref: d, variant: c, lines: "P1a"}
-          - {ref: f2, variant: c, lines: "P1b"}
-          - {ref: d, variant: c, lines: "P1b"}
-          - {ref: f2, variant: c, lines: "P2a"}
-          - {ref: d, variant: c, lines: "P2a"}
-          - {ref: f2, variant: c, lines: "P2k"}
-          - {ref: d, variant: c, lines: "P2k"}
-          - {ref: f2, variant: c, lines: "P3a"}
-          - {ref: d, variant: c, lines: "P3a"}
-          - {ref: f2, variant: c, lines: "P3k"}
-          - {ref: d, variant: c, lines: "P3k"}
-          - {ref: f2, variant: c, lines: "P4a"}
-          - {ref: d, variant: c, lines: "P4a"}
-          - {ref: f2, variant: c, lines: "P4k"}
-          - {ref: d, variant: c, lines: "P4k"}
-          - {ref: f2, variant: c, lines: "P5a"}
-          - {ref: d, variant: c, lines: "P5a"}
-          - {ref: f2, variant: c, lines: "P6a"}
-          - {ref: d, variant: c, lines: "P6a"}
+          - {ref: f2, variant: c, lines: "Q1"}
+          - {ref: d, variant: c, lines: "Q1"}
+          - {ref: f2, variant: p, lines: "Q1"}
+          - {ref: f2, variant: c, lines: "Q2"}
+          - {ref: d, variant: c, lines: "Q2"}
+          - {ref: f2, variant: p, lines: "Q2"}
+          - {ref: f2, variant: c, lines: "Q3"}
+          - {ref: d, variant: c, lines: "Q3"}
+          - {ref: f2, variant: p, lines: "Q3"}
+          - {ref: f2, variant: c, lines: "Q4"}
+          - {ref: d, variant: c, lines: "Q4"}
+          - {ref: f2, variant: p, lines: "Q4"}
+          - {ref: f2, variant: c, lines: "Q5"}
+          - {ref: d, variant: c, lines: "Q5"}
+          - {ref: f2, variant: p, lines: "Q5"}
+          - {ref: f2, variant: c, lines: "Q6"}
+          - {ref: d, variant: c, lines: "Q6"}
+          - {ref: f2, variant: p, lines: "Q6"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
