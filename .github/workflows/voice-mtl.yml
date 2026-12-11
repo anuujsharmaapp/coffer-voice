@@ -19,10 +19,18 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {ref: f2, variant: c, lines: "H12b,X12b", accent: ""}
-          - {ref: f2, variant: z, lines: "H12b,X12b", accent: ""}
-          - {ref: f2, variant: c, lines: "H12b,X12b", accent: "n1"}
-          - {ref: f2, variant: z, lines: "H12b,X12b", accent: "n1"}
+          - {ref: f2, variant: c, lines: "M01,M02,M03,M04", accent: "n1"}
+          - {ref: f2, variant: c, lines: "M05,M06,M07,M08", accent: "n1"}
+          - {ref: f2, variant: c, lines: "M09,N09,M10,M11", accent: "n1"}
+          - {ref: f2, variant: c, lines: "M12,M13", accent: "n1"}
+          - {ref: f2, variant: g, lines: "M01,M02,M03,M04", accent: "n1"}
+          - {ref: f2, variant: g, lines: "M05,M06,M07,M08", accent: "n1"}
+          - {ref: f2, variant: g, lines: "M09,N09,M10,M11", accent: "n1"}
+          - {ref: f2, variant: g, lines: "M12,M13", accent: "n1"}
+          - {ref: f2, variant: e, lines: "M01,M02,M03,M04", accent: "n1"}
+          - {ref: f2, variant: e, lines: "M05,M06,M07,M08", accent: "n1"}
+          - {ref: f2, variant: e, lines: "M09,N09,M10,M11", accent: "n1"}
+          - {ref: f2, variant: e, lines: "M12,M13", accent: "n1"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
@@ -72,7 +80,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: ['12b']
+        part: ['_M0', '_M1|_N']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -84,7 +92,7 @@ jobs:
         run: |
           git fetch -q origin voice-out-${{ github.run_id }}
           mkdir -p clips && GIT_INDEX_FILE=/tmp/rb-index git --work-tree=clips checkout FETCH_HEAD -- out
-          pip install -q faster-whisper==1.1.1
+          pip install -q faster-whisper==1.1.1 requests
           python voice/readback.py clips/out "$PAT" rb.json hi
           N=$(echo "$PAT" | tr -c 'A-Za-z0-9' '_')
           git init -q keep && cp rb.json "keep/rb$N.json" && cd keep
@@ -92,3 +100,30 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add . && git commit -qm "Hindi read-back ($PAT) for run ${{ github.run_id }}"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/readback-${{ github.run_id }}$N
+  phon:
+    # the timed sounds (voice/phon2.py) of the takes named by mtl_jobs.json "phon_match" -> branch phon-out-<run>
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Phonemes
+        run: |
+          M=$(python -c "import json;print(json.load(open('voice/mtl_jobs.json')).get('phon_match',''))")
+          if [ -z "$M" ]; then echo "no phon_match"; exit 0; fi
+          git fetch -q origin voice-out-${{ github.run_id }}
+          mkdir -p clips && GIT_INDEX_FILE=/tmp/phon-index git --work-tree=clips checkout FETCH_HEAD -- out
+          sudo apt-get update -q > /dev/null || true
+          sudo apt-get install -y -q espeak-ng > /dev/null || (sleep 5; sudo apt-get install -y -q --fix-missing espeak-ng > /dev/null)
+          pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "transformers<5" phonemizer librosa soundfile
+          python voice/phon2.py clips/out "$M" phon.json
+          git init -q keep && cp phon.json keep/ && cd keep
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add phon.json && git commit -qm "Phonemes for run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/phon-out-${{ github.run_id }}
