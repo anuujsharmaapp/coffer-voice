@@ -1,0 +1,86 @@
+[
+ {
+  "file": "cb_v3b_U1_s20261225.wav",
+  "line": "U1",
+  "seed": 20261225,
+  "ref": "v3",
+  "variant": "b",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.8
+  },
+  "seconds": 14.0,
+  "took": 117.8
+ },
+ {
+  "file": "cb_v3b_U2_s20261225.wav",
+  "line": "U2",
+  "seed": 20261225,
+  "ref": "v3",
+  "variant": "b",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.8
+  },
+  "seconds": 16.48,
+  "took": 125.4
+ },
+ {
+  "file": "cb_v3b_U3_s20261225.wav",
+  "line": "U3",
+  "seed": 20261225,
+  "ref": "v3",
+  "variant": "b",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.8
+  },
+  "seconds": 12.08,
+  "took": 92.0
+ },
+ {
+  "file": "cb_v3b_U1_s20261226.wav",
+  "line": "U1",
+  "seed": 20261226,
+  "ref": "v3",
+  "variant": "b",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.8
+  },
+  "seconds": 11.84,
+  "took": 91.2
+ },
+ {
+  "file": "cb_v3b_U2_s20261226.wav",
+  "line": "U2",
+  "seed": 20261226,
+  "ref": "v3",
+  "variant": "b",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.8
+  },
+  "seconds": 15.92,
+  "took": 120.0
+ },
+ {
+  "file": "cb_v3b_U3_s20261226.wav",
+  "line": "U3",
+  "seed": 20261226,
+  "ref": "v3",
+  "variant": "b",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.8
+  },
+  "seconds": 12.16,
+  "took": 94.1
+ }
+]
