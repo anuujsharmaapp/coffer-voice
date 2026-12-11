@@ -1,5 +1,5 @@
 {
- "note": "Test 22 (11 Dec 2026 ~11:40 AM IST; Anuj 11:26 AM: \"Voice F-voice D is great but you have to make it more and more human, excited and narrative. It shouldn't sound at all robotic or AI. We are headed in the right direction.\"). Chatterbox again: the talk rewritten as a story a friend tells (same facts), stronger emotion (exaggeration 1.2 / 1.5, temperature 0.9), and a second reference cut from voice F's own take (ref f - our own synthetic voice, never a person). W = the whole talk in one go (no joins). Test 21d before it: 13-15 Dec retakes (run 48718722511). Test 22b (11 Dec ~12:00 PM IST): exaggeration 1.5 garbled words (ThinkBad, coffer.go) and the whole-talk takes looped or misread near the end, so: parts only, ref d, variants c (1.0) and g (1.1, cfg 0.3, temperature 0.85), three seeds, the story-like words kept, 'Every card offer' -> 'Every offer' (heard 'car offer'), UPI at the end as 'U. P. I.'. Test 23 (11 Dec ~12:35 PM IST): F2's hook with the money first (the reel's first words carry the money): N1b, three seeds, ref d, variant c - ready if Anuj picks F2. Test 23b (11 Dec ~12:35 PM IST): 14 Dec's M2 - 'U-P-I' mid-sentence came out 'UP. I' with a hitch; three spellings, two seeds each. Test 23c (11 Dec ~1:05 PM IST): 14 Dec's M1 - its second 'U-P-I' (mid-sentence) came out 'UP. I' and 'three X reward' as 'three act reward'; M2c's 'you-pee-eye' read clean in both models, so M1 retaken with it, three seeds. Test 24 (11 Dec ~3:10 PM IST): the reels agent's 16-17 Dec story parts (its 1:52 PM run could not push here), voiced by the main chat; Q1b/Q2b try ICICI as 'eye-see-eye-see-eye' beside 'I-C-I-C-I' (a mid-sentence hyphen spelling hitched for UPI). Test 25 (11 Dec ~5:35 PM IST): Anuj 5:26 PM 'Voice F2 we are almost there. The starting part is a little robotic still... the script isn't good at all' -> a new Lenovo script (question/interjection hooks H1-H4, body B1/B2, close C) in ref d and in ref f2 (voice/ref/f2_10.wav: the first 10 s of F2's own lively middle part, Test 22b dc_N2_s20261231 - our own synthetic voice). Test 26 (11 Dec ~6:25 PM IST): Anuj 6:14 PM 'still sounding robotic... pronunciations have to be perfect... proper spacing... make this script the best' -> F4 script (loss hook, 'here's the crazy part', 'here's exactly what you do', 'but careful', 'oh, and'), Axis also spelt 'Aksis' (heard 'access'), parts of 1-2 sentences, four seeds, refs d and f2. Test 27 (11 Dec ~8 PM IST): Anuj 7:44 PM 'make the script even better... make the voice pronounciations better... absolutely original by a human' -> F5 script (fewer hard words), variant p (exaggeration 0.8, cfg 0.4, temperature 0.7: steadier words) beside c, five seeds.",
+ "note": "Test 22 (11 Dec 2026 ~11:40 AM IST; Anuj 11:26 AM: \"Voice F-voice D is great but you have to make it more and more human, excited and narrative. It shouldn't sound at all robotic or AI. We are headed in the right direction.\"). Chatterbox again: the talk rewritten as a story a friend tells (same facts), stronger emotion (exaggeration 1.2 / 1.5, temperature 0.9), and a second reference cut from voice F's own take (ref f - our own synthetic voice, never a person). W = the whole talk in one go (no joins). Test 21d before it: 13-15 Dec retakes (run 48718722511). Test 22b (11 Dec ~12:00 PM IST): exaggeration 1.5 garbled words (ThinkBad, coffer.go) and the whole-talk takes looped or misread near the end, so: parts only, ref d, variants c (1.0) and g (1.1, cfg 0.3, temperature 0.85), three seeds, the story-like words kept, 'Every card offer' -> 'Every offer' (heard 'car offer'), UPI at the end as 'U. P. I.'. Test 23 (11 Dec ~12:35 PM IST): F2's hook with the money first (the reel's first words carry the money): N1b, three seeds, ref d, variant c - ready if Anuj picks F2. Test 23b (11 Dec ~12:35 PM IST): 14 Dec's M2 - 'U-P-I' mid-sentence came out 'UP. I' with a hitch; three spellings, two seeds each. Test 23c (11 Dec ~1:05 PM IST): 14 Dec's M1 - its second 'U-P-I' (mid-sentence) came out 'UP. I' and 'three X reward' as 'three act reward'; M2c's 'you-pee-eye' read clean in both models, so M1 retaken with it, three seeds. Test 24 (11 Dec ~3:10 PM IST): the reels agent's 16-17 Dec story parts (its 1:52 PM run could not push here), voiced by the main chat; Q1b/Q2b try ICICI as 'eye-see-eye-see-eye' beside 'I-C-I-C-I' (a mid-sentence hyphen spelling hitched for UPI). Test 25 (11 Dec ~5:35 PM IST): Anuj 5:26 PM 'Voice F2 we are almost there. The starting part is a little robotic still... the script isn't good at all' -> a new Lenovo script (question/interjection hooks H1-H4, body B1/B2, close C) in ref d and in ref f2 (voice/ref/f2_10.wav: the first 10 s of F2's own lively middle part, Test 22b dc_N2_s20261231 - our own synthetic voice). Test 26 (11 Dec ~6:25 PM IST): Anuj 6:14 PM 'still sounding robotic... pronunciations have to be perfect... proper spacing... make this script the best' -> F4 script (loss hook, 'here's the crazy part', 'here's exactly what you do', 'but careful', 'oh, and'), Axis also spelt 'Aksis' (heard 'access'), parts of 1-2 sentences, four seeds, refs d and f2. Test 27 (11 Dec ~8 PM IST): Anuj 7:44 PM 'make the script even better... make the voice pronounciations better... absolutely original by a human' -> F5 script (fewer hard words), variant p (exaggeration 0.8, cfg 0.4, temperature 0.7: steadier words) beside c, five seeds. Test 28 (11 Dec ~8:06 PM IST): RuPay spelt 'Roo-pay' comes out 'roo-pee' (both read-backs hear rupee in 28 of 30 takes) -> four new spellings, and one line that says 'credit card on UPI' (on UPI a credit card can only be RuPay).",
  "refs": {
   "d": "voice/ref/d10.wav",
   "v3": "voice/ref/v3_10.wav",
@@ -44,36 +44,31 @@
   }
  },
  "seeds": [
-  20261252,
-  20261253,
-  20261254,
-  20261255,
-  20261256
+  20261257,
+  20261258,
+  20261259,
+  20261260
  ],
  "lines": [
   {
-   "id": "Q1",
-   "text": "Don't buy a Lenovo laptop this month without doing this first. It'll save you five thousand rupees!"
+   "id": "R1",
+   "text": "Quick heads up, though. Legion, Yoga and ThinkPad laptops may not get it. And it won't work on a Roo Pay credit card through U-P-I."
   },
   {
-   "id": "Q2",
-   "text": "We found this in Axis Bank's offer terms. Lenovo's own store is giving an extra five thousand off... and it even works on Axis debit cards!"
+   "id": "R2",
+   "text": "Quick heads up, though. Legion, Yoga and ThinkPad laptops may not get it. And it won't work on a Rue Pay credit card through U-P-I."
   },
   {
-   "id": "Q3",
-   "text": "Getting it is easy. Open Lenovo's site from the link in the offer terms, add your laptop, and when you check out, use this code."
+   "id": "R3",
+   "text": "Quick heads up, though. Legion, Yoga and ThinkPad laptops may not get it. And it won't work on a Ru-Pay credit card through U-P-I."
   },
   {
-   "id": "Q4",
-   "text": "Quick heads up, though. Legion, Yoga and ThinkPad laptops may not get it. And it won't work on a Roo-pay credit card through U-P-I."
+   "id": "R4",
+   "text": "Quick heads up, though. Legion, Yoga and ThinkPad laptops may not get it. And it won't work on a Roo... Pay credit card through U-P-I."
   },
   {
-   "id": "Q5",
-   "text": "It ends on the thirty first of December, so don't wait too long. Every offer like this, in the bank's own words, is on coffer dot gold."
-  },
-  {
-   "id": "Q6",
-   "text": "Now send this to that one friend who's been buying a laptop next month... for a whole year!"
+   "id": "R5",
+   "text": "Quick heads up, though. Legion, Yoga and ThinkPad laptops may not get it. And if you pay by credit card on U-P-I... it won't work."
   }
  ]
 }

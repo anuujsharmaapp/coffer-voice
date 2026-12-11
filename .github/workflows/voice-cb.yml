@@ -19,24 +19,16 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {ref: f2, variant: c, lines: "Q1"}
-          - {ref: d, variant: c, lines: "Q1"}
-          - {ref: f2, variant: p, lines: "Q1"}
-          - {ref: f2, variant: c, lines: "Q2"}
-          - {ref: d, variant: c, lines: "Q2"}
-          - {ref: f2, variant: p, lines: "Q2"}
-          - {ref: f2, variant: c, lines: "Q3"}
-          - {ref: d, variant: c, lines: "Q3"}
-          - {ref: f2, variant: p, lines: "Q3"}
-          - {ref: f2, variant: c, lines: "Q4"}
-          - {ref: d, variant: c, lines: "Q4"}
-          - {ref: f2, variant: p, lines: "Q4"}
-          - {ref: f2, variant: c, lines: "Q5"}
-          - {ref: d, variant: c, lines: "Q5"}
-          - {ref: f2, variant: p, lines: "Q5"}
-          - {ref: f2, variant: c, lines: "Q6"}
-          - {ref: d, variant: c, lines: "Q6"}
-          - {ref: f2, variant: p, lines: "Q6"}
+          - {ref: f2, variant: c, lines: "R1"}
+          - {ref: f2, variant: p, lines: "R1"}
+          - {ref: f2, variant: c, lines: "R2"}
+          - {ref: f2, variant: p, lines: "R2"}
+          - {ref: f2, variant: c, lines: "R3"}
+          - {ref: f2, variant: p, lines: "R3"}
+          - {ref: f2, variant: c, lines: "R4"}
+          - {ref: f2, variant: p, lines: "R4"}
+          - {ref: f2, variant: c, lines: "R5"}
+          - {ref: f2, variant: p, lines: "R5"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
