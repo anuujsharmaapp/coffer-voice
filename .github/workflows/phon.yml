@@ -10,6 +10,10 @@ on:
       pattern:
         description: file name regex
         required: true
+      script:
+        description: phon.py (sounds) or phon2.py (sounds with timings)
+        required: false
+        default: phon2.py
 permissions:
   contents: write
 jobs:
@@ -25,13 +29,14 @@ jobs:
         env:
           BR: ${{ inputs.branch }}
           PAT: ${{ inputs.pattern }}
+          SCRIPT: ${{ inputs.script }}
         run: |
           git fetch -q origin "$BR"
           mkdir -p clips && GIT_INDEX_FILE=/tmp/phon-index git --work-tree=clips checkout FETCH_HEAD -- out
           sudo apt-get install -y -q espeak-ng > /dev/null
           pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "transformers<5" phonemizer librosa soundfile
-          python voice/phon.py clips/out "$PAT" phon.json
+          python voice/${SCRIPT:-phon.py} clips/out "$PAT" phon.json
           git init -q keep && cp phon.json keep/ && cd keep
           git config user.name "coffer-voice-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
