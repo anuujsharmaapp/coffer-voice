@@ -1,0 +1,39 @@
+name: phon
+# Test 31 (11 Dec 2026): the sounds (IPA) any past run's takes really say (voice/phon.py), started by hand through the REST API:
+# inputs branch = voice-out-<run id>, pattern = a file-name regex. Results go to branch phon-out-<this run id>.
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: clips branch (voice-out-<run id>)
+        required: true
+      pattern:
+        description: file name regex
+        required: true
+permissions:
+  contents: write
+jobs:
+  phon:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Phonemes
+        env:
+          BR: ${{ inputs.branch }}
+          PAT: ${{ inputs.pattern }}
+        run: |
+          git fetch -q origin "$BR"
+          mkdir -p clips && GIT_INDEX_FILE=/tmp/phon-index git --work-tree=clips checkout FETCH_HEAD -- out
+          sudo apt-get install -y -q espeak-ng > /dev/null
+          pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "transformers<5" phonemizer librosa soundfile
+          python voice/phon.py clips/out "$PAT" phon.json
+          git init -q keep && cp phon.json keep/ && cd keep
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add phon.json && git commit -qm "Phonemes for $BR ($PAT)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/phon-out-${{ github.run_id }}
