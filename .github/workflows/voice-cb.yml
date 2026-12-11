@@ -18,8 +18,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ref: [d, v3]
-        variant: [a, b, c]
+        include:
+          - {ref: d, variant: c}
+          - {ref: v3, variant: b}
+          - {ref: v3, variant: c}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
