@@ -19,9 +19,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {ref: d, variant: c}
-          - {ref: v3, variant: b}
-          - {ref: v3, variant: c}
+          - {ref: d, variant: c, lines: "U"}
+          - {ref: d, variant: c, lines: "M"}
+          - {ref: d, variant: c, lines: "T"}
+          - {ref: v3, variant: b, lines: "U"}
+          - {ref: v3, variant: b, lines: "M"}
+          - {ref: v3, variant: b, lines: "T"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
@@ -39,11 +42,11 @@ jobs:
       - name: Speak
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
-        run: python voice/gen_cb.py ${{ matrix.ref }} ${{ matrix.variant }} out
+        run: python voice/gen_cb.py ${{ matrix.ref }} ${{ matrix.variant }} out "${{ matrix.lines }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: out-${{ matrix.ref }}-${{ matrix.variant }}
+          name: out-${{ matrix.ref }}-${{ matrix.variant }}-${{ matrix.lines }}
           path: out/
           if-no-files-found: warn
   collect:

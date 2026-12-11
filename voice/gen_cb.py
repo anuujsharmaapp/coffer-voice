@@ -1,6 +1,6 @@
 """Test 21: speak voice/cb_jobs.json with Chatterbox (Resemble AI, MIT) on CPU.
 
-usage: python voice/gen_cb.py <ref key> <variant key> <out dir>
+usage: python voice/gen_cb.py <ref key> <variant key> <out dir> [<line id prefixes, comma separated>]
 
 The voice comes from a 10-second clip of one of OUR OWN synthetic voices (voice/ref/*.wav, made by Maya1 from a text
 description) - never a real person's recording. Each line is spoken once per seed; every clip and its settings are
@@ -20,6 +20,7 @@ from chatterbox.tts import ChatterboxTTS
 
 def main():
     ref_key, var_key, out = sys.argv[1], sys.argv[2], sys.argv[3]
+    only = [x for x in (sys.argv[4].split(",") if len(sys.argv) > 4 else []) if x]
     jobs = json.load(open("voice/cb_jobs.json"))
     ref = jobs["refs"][ref_key]
     v = jobs["variants"][var_key]
@@ -31,6 +32,8 @@ def main():
     rows = []
     for seed in jobs["seeds"]:
         for line in jobs["lines"]:
+            if only and not any(line["id"].startswith(o) for o in only):
+                continue
             torch.manual_seed(seed)
             random.seed(seed)
             np.random.seed(seed)
