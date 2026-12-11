@@ -1,0 +1,58 @@
+[
+ {
+  "file": "cb_v3b_L1_s20261223.wav",
+  "line": "L1",
+  "seed": 20261223,
+  "ref": "v3",
+  "variant": "b",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.8
+  },
+  "seconds": 11.96,
+  "took": 89.1
+ },
+ {
+  "file": "cb_v3b_L2_s20261223.wav",
+  "line": "L2",
+  "seed": 20261223,
+  "ref": "v3",
+  "variant": "b",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.8
+  },
+  "seconds": 13.36,
+  "took": 87.7
+ },
+ {
+  "file": "cb_v3b_L1_s20261224.wav",
+  "line": "L1",
+  "seed": 20261224,
+  "ref": "v3",
+  "variant": "b",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.8
+  },
+  "seconds": 10.36,
+  "took": 68.0
+ },
+ {
+  "file": "cb_v3b_L2_s20261224.wav",
+  "line": "L2",
+  "seed": 20261224,
+  "ref": "v3",
+  "variant": "b",
+  "settings": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.8
+  },
+  "seconds": 12.28,
+  "took": 81.4
+ }
+]
