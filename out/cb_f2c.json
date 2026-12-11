@@ -1,0 +1,58 @@
+[
+ {
+  "file": "cb_f2c_P5a_s20261248.wav",
+  "line": "P5a",
+  "seed": 20261248,
+  "ref": "f2",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 6.24,
+  "took": 47.1
+ },
+ {
+  "file": "cb_f2c_P5a_s20261249.wav",
+  "line": "P5a",
+  "seed": 20261249,
+  "ref": "f2",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 6.36,
+  "took": 34.4
+ },
+ {
+  "file": "cb_f2c_P5a_s20261250.wav",
+  "line": "P5a",
+  "seed": 20261250,
+  "ref": "f2",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 7.0,
+  "took": 37.0
+ },
+ {
+  "file": "cb_f2c_P5a_s20261251.wav",
+  "line": "P5a",
+  "seed": 20261251,
+  "ref": "f2",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 6.48,
+  "took": 35.7
+ }
+]

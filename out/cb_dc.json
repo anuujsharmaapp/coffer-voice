@@ -1,0 +1,58 @@
+[
+ {
+  "file": "cb_dc_P4k_s20261248.wav",
+  "line": "P4k",
+  "seed": 20261248,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 7.72,
+  "took": 65.8
+ },
+ {
+  "file": "cb_dc_P4k_s20261249.wav",
+  "line": "P4k",
+  "seed": 20261249,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 7.52,
+  "took": 51.0
+ },
+ {
+  "file": "cb_dc_P4k_s20261250.wav",
+  "line": "P4k",
+  "seed": 20261250,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 7.08,
+  "took": 48.3
+ },
+ {
+  "file": "cb_dc_P4k_s20261251.wav",
+  "line": "P4k",
+  "seed": 20261251,
+  "ref": "d",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 7.92,
+  "took": 55.4
+ }
+]
