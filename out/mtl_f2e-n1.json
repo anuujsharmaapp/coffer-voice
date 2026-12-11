@@ -1,0 +1,98 @@
+[
+ {
+  "file": "mtl_f2e-n1_M12_s20261269.wav",
+  "line": "M12",
+  "text": "ऐसे सारे offers, bank के exact words में, coffer dot gold पे मिलेंगे.",
+  "seed": 20261269,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 6.2,
+  "took": 55.7
+ },
+ {
+  "file": "mtl_f2e-n1_M13_s20261269.wav",
+  "line": "M13",
+  "text": "और ये उस दोस्त को भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+  "seed": 20261269,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 6.8,
+  "took": 59.3
+ },
+ {
+  "file": "mtl_f2e-n1_M12_s20261270.wav",
+  "line": "M12",
+  "text": "ऐसे सारे offers, bank के exact words में, coffer dot gold पे मिलेंगे.",
+  "seed": 20261270,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 6.92,
+  "took": 59.1
+ },
+ {
+  "file": "mtl_f2e-n1_M13_s20261270.wav",
+  "line": "M13",
+  "text": "और ये उस दोस्त को भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+  "seed": 20261270,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 5.76,
+  "took": 51.6
+ },
+ {
+  "file": "mtl_f2e-n1_M12_s20261271.wav",
+  "line": "M12",
+  "text": "ऐसे सारे offers, bank के exact words में, coffer dot gold पे मिलेंगे.",
+  "seed": 20261271,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 3.2,
+  "took": 36.1
+ },
+ {
+  "file": "mtl_f2e-n1_M13_s20261271.wav",
+  "line": "M13",
+  "text": "और ये उस दोस्त को भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+  "seed": 20261271,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 5.64,
+  "took": 52.4
+ }
+]

@@ -1,0 +1,194 @@
+[
+ {
+  "file": "mtl_f2g-n1_M09_s20261269.wav",
+  "line": "M09",
+  "text": "और UPI पे credit card से pay किया, तो नहीं चलेगा.",
+  "seed": 20261269,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 6.56,
+  "took": 30.7
+ },
+ {
+  "file": "mtl_f2g-n1_N09_s20261269.wav",
+  "line": "N09",
+  "text": "और U-P-I पे credit card से pay किया, तो नहीं चलेगा.",
+  "seed": 20261269,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 6.68,
+  "took": 30.9
+ },
+ {
+  "file": "mtl_f2g-n1_M10_s20261269.wav",
+  "line": "M10",
+  "text": "Offer thirty first December तक ही है.",
+  "seed": 20261269,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 3.12,
+  "took": 19.5
+ },
+ {
+  "file": "mtl_f2g-n1_M11_s20261269.wav",
+  "line": "M11",
+  "text": "तो बाद में मत बोलना, किसी ने बताया नहीं!",
+  "seed": 20261269,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 4.48,
+  "took": 24.2
+ },
+ {
+  "file": "mtl_f2g-n1_M09_s20261270.wav",
+  "line": "M09",
+  "text": "और UPI पे credit card से pay किया, तो नहीं चलेगा.",
+  "seed": 20261270,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 5.88,
+  "took": 27.9
+ },
+ {
+  "file": "mtl_f2g-n1_N09_s20261270.wav",
+  "line": "N09",
+  "text": "और U-P-I पे credit card से pay किया, तो नहीं चलेगा.",
+  "seed": 20261270,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 4.4,
+  "took": 24.4
+ },
+ {
+  "file": "mtl_f2g-n1_M10_s20261270.wav",
+  "line": "M10",
+  "text": "Offer thirty first December तक ही है.",
+  "seed": 20261270,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 3.28,
+  "took": 19.9
+ },
+ {
+  "file": "mtl_f2g-n1_M11_s20261270.wav",
+  "line": "M11",
+  "text": "तो बाद में मत बोलना, किसी ने बताया नहीं!",
+  "seed": 20261270,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 3.96,
+  "took": 22.8
+ },
+ {
+  "file": "mtl_f2g-n1_M09_s20261271.wav",
+  "line": "M09",
+  "text": "और UPI पे credit card से pay किया, तो नहीं चलेगा.",
+  "seed": 20261271,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 6.0,
+  "took": 28.4
+ },
+ {
+  "file": "mtl_f2g-n1_N09_s20261271.wav",
+  "line": "N09",
+  "text": "और U-P-I पे credit card से pay किया, तो नहीं चलेगा.",
+  "seed": 20261271,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 6.2,
+  "took": 29.0
+ },
+ {
+  "file": "mtl_f2g-n1_M10_s20261271.wav",
+  "line": "M10",
+  "text": "Offer thirty first December तक ही है.",
+  "seed": 20261271,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 3.32,
+  "took": 20.2
+ },
+ {
+  "file": "mtl_f2g-n1_M11_s20261271.wav",
+  "line": "M11",
+  "text": "तो बाद में मत बोलना, किसी ने बताया नहीं!",
+  "seed": 20261271,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 4.36,
+  "took": 24.4
+ }
+]
