@@ -19,7 +19,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {ref: d, variant: c, lines: "M2"}
+          - {ref: d, variant: c, lines: "M1a"}
+          - {ref: d, variant: c, lines: "M1b"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space

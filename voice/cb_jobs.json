@@ -1,58 +1,55 @@
 {
-  "note": "Test 22 (11 Dec 2026 ~11:40 AM IST; Anuj 11:26 AM: \"Voice F-voice D is great but you have to make it more and more human, excited and narrative. It shouldn't sound at all robotic or AI. We are headed in the right direction.\"). Chatterbox again: the talk rewritten as a story a friend tells (same facts), stronger emotion (exaggeration 1.2 / 1.5, temperature 0.9), and a second reference cut from voice F's own take (ref f - our own synthetic voice, never a person). W = the whole talk in one go (no joins). Test 21d before it: 13-15 Dec retakes (run 48718722511). Test 22b (11 Dec ~12:00 PM IST): exaggeration 1.5 garbled words (ThinkBad, coffer.go) and the whole-talk takes looped or misread near the end, so: parts only, ref d, variants c (1.0) and g (1.1, cfg 0.3, temperature 0.85), three seeds, the story-like words kept, 'Every card offer' -> 'Every offer' (heard 'car offer'), UPI at the end as 'U. P. I.'. Test 23 (11 Dec ~12:35 PM IST): F2's hook with the money first (the reel's first words carry the money): N1b, three seeds, ref d, variant c - ready if Anuj picks F2. Test 23b (11 Dec ~12:35 PM IST): 14 Dec's M2 - 'U-P-I' mid-sentence came out 'UP. I' with a hitch; three spellings, two seeds each.",
-  "refs": {
-    "d": "voice/ref/d10.wav",
-    "v3": "voice/ref/v3_10.wav",
-    "f": "voice/ref/f10.wav"
+ "note": "Test 22 (11 Dec 2026 ~11:40 AM IST; Anuj 11:26 AM: \"Voice F-voice D is great but you have to make it more and more human, excited and narrative. It shouldn't sound at all robotic or AI. We are headed in the right direction.\"). Chatterbox again: the talk rewritten as a story a friend tells (same facts), stronger emotion (exaggeration 1.2 / 1.5, temperature 0.9), and a second reference cut from voice F's own take (ref f - our own synthetic voice, never a person). W = the whole talk in one go (no joins). Test 21d before it: 13-15 Dec retakes (run 48718722511). Test 22b (11 Dec ~12:00 PM IST): exaggeration 1.5 garbled words (ThinkBad, coffer.go) and the whole-talk takes looped or misread near the end, so: parts only, ref d, variants c (1.0) and g (1.1, cfg 0.3, temperature 0.85), three seeds, the story-like words kept, 'Every card offer' -> 'Every offer' (heard 'car offer'), UPI at the end as 'U. P. I.'. Test 23 (11 Dec ~12:35 PM IST): F2's hook with the money first (the reel's first words carry the money): N1b, three seeds, ref d, variant c - ready if Anuj picks F2. Test 23b (11 Dec ~12:35 PM IST): 14 Dec's M2 - 'U-P-I' mid-sentence came out 'UP. I' with a hitch; three spellings, two seeds each. Test 23c (11 Dec ~1:05 PM IST): 14 Dec's M1 - its second 'U-P-I' (mid-sentence) came out 'UP. I' and 'three X reward' as 'three act reward'; M2c's 'you-pee-eye' read clean in both models, so M1 retaken with it, three seeds.",
+ "refs": {
+  "d": "voice/ref/d10.wav",
+  "v3": "voice/ref/v3_10.wav",
+  "f": "voice/ref/f10.wav"
+ },
+ "variants": {
+  "a": {
+   "exaggeration": 0.6,
+   "cfg_weight": 0.5,
+   "temperature": 0.8
   },
-  "variants": {
-    "a": {
-      "exaggeration": 0.6,
-      "cfg_weight": 0.5,
-      "temperature": 0.8
-    },
-    "b": {
-      "exaggeration": 0.8,
-      "cfg_weight": 0.4,
-      "temperature": 0.8
-    },
-    "c": {
-      "exaggeration": 1.0,
-      "cfg_weight": 0.3,
-      "temperature": 0.8
-    },
-    "e": {
-      "exaggeration": 1.2,
-      "cfg_weight": 0.3,
-      "temperature": 0.9
-    },
-    "h": {
-      "exaggeration": 1.5,
-      "cfg_weight": 0.25,
-      "temperature": 0.9
-    },
-    "g": {
-      "exaggeration": 1.1,
-      "cfg_weight": 0.3,
-      "temperature": 0.85
-    }
+  "b": {
+   "exaggeration": 0.8,
+   "cfg_weight": 0.4,
+   "temperature": 0.8
   },
-  "seeds": [
-    20261237,
-    20261238
-  ],
-  "lines": [
-    {
-      "id": "M2a",
-      "text": "But the card's own page says three X only on UPI spends above two thousand, and one X on everything at two thousand or less. So your three hundred rupee food order? One X! Your chai, your auto, your recharge? Just one X."
-    },
-    {
-      "id": "M2b",
-      "text": "But the card's own page says three X only on U P I spends above two thousand, and one X on everything at two thousand or less. So your three hundred rupee food order? One X! Your chai, your auto, your recharge? Just one X."
-    },
-    {
-      "id": "M2c",
-      "text": "But the card's own page says three X only on you-pee-eye spends above two thousand, and one X on everything at two thousand or less. So your three hundred rupee food order? One X! Your chai, your auto, your recharge? Just one X."
-    }
-  ]
+  "c": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "e": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "h": {
+   "exaggeration": 1.5,
+   "cfg_weight": 0.25,
+   "temperature": 0.9
+  },
+  "g": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  }
+ },
+ "seeds": [
+  20261239,
+  20261240,
+  20261241
+ ],
+ "lines": [
+  {
+   "id": "M1a",
+   "text": "You get three X rewards on U-P-I! But only if you pay more than two thousand at a time. I-D-F-C First's offers page just says three X reward points on you-pee-eye transactions."
+  },
+  {
+   "id": "M1b",
+   "text": "You get three X rewards on you-pee-eye! But only if you pay more than two thousand at a time. I-D-F-C First's offers page just says... three X reward points, on you-pee-eye transactions."
+  }
+ ]
 }
