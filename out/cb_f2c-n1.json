@@ -1,0 +1,137 @@
+[
+ {
+  "file": "cb_f2c-n1_Z07_s20261290.wav",
+  "line": "Z07",
+  "seed": 20261290,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 3.0,
+  "took": 20.0
+ },
+ {
+  "file": "cb_f2c-n1_Z08_s20261290.wav",
+  "line": "Z08",
+  "seed": 20261290,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 3.88,
+  "took": 23.0
+ },
+ {
+  "file": "cb_f2c-n1_Z09_s20261290.wav",
+  "line": "Z09",
+  "seed": 20261290,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 4.88,
+  "took": 27.3
+ },
+ {
+  "file": "cb_f2c-n1_Z07_s20261291.wav",
+  "line": "Z07",
+  "seed": 20261291,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 3.72,
+  "took": 23.4
+ },
+ {
+  "file": "cb_f2c-n1_Z08_s20261291.wav",
+  "line": "Z08",
+  "seed": 20261291,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 3.64,
+  "took": 22.3
+ },
+ {
+  "file": "cb_f2c-n1_Z09_s20261291.wav",
+  "line": "Z09",
+  "seed": 20261291,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 4.32,
+  "took": 25.2
+ },
+ {
+  "file": "cb_f2c-n1_Z07_s20261292.wav",
+  "line": "Z07",
+  "seed": 20261292,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 4.0,
+  "took": 23.9
+ },
+ {
+  "file": "cb_f2c-n1_Z08_s20261292.wav",
+  "line": "Z08",
+  "seed": 20261292,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 3.0,
+  "took": 19.8
+ },
+ {
+  "file": "cb_f2c-n1_Z09_s20261292.wav",
+  "line": "Z09",
+  "seed": 20261292,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 4.64,
+  "took": 26.7
+ }
+]
