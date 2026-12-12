@@ -1,0 +1,42 @@
+[
+ {
+  "file": "veena_vinayas2_W09.wav",
+  "tokens": 218,
+  "secs": 51.6,
+  "tok_per_s": 4.22,
+  "audio_s": 2.65,
+  "ended": true
+ },
+ {
+  "file": "veena_vinayas2_W10.wav",
+  "tokens": 204,
+  "secs": 48.5,
+  "tok_per_s": 4.21,
+  "audio_s": 2.47,
+  "ended": true
+ },
+ {
+  "file": "veena_vinayas2_W11.wav",
+  "tokens": 204,
+  "secs": 48.3,
+  "tok_per_s": 4.22,
+  "audio_s": 2.47,
+  "ended": true
+ },
+ {
+  "file": "veena_vinayas2_W12.wav",
+  "tokens": 372,
+  "secs": 91.3,
+  "tok_per_s": 4.08,
+  "audio_s": 4.52,
+  "ended": true
+ },
+ {
+  "file": "veena_vinayas2_W13.wav",
+  "tokens": 456,
+  "secs": 113.8,
+  "tok_per_s": 4.01,
+  "audio_s": 5.55,
+  "ended": true
+ }
+]

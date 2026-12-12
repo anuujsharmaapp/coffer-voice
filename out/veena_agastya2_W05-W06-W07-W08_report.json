@@ -1,0 +1,34 @@
+[
+ {
+  "file": "veena_agastyas2_W05.wav",
+  "tokens": 232,
+  "secs": 89.8,
+  "tok_per_s": 2.58,
+  "audio_s": 2.82,
+  "ended": true
+ },
+ {
+  "file": "veena_agastyas2_W06.wav",
+  "tokens": 316,
+  "secs": 124.6,
+  "tok_per_s": 2.54,
+  "audio_s": 3.84,
+  "ended": true
+ },
+ {
+  "file": "veena_agastyas2_W07.wav",
+  "tokens": 274,
+  "secs": 106.2,
+  "tok_per_s": 2.58,
+  "audio_s": 3.33,
+  "ended": true
+ },
+ {
+  "file": "veena_agastyas2_W08.wav",
+  "tokens": 316,
+  "secs": 122.4,
+  "tok_per_s": 2.58,
+  "audio_s": 3.84,
+  "ended": true
+ }
+]
