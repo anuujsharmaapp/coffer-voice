@@ -1,0 +1,23 @@
+{
+ "note": "COFFER word list for Sarvam (and voice B): how to WRITE a word so the voice SAYS it right. Learned from Hindi read-backs of real takes, never from training on Sarvam audio. Started 12 Dec 2026 (Tests 37-39). 'all' applies to every voice; a voice id overrides. The reel factory applies it before speaking and adds a row when a retake with another spelling fixes a slip.",
+ "all": {
+  "debit card": "डेबिट कार्ड",
+  " off!": " ऑफ़!",
+  "5,000": "five thousand",
+  "₹5,000": "five thousand rupees",
+  "31st": "thirty first",
+  "coffer.gold": "coffer dot gold"
+ },
+ "shubh_enhi_ads": {
+  "cart": "कार्ट",
+  "code": "कोड",
+  "Axis@fast": "Aksis"
+ },
+ "evidence": {
+  "Axis": "Shubh at pace 1.1 and every take at 1.3 said 'Access Bank'; at 1.2 the Latin 'Axis' read cleanly; 'Aksis' fixed it at 1.1 (T01c).",
+  "off": "every voice came back as 'uff' from Latin 'off'; Devanagari ऑफ़ reads as off (Test 38 S04b).",
+  "debit card": "Latin 'debit card' gave 'debit cart' / 'debit car' for Shubh and Anand; Devanagari read cleanly (T05b).",
+  "cart/code": "Shubh: 'kaat', 'kood laga du' from Latin; Devanagari कार्ट / कोड clean (T07b). Ratan said 'card' for कार्ट - Ratan keeps Latin.",
+  "pace": "Anuj 8:45 PM: a little faster -> pace 1.2; 1.3 adds slips (Shubh 'Access', Ratan 'Lenobo')."
+ }
+}
