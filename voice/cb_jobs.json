@@ -1,5 +1,5 @@
 {
- "note": "Test 35b (12 Dec 2026 ~11:20 AM IST): the F7 voice B model itself (English Chatterbox, f2 sound + n1 Delhi steering) reading the Hinglish script in Roman letters - the exact earlier voice (Anuj 11:15 AM). thhousand = breathy th (Test 31b); UPI as you-pee-eye (Test 23b).",
+ "note": "18 Dec reel (Zepto, Kotak vs IndusInd vs RBL) voiced by the main chat at the 3:00 PM relay, 12 Dec 2026 - the reels task cannot reach coffer-voice. Voice B (f2 sound + n1 Delhi steering, the voice Anuj called perfect 11 Dec 11:22 PM: \"Voice is perfect. Let's finalise this one.\"), English, one thought per part; thhousand = breathy th (Test 31b); R-B-L spelt out.",
  "refs": {
   "d": "voice/ref/d10.wav",
   "v3": "voice/ref/v3_10.wav",
@@ -47,63 +47,47 @@
   }
  },
  "seeds": [
-  20261280,
-  20261281,
-  20261282
+  20261290,
+  20261291,
+  20261292
  ],
  "lines": [
   {
-   "id": "R01",
-   "text": "Axis Bank ka card hai, aur Lenovo laptop lene waale ho?"
+   "id": "Z01",
+   "text": "Ordering on Zepto tonight? Wait! Your credit card can take up to one hundred and twenty five rupees off... that order!"
   },
   {
-   "id": "R02",
-   "text": "Ek second... ruko! Aapke five thhousand rupees bach sakte hain!"
+   "id": "Z02",
+   "text": "Kotak, IndusInd and R-B-L all have a Zepto offer right now."
   },
   {
-   "id": "R03",
-   "text": "Ye maine nahin, Axis Bank ne khud apne offer terms mein likha hai."
+   "id": "Z03",
+   "text": "We read all three banks' own pages. On a one thhousand rupee order, each one gives you a hundred off."
   },
   {
-   "id": "R04",
-   "text": "Lenovo ke apne store pe, five thhousand extra off!"
+   "id": "Z04",
+   "text": "But make it twelve hundred and fifty... and Kotak gives you one hundred and twenty five!"
   },
   {
-   "id": "R05",
-   "text": "Aur sabse mast baat? Ye debit card pe bhi chalega!"
+   "id": "Z05",
+   "text": "IndusInd's works just once per card, and only while stocks last."
   },
   {
-   "id": "R06",
-   "text": "Karna kya hai? Offer page ke link se Lenovo ki site kholo."
+   "id": "Z06",
+   "text": "So who wins? Kotak... and its offer runs till March!"
   },
   {
-   "id": "R07",
-   "text": "Laptop cart mein daalo, aur checkout pe ye code laga do."
+   "id": "Z07",
+   "text": "Got IndusInd or R-B-L? Use it by New Year's Eve."
   },
   {
-   "id": "R08",
-   "text": "Bas do cheezein yaad rakhna. Legion, Yoga aur ThinkPad pe shaayad na mile."
+   "id": "Z08",
+   "text": "All three offers, word for word, are on coffer dot gold."
   },
   {
-   "id": "R09",
-   "text": "Aur you-pee-eye pe credit card se pay kiya, toh nahin chalega."
-  },
-  {
-   "id": "R10",
-   "text": "Offer thirty first December tak hi hai."
-  },
-  {
-   "id": "R11",
-   "text": "Toh baad mein mat bolna, kisi ne bataaya nahin!"
-  },
-  {
-   "id": "R12",
-   "text": "Aise saare offers, bank ke exact words mein, coffer dot gold pe milenge."
-  },
-  {
-   "id": "R13",
-   "text": "Aur ye us dost ko bhejo, jo saal bhar se bol raha hai, agle mahine laptop le loonga!"
+   "id": "Z09",
+   "text": "Now send this to the friend who orders one packet of chips at a time on Zepto!"
   }
  ],
- "phon_match": "_R0[24]_"
+ "phon_match": "_Z03_"
 }

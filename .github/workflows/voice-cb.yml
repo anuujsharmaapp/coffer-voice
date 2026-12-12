@@ -19,12 +19,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {ref: f2, variant: c, lines: "R01,R02,R03,R04,R05", accent: n1}
-          - {ref: f2, variant: c, lines: "R06,R07,R08,R09", accent: n1}
-          - {ref: f2, variant: c, lines: "R10,R11,R12,R13", accent: n1}
-          - {ref: f2, variant: g, lines: "R01,R02,R03,R04,R05", accent: n1}
-          - {ref: f2, variant: g, lines: "R06,R07,R08,R09", accent: n1}
-          - {ref: f2, variant: g, lines: "R10,R11,R12,R13", accent: n1}
+          - {ref: f2, variant: c, lines: "Z01,Z02,Z03", accent: n1}
+          - {ref: f2, variant: c, lines: "Z04,Z05,Z06", accent: n1}
+          - {ref: f2, variant: c, lines: "Z07,Z08,Z09", accent: n1}
+          - {ref: f2, variant: g, lines: "Z01,Z02,Z03", accent: n1}
+          - {ref: f2, variant: g, lines: "Z04,Z05,Z06", accent: n1}
+          - {ref: f2, variant: g, lines: "Z07,Z08,Z09", accent: n1}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
