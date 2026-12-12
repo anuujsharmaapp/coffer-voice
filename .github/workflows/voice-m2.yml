@@ -1,0 +1,108 @@
+name: voice-m2
+# Test 41 (13 Dec 2026): Maya 2 Native (Maya Research, Apache-2.0) on GitHub's free CPU runners - voice/gen_m2.py runs the
+# release's plain-PyTorch decode (no CUDA). Matrix comes from voice/m2_jobs.json "matrix". Clips -> branch voice-out-<run id>,
+# Hindi read-back (Whisper large-v3-turbo) -> readback-<run id><part>.
+on:
+  push:
+    branches: [main]
+    paths: ['voice/m2_jobs.json', 'voice/gen_m2.py', '.github/workflows/voice-m2.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: voice-m2
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+      parts: ${{ steps.m.outputs.parts }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'EOF'
+          import json
+          j = json.load(open('voice/m2_jobs.json'))
+          print('matrix=' + json.dumps({'include': j['matrix']}))
+          print('parts=' + json.dumps(j.get('readback_parts', ['_L0', '_L1'])))
+          EOF
+  speak:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space + extra swap (fp32 model ~10 GB, peak ~15 GB while loading)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          (sudo fallocate -l 10G /swapfile2 && sudo chmod 600 /swapfile2 && sudo mkswap /swapfile2 > /dev/null && sudo swapon /swapfile2) || true
+          df -h / | tail -1; nproc; free -g | head -3; lscpu | grep -i "model name" || true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install (CPU)
+        run: |
+          git clone -q https://github.com/MayaResearch/maya2-native m2 && git -C m2 checkout -q c6b376868e268551d065c4206193e96257bef4a1
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "transformers==5.6.2" "tokenizers>=0.22,<0.23" "numpy>=2.0" scipy soundfile "huggingface_hub>=1.0" "safetensors>=0.6" pyyaml
+          python -c "import torch, transformers; print('torch', torch.__version__, 'transformers', transformers.__version__, 'threads', torch.get_num_threads())"
+      - name: Speak
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          TOKENIZERS_PARALLELISM: "false"
+        run: python voice/gen_m2.py m2 "${{ matrix.voice }}" "${{ matrix.style }}" out "${{ matrix.lines }}" "${{ matrix.seeds }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: out-${{ strategy.job-index }}
+          path: out/
+          if-no-files-found: warn
+  collect:
+    needs: speak
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: art
+      - name: Keep the clips on branch voice-out-<run>
+        run: |
+          mkdir -p out && find art -type f -exec cp {} out/ \; ; ls -la out
+          git init -q keep && cp -r out keep/ && cd keep
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out && git commit -qm "Voice clips from run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/voice-out-${{ github.run_id }}
+  readback:
+    needs: [plan, collect]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(needs.plan.outputs.parts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Read back
+        env:
+          PAT: ${{ matrix.part }}
+        run: |
+          git fetch -q origin voice-out-${{ github.run_id }}
+          mkdir -p clips && GIT_INDEX_FILE=/tmp/rb-index git --work-tree=clips checkout FETCH_HEAD -- out
+          pip install -q faster-whisper==1.1.1 requests
+          python voice/readback.py clips/out "$PAT" rb.json hi
+          N=$(echo "$PAT" | tr -c 'A-Za-z0-9' '_')
+          git init -q keep && cp rb.json "keep/rb$N.json" && cd keep
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "Hindi read-back ($PAT) for run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/readback-${{ github.run_id }}$N
