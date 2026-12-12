@@ -22,6 +22,10 @@ on:
         description: whole, lines or both
         required: false
         default: 'both'
+      jobs:
+        description: the jobs file (retakes use their own)
+        required: false
+        default: 'voice/sarvam_jobs.json'
 permissions:
   contents: write
 jobs:
@@ -43,9 +47,10 @@ jobs:
           PACE: ${{ inputs.pace }}
           TEMP: ${{ inputs.temperature }}
           WHAT: ${{ inputs.what }}
+          JOBS: ${{ inputs.jobs }}
         run: |
           pip install -q requests
-          python voice/gen_sarvam.py voice/sarvam_jobs.json "$MODEL" "$SPK" "$PACE" "$TEMP" out "$WHAT"
+          python voice/gen_sarvam.py "$JOBS" "$MODEL" "$SPK" "$PACE" "$TEMP" out "$WHAT"
       - name: Push results
         run: |
           [ -d out ] && [ -n "$(ls out)" ] || { echo "nothing made"; exit 0; }

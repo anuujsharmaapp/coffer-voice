@@ -1,0 +1,50 @@
+{
+ "note": "Sarvam v4 Flash retakes (12 Dec 2026 ~8:40 PM). The Hindi read-back of run 48988420218 heard: Shubh S01 'Access Bank', S05 'debit cart', S07 'kaat', S13 'agle mene'; Anand S05 'debit car', S07 'kood laga du'; Ratan S06 'Lenobo'. 'a' = same words again; 'b'/'c' = the word in Devanagari or spelled by sound.",
+ "whole": "",
+ "lines": [
+  {
+   "id": "T01a",
+   "text": "Axis Bank का card है, और Lenovo laptop लेने वाले हो?"
+  },
+  {
+   "id": "T01b",
+   "text": "ऐक्सिस Bank का card है, और Lenovo laptop लेने वाले हो?"
+  },
+  {
+   "id": "T01c",
+   "text": "Aksis Bank का card है, और Lenovo laptop लेने वाले हो?"
+  },
+  {
+   "id": "T05a",
+   "text": "और सबसे मस्त बात? ये debit card पे भी चलेगा!"
+  },
+  {
+   "id": "T05b",
+   "text": "और सबसे मस्त बात? ये डेबिट कार्ड पे भी चलेगा!"
+  },
+  {
+   "id": "T06a",
+   "text": "करना क्या है? Offer page के link से Lenovo की site खोलो."
+  },
+  {
+   "id": "T06b",
+   "text": "करना क्या है? Offer page के link से लेनोवो की site खोलो."
+  },
+  {
+   "id": "T07a",
+   "text": "Laptop cart में डालो, और checkout पे ये code लगा दो."
+  },
+  {
+   "id": "T07b",
+   "text": "Laptop कार्ट में डालो, और checkout पे ये कोड लगा दो."
+  },
+  {
+   "id": "T13a",
+   "text": "और ये उस दोस्त को भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!"
+  },
+  {
+   "id": "T13b",
+   "text": "और ये उस दोस्त को भेजो, जो साल भर से बोल रहा है, कि अगले महीने laptop ले लूँगा!"
+  }
+ ]
+}
