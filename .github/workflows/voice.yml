@@ -17,11 +17,18 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {model: maya1, speaker: "n1", lines: "A1"}
-          - {model: maya1, speaker: "n1", lines: "A2"}
-          - {model: maya1, speaker: "n2", lines: "A1"}
-          - {model: maya1, speaker: "n2", lines: "A2"}
-          - {model: veena, speaker: "agastya", lines: "A1,A2"}
+          - {model: veena, speaker: "agastya", lines: "V01,V02,V03,V04"}
+          - {model: veena, speaker: "agastya", lines: "V05,V06,V07,V08"}
+          - {model: veena, speaker: "agastya", lines: "V09,V10,V11,V12,V13"}
+          - {model: veena, speaker: "agastya@2", lines: "V01,V02,V03,V04"}
+          - {model: veena, speaker: "agastya@2", lines: "V05,V06,V07,V08"}
+          - {model: veena, speaker: "agastya@2", lines: "V09,V10,V11,V12,V13"}
+          - {model: veena, speaker: "vinaya", lines: "V01,V02,V03,V04"}
+          - {model: veena, speaker: "vinaya", lines: "V05,V06,V07,V08"}
+          - {model: veena, speaker: "vinaya", lines: "V09,V10,V11,V12,V13"}
+          - {model: veena, speaker: "vinaya@2", lines: "V01,V02,V03,V04"}
+          - {model: veena, speaker: "vinaya@2", lines: "V05,V06,V07,V08"}
+          - {model: veena, speaker: "vinaya@2", lines: "V09,V10,V11,V12,V13"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space

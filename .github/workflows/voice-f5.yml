@@ -1,0 +1,62 @@
+name: voice-f5
+# Test 34 (12 Dec 2026): Hinglish in voice B's sound with IndicF5 (AI4Bharat, MIT) - voice/gen_f5.py, voice/f5_jobs.json.
+# Clips go to branch voice-out-<run id>.
+on:
+  push:
+    branches: [main]
+    paths: ['voice/f5_jobs.json', 'voice/gen_f5.py', '.github/workflows/voice-f5.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: voice-f5
+  cancel-in-progress: false
+jobs:
+  speak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {ref: b_hi, lines: "F01,F02,F03,F04,F05"}
+          - {ref: b_hi, lines: "F06,F07,F08,F09"}
+          - {ref: b_hi, lines: "F10,F11,F12,F13"}
+          - {ref: b_en, lines: "F01,F02,F03,F04,F05"}
+          - {ref: b_en, lines: "F06,F07,F08,F09"}
+          - {ref: b_en, lines: "F10,F11,F12,F13"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install (CPU)
+        run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q git+https://github.com/AI4Bharat/IndicF5.git "transformers==4.49.0" "accelerate==0.33.0" "numpy>=2.0,<2.1" soundfile
+      - name: Speak
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python voice/gen_f5.py ${{ matrix.ref }} out "${{ matrix.lines }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: out-${{ matrix.ref }}-${{ strategy.job-index }}
+          path: out/
+          if-no-files-found: warn
+  collect:
+    needs: speak
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: art
+      - name: Keep the clips on branch voice-out-<run>
+        run: |
+          mkdir -p out && find art -type f -exec cp {} out/ \; ; ls -la out
+          git init -q keep && cp -r out keep/ && cd keep
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out && git commit -qm "Voice clips from run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/voice-out-${{ github.run_id }}

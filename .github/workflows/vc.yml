@@ -1,0 +1,46 @@
+name: vc
+# Test 34 (12 Dec 2026): voice conversion of a past run's takes to a target voice (voice/gen_vc.py, Chatterbox VC, MIT), started
+# by hand through the REST API: inputs branch = voice-out-<run id>, pattern = file-name regex, ref = target clip in voice/ref.
+# Results go to branch vc-out-<this run id>.
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: clips branch (voice-out-<run id>)
+        required: true
+      pattern:
+        description: file name regex
+        required: true
+      ref:
+        description: target voice clip
+        required: false
+        default: voice/ref/f2_10.wav
+permissions:
+  contents: write
+jobs:
+  vc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install (CPU)
+        run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts==0.1.7
+      - name: Convert
+        env:
+          BR: ${{ inputs.branch }}
+          PAT: ${{ inputs.pattern }}
+          REF: ${{ inputs.ref }}
+        run: |
+          git fetch -q origin "$BR"
+          mkdir -p clips && GIT_INDEX_FILE=/tmp/vc-index git --work-tree=clips checkout FETCH_HEAD -- out
+          python voice/gen_vc.py clips/out "$PAT" "$REF" vcout
+          git init -q keep && mkdir -p keep/out && cp vcout/*.wav keep/out/ && cd keep
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out && git commit -qm "Voice conversion of $BR ($PAT) to $REF"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/vc-out-${{ github.run_id }}

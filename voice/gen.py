@@ -41,6 +41,10 @@ def decode(snac, ids):
 
 def main():
     model_name, speaker, out = sys.argv[1], sys.argv[2], sys.argv[3]
+    # 12 Dec 2026 (Test 34): "agastya@2" = speaker agastya with another seed (seed of agastya + 2), so one voice gets several takes
+    take = ''
+    if '@' in speaker:
+        speaker, take = speaker.split('@', 1)
     os.makedirs(out, exist_ok=True)
     torch.set_num_threads(os.cpu_count() or 4)
     jobs = json.load(open('voice/jobs.json'))
@@ -57,6 +61,7 @@ def main():
         ids = prompt_ids(tok, model_name, speaker, line['text'], jobs.get('voices'))
         x = torch.tensor([ids])
         seed = (jobs.get('seeds') or {}).get(speaker)
+        if seed is not None and take: seed = int(seed) + int(take)
         if seed is not None: torch.manual_seed(int(seed))  # same seed for every line of a voice: steadier voice across lines
         t1 = time.time()
         samp = dict(SAMPLING[model_name]); samp.update((jobs.get('sampling') or {}).get(speaker) or {})  # a test voice may set its own
@@ -67,14 +72,14 @@ def main():
         dt = time.time() - t1
         audio = decode(snac, gen)
         if audio is not None and model_name == 'maya1': audio = audio[2048:]
-        slug = speaker.replace(' ', '').replace('(', '_').replace(')', '').lower()
+        slug = speaker.replace(' ', '').replace('(', '_').replace(')', '').lower() + (f's{take}' if take else '')
         fn = f"{out}/{model_name}_{slug}_{line['id']}.wav"
         if audio is not None: sf.write(fn, audio, 24000)
         r = {'file': os.path.basename(fn), 'tokens': len(gen), 'secs': round(dt, 1), 'tok_per_s': round(len(gen) / max(dt, 1e-6), 2),
              'audio_s': round(len(audio) / 24000, 2) if audio is not None else 0, 'ended': bool(gen and gen[-1] in (EOS_SPEECH, EOA))}
         report.append(r); print(json.dumps(r), flush=True)
     tag = ('_' + '-'.join(sorted(only))) if only else ''
-    json.dump(report, open(f'{out}/{model_name}_{speaker.replace(" ", "").lower()}{tag}_report.json', 'w'), indent=1)
+    json.dump(report, open(f'{out}/{model_name}_{speaker.replace(" ", "").lower()}{take}{tag}_report.json', 'w'), indent=1)
 
 if __name__ == '__main__':
     main()
