@@ -1,0 +1,78 @@
+{
+ "note": "Test 38 retakes (12 Dec 2026 ~9:10 PM): the lines that still had a slip after picking the cleanest of temperature 0.6/0.9 - Ratan social S07 (cart->card) and S04 (extra), Mohit S05 (card->kart), Shubh enhi_ads S01 (Access), S04 (Lenovo->Linuvo, off), S07, S08. Two takes of each spelling.",
+ "whole": "",
+ "lines": [
+  {
+   "id": "S01b-r1",
+   "text": "Aksis Bank का card है, और Lenovo laptop लेने वाले हो?"
+  },
+  {
+   "id": "S01b-r2",
+   "text": "Aksis Bank का card है, और Lenovo laptop लेने वाले हो?"
+  },
+  {
+   "id": "S04-r1",
+   "text": "Lenovo के अपने store पे, five thousand extra off!"
+  },
+  {
+   "id": "S04-r2",
+   "text": "Lenovo के अपने store पे, five thousand extra off!"
+  },
+  {
+   "id": "S04b-r1",
+   "text": "Lenovo के अपने store पे, five thousand extra ऑफ़!"
+  },
+  {
+   "id": "S04b-r2",
+   "text": "Lenovo के अपने store पे, five thousand extra ऑफ़!"
+  },
+  {
+   "id": "S04c-r1",
+   "text": "लेनोवो के अपने store पे, five thousand extra ऑफ़!"
+  },
+  {
+   "id": "S04c-r2",
+   "text": "लेनोवो के अपने store पे, five thousand extra ऑफ़!"
+  },
+  {
+   "id": "S05-r1",
+   "text": "और सबसे मस्त बात? ये डेबिट कार्ड पे भी चलेगा!"
+  },
+  {
+   "id": "S05-r2",
+   "text": "और सबसे मस्त बात? ये डेबिट कार्ड पे भी चलेगा!"
+  },
+  {
+   "id": "S05L-r1",
+   "text": "और सबसे मस्त बात? ये debit card पे भी चलेगा!"
+  },
+  {
+   "id": "S05L-r2",
+   "text": "और सबसे मस्त बात? ये debit card पे भी चलेगा!"
+  },
+  {
+   "id": "S07-r1",
+   "text": "Laptop कार्ट में डालो, और checkout पे ये कोड लगा दो."
+  },
+  {
+   "id": "S07-r2",
+   "text": "Laptop कार्ट में डालो, और checkout पे ये कोड लगा दो."
+  },
+  {
+   "id": "S07L-r1",
+   "text": "Laptop cart में डालो, और checkout पे ये code लगा दो."
+  },
+  {
+   "id": "S07L-r2",
+   "text": "Laptop cart में डालो, और checkout पे ये code लगा दो."
+  },
+  {
+   "id": "S08-r1",
+   "text": "बस दो चीज़ें याद रखना. Legion, Yoga और ThinkPad पे शायद ना मिले."
+  },
+  {
+   "id": "S08-r2",
+   "text": "बस दो चीज़ें याद रखना. Legion, Yoga और ThinkPad पे शायद ना मिले."
+  }
+ ]
+}
