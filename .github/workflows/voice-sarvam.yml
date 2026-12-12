@@ -1,0 +1,56 @@
+name: voice-sarvam
+# Sarvam Bulbul voices (voice/gen_sarvam.py) for the Hinglish reels - 12 Dec 2026. Needs the repo secret SARVAM_API_KEY (Anuj adds
+# it; nobody else ever sees it). Started by hand through the REST API. Each speaker gets the whole reel in one request plus one
+# request per line. Results: branch voice-out-<this run id>.
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: bulbul:v4-flash or bulbul:v3
+        required: false
+        default: 'bulbul:v4-flash'
+      speakers:
+        description: comma list of speaker ids
+        required: true
+      pace:
+        required: false
+        default: '1.1'
+      temperature:
+        required: false
+        default: '0.7'
+      what:
+        description: whole, lines or both
+        required: false
+        default: 'both'
+permissions:
+  contents: write
+jobs:
+  speak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Speak
+        env:
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+          MODEL: ${{ inputs.model }}
+          SPK: ${{ inputs.speakers }}
+          PACE: ${{ inputs.pace }}
+          TEMP: ${{ inputs.temperature }}
+          WHAT: ${{ inputs.what }}
+        run: |
+          pip install -q requests
+          python voice/gen_sarvam.py voice/sarvam_jobs.json "$MODEL" "$SPK" "$PACE" "$TEMP" out "$WHAT"
+      - name: Push results
+        run: |
+          [ -d out ] && [ -n "$(ls out)" ] || { echo "nothing made"; exit 0; }
+          git init -q keep && mkdir -p keep/out && cp out/* keep/out/ && cd keep
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out && git commit -qm "Sarvam voices ${{ inputs.model }} (${{ inputs.speakers }})"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/voice-out-${{ github.run_id }}
