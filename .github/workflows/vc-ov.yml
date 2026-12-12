@@ -29,7 +29,7 @@ jobs:
         run: |
           pip install -q torch==2.3.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cpu
           pip install -q --no-deps git+https://github.com/myshell-ai/OpenVoice.git
-          pip install -q librosa==0.10.2 soundfile pydub wavmark==0.0.3 numpy==1.26.4 inflect unidecode eng_to_ipa huggingface_hub
+          pip install -q librosa==0.10.2 soundfile pydub wavmark==0.0.3 numpy==1.26.4 inflect unidecode eng_to_ipa huggingface_hub pypinyin cn2an jieba langid
           python -c "from huggingface_hub import snapshot_download as s; s('myshell-ai/OpenVoiceV2', local_dir='ov_ck', allow_patterns=['converter/*'])"
           ls -R ov_ck | head
       - name: Convert
