@@ -1,0 +1,80 @@
+name: vc-seed
+# Test 34d (12 Dec 2026): Seed-VC conversion (voice/gen_vc_seed.py) of a past run's takes to a target voice, started by hand through
+# the REST API. patterns is a JSON list of file name regexes, one job each. Seed-VC is pinned to one commit and runs after the
+# checkout drops its credentials; only the last step (our own commands) gets the token. Results: branch vc-out-<this run id>.
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: clips branch (voice-out-<run id>)
+        required: true
+      patterns:
+        description: JSON list of file name regexes, one job each
+        required: true
+      ref:
+        description: target voice clip
+        required: false
+        default: voice/ref/f2_10.wav
+      steps:
+        description: diffusion steps
+        required: false
+        default: '30'
+permissions:
+  contents: write
+jobs:
+  vc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        pattern: ${{ fromJSON(inputs.patterns) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Get clips
+        env:
+          BR: ${{ inputs.branch }}
+        run: |
+          git fetch -q "https://github.com/${{ github.repository }}.git" "$BR"
+          mkdir -p clips && GIT_INDEX_FILE=/tmp/vc-index git --work-tree=clips checkout FETCH_HEAD -- out
+          ls clips/out | wc -l
+      - name: Install Seed-VC (CPU, pinned)
+        run: |
+          git init -q seedvc && cd seedvc
+          git fetch -q --depth 1 https://github.com/Plachtaa/seed-vc.git 51383efd921027683c89e5348211d93ff12ac2a8
+          git checkout -q FETCH_HEAD
+          sed -i 's/torch_dtype=torch.float16/torch_dtype=torch.float32/' inference.py
+          pip install -q torch==2.4.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q scipy==1.13.1 librosa==0.10.2 "huggingface-hub>=0.28.1" munch==4.0.0 einops==0.8.0 descript-audio-codec==1.0.0 \
+            transformers==4.46.3 soundfile==0.12.1 numpy==1.26.4 pyyaml matplotlib tqdm
+      - name: Convert
+        env:
+          PAT: ${{ matrix.pattern }}
+          REF: ${{ inputs.ref }}
+          STEPS: ${{ inputs.steps }}
+        run: python voice/gen_vc_seed.py seedvc clips/out "$PAT" "$REF" vcout "$STEPS"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sv-${{ strategy.job-index }}
+          path: vcout/*.wav
+  collect:
+    needs: vc
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+      - name: Push results
+        run: |
+          git init -q keep && mkdir -p keep/out && find parts -name '*.wav' -exec cp {} keep/out/ \; && cd keep
+          ls out | wc -l
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out && git commit -qm "Seed-VC conversion of ${{ inputs.branch }} to ${{ inputs.ref }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/vc-out-${{ github.run_id }}
