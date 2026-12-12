@@ -1,0 +1,30 @@
+[
+ {
+  "file": "m2_abhay-mix_L01_s20261301.wav",
+  "voice": "Abhay",
+  "style": "mix",
+  "id": "L01",
+  "seed": 20261301,
+  "text": "Laptop लेने जा रहे हो? रुको!",
+  "frames": 36,
+  "exp_frames": 27.1,
+  "cap": 253,
+  "stop": "aeos_argmax",
+  "audio_s": 2.88,
+  "secs": 39.0
+ },
+ {
+  "file": "m2_abhay-mix_L02_s20261301.wav",
+  "voice": "Abhay",
+  "style": "mix",
+  "id": "L02",
+  "seed": 20261301,
+  "text": "Axis Bank का card है? तो पूरे five thousand rupees बच सकते हैं।",
+  "frames": 62,
+  "exp_frames": 53.8,
+  "cap": 307,
+  "stop": "aeos_argmax",
+  "audio_s": 4.96,
+  "secs": 65.6
+ }
+]

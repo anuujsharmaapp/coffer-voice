@@ -1,0 +1,30 @@
+[
+ {
+  "file": "m2_akshat-dev_L01_s20261301.wav",
+  "voice": "Akshat",
+  "style": "dev",
+  "id": "L01",
+  "seed": 20261301,
+  "text": "लैपटॉप लेने जा रहे हो? रुको!",
+  "frames": 29,
+  "exp_frames": 27.1,
+  "cap": 253,
+  "stop": "aeos_argmax",
+  "audio_s": 2.32,
+  "secs": 43.1
+ },
+ {
+  "file": "m2_akshat-dev_L02_s20261301.wav",
+  "voice": "Akshat",
+  "style": "dev",
+  "id": "L02",
+  "seed": 20261301,
+  "text": "ऐक्सिस बैंक का कार्ड है? तो पूरे फ़ाइव थाउज़ेंड रुपीज़ बच सकते हैं।",
+  "frames": 55,
+  "exp_frames": 56.9,
+  "cap": 313,
+  "stop": "aeos_argmax",
+  "audio_s": 4.4,
+  "secs": 79.3
+ }
+]
