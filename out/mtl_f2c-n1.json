@@ -1,0 +1,194 @@
+[
+ {
+  "file": "mtl_f2c-n1_P11_s20261280.wav",
+  "line": "P11",
+  "text": "तो बाद में मत बोलना, किसी ने बताया नहीं!",
+  "seed": 20261280,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 3.44,
+  "took": 27.8
+ },
+ {
+  "file": "mtl_f2c-n1_P12_s20261280.wav",
+  "line": "P12",
+  "text": "ऐसे सारे offers, bank के exact words में, coffer dot gold पे मिलेंगे.",
+  "seed": 20261280,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 5.2,
+  "took": 36.3
+ },
+ {
+  "file": "mtl_f2c-n1_Q12_s20261280.wav",
+  "line": "Q12",
+  "text": "ऐसे सारे offers, bank के exact words में, कॉफ़र डॉट गोल्ड पे मिलेंगे.",
+  "seed": 20261280,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 6.0,
+  "took": 39.9
+ },
+ {
+  "file": "mtl_f2c-n1_P13_s20261280.wav",
+  "line": "P13",
+  "text": "और ये उस दोस्त को भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+  "seed": 20261280,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 6.16,
+  "took": 40.9
+ },
+ {
+  "file": "mtl_f2c-n1_P11_s20261281.wav",
+  "line": "P11",
+  "text": "तो बाद में मत बोलना, किसी ने बताया नहीं!",
+  "seed": 20261281,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 4.28,
+  "took": 31.5
+ },
+ {
+  "file": "mtl_f2c-n1_P12_s20261281.wav",
+  "line": "P12",
+  "text": "ऐसे सारे offers, bank के exact words में, coffer dot gold पे मिलेंगे.",
+  "seed": 20261281,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 6.6,
+  "took": 41.7
+ },
+ {
+  "file": "mtl_f2c-n1_Q12_s20261281.wav",
+  "line": "Q12",
+  "text": "ऐसे सारे offers, bank के exact words में, कॉफ़र डॉट गोल्ड पे मिलेंगे.",
+  "seed": 20261281,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 5.44,
+  "took": 37.7
+ },
+ {
+  "file": "mtl_f2c-n1_P13_s20261281.wav",
+  "line": "P13",
+  "text": "और ये उस दोस्त को भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+  "seed": 20261281,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 5.64,
+  "took": 38.5
+ },
+ {
+  "file": "mtl_f2c-n1_P11_s20261282.wav",
+  "line": "P11",
+  "text": "तो बाद में मत बोलना, किसी ने बताया नहीं!",
+  "seed": 20261282,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 3.8,
+  "took": 28.3
+ },
+ {
+  "file": "mtl_f2c-n1_P12_s20261282.wav",
+  "line": "P12",
+  "text": "ऐसे सारे offers, bank के exact words में, coffer dot gold पे मिलेंगे.",
+  "seed": 20261282,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 4.88,
+  "took": 32.4
+ },
+ {
+  "file": "mtl_f2c-n1_Q12_s20261282.wav",
+  "line": "Q12",
+  "text": "ऐसे सारे offers, bank के exact words में, कॉफ़र डॉट गोल्ड पे मिलेंगे.",
+  "seed": 20261282,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 5.0,
+  "took": 33.1
+ },
+ {
+  "file": "mtl_f2c-n1_P13_s20261282.wav",
+  "line": "P13",
+  "text": "और ये उस दोस्त को भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+  "seed": 20261282,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "c",
+  "settings": {
+   "exaggeration": 1.0,
+   "cfg_weight": 0.3,
+   "temperature": 0.8
+  },
+  "seconds": 6.76,
+  "took": 40.8
+ }
+]

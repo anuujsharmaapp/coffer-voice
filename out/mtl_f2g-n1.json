@@ -1,0 +1,194 @@
+[
+ {
+  "file": "mtl_f2g-n1_P07_s20261280.wav",
+  "line": "P07",
+  "text": "Laptop cart में डालो, और checkout पे ये code लगा दो.",
+  "seed": 20261280,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 4.88,
+  "took": 49.8
+ },
+ {
+  "file": "mtl_f2g-n1_P08_s20261280.wav",
+  "line": "P08",
+  "text": "बस दो चीज़ें याद रखना. लीजन, योगा और थिंकपैड पे शायद ना मिले.",
+  "seed": 20261280,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 5.8,
+  "took": 55.1
+ },
+ {
+  "file": "mtl_f2g-n1_P09_s20261280.wav",
+  "line": "P09",
+  "text": "और यूपीआई पे credit card से pay किया, तो नहीं चलेगा.",
+  "seed": 20261280,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 4.96,
+  "took": 49.7
+ },
+ {
+  "file": "mtl_f2g-n1_P10_s20261280.wav",
+  "line": "P10",
+  "text": "Offer thirty first December तक ही है.",
+  "seed": 20261280,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 2.6,
+  "took": 34.0
+ },
+ {
+  "file": "mtl_f2g-n1_P07_s20261281.wav",
+  "line": "P07",
+  "text": "Laptop cart में डालो, और checkout पे ये code लगा दो.",
+  "seed": 20261281,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 4.72,
+  "took": 47.3
+ },
+ {
+  "file": "mtl_f2g-n1_P08_s20261281.wav",
+  "line": "P08",
+  "text": "बस दो चीज़ें याद रखना. लीजन, योगा और थिंकपैड पे शायद ना मिले.",
+  "seed": 20261281,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 5.8,
+  "took": 54.3
+ },
+ {
+  "file": "mtl_f2g-n1_P09_s20261281.wav",
+  "line": "P09",
+  "text": "और यूपीआई पे credit card से pay किया, तो नहीं चलेगा.",
+  "seed": 20261281,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 3.84,
+  "took": 42.4
+ },
+ {
+  "file": "mtl_f2g-n1_P10_s20261281.wav",
+  "line": "P10",
+  "text": "Offer thirty first December तक ही है.",
+  "seed": 20261281,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 5.2,
+  "took": 50.4
+ },
+ {
+  "file": "mtl_f2g-n1_P07_s20261282.wav",
+  "line": "P07",
+  "text": "Laptop cart में डालो, और checkout पे ये code लगा दो.",
+  "seed": 20261282,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 4.72,
+  "took": 47.8
+ },
+ {
+  "file": "mtl_f2g-n1_P08_s20261282.wav",
+  "line": "P08",
+  "text": "बस दो चीज़ें याद रखना. लीजन, योगा और थिंकपैड पे शायद ना मिले.",
+  "seed": 20261282,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 5.16,
+  "took": 49.9
+ },
+ {
+  "file": "mtl_f2g-n1_P09_s20261282.wav",
+  "line": "P09",
+  "text": "और यूपीआई पे credit card से pay किया, तो नहीं चलेगा.",
+  "seed": 20261282,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 6.28,
+  "took": 57.6
+ },
+ {
+  "file": "mtl_f2g-n1_P10_s20261282.wav",
+  "line": "P10",
+  "text": "Offer thirty first December तक ही है.",
+  "seed": 20261282,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "g",
+  "settings": {
+   "exaggeration": 1.1,
+   "cfg_weight": 0.3,
+   "temperature": 0.85
+  },
+  "seconds": 2.96,
+  "took": 36.4
+ }
+]
