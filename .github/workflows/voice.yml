@@ -17,18 +17,18 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {model: veena, speaker: "agastya", lines: "V01,V02,V03,V04"}
-          - {model: veena, speaker: "agastya", lines: "V05,V06,V07,V08"}
-          - {model: veena, speaker: "agastya", lines: "V09,V10,V11,V12,V13"}
-          - {model: veena, speaker: "agastya@2", lines: "V01,V02,V03,V04"}
-          - {model: veena, speaker: "agastya@2", lines: "V05,V06,V07,V08"}
-          - {model: veena, speaker: "agastya@2", lines: "V09,V10,V11,V12,V13"}
-          - {model: veena, speaker: "vinaya", lines: "V01,V02,V03,V04"}
-          - {model: veena, speaker: "vinaya", lines: "V05,V06,V07,V08"}
-          - {model: veena, speaker: "vinaya", lines: "V09,V10,V11,V12,V13"}
-          - {model: veena, speaker: "vinaya@2", lines: "V01,V02,V03,V04"}
-          - {model: veena, speaker: "vinaya@2", lines: "V05,V06,V07,V08"}
-          - {model: veena, speaker: "vinaya@2", lines: "V09,V10,V11,V12,V13"}
+          - {model: veena, speaker: "agastya", lines: "W01,W02,W03,W04"}
+          - {model: veena, speaker: "agastya", lines: "W05,W06,W07,W08"}
+          - {model: veena, speaker: "agastya", lines: "W09,W10,W11,W12,W13"}
+          - {model: veena, speaker: "agastya@2", lines: "W01,W02,W03,W04"}
+          - {model: veena, speaker: "agastya@2", lines: "W05,W06,W07,W08"}
+          - {model: veena, speaker: "agastya@2", lines: "W09,W10,W11,W12,W13"}
+          - {model: veena, speaker: "vinaya", lines: "W01,W02,W03,W04"}
+          - {model: veena, speaker: "vinaya", lines: "W05,W06,W07,W08"}
+          - {model: veena, speaker: "vinaya", lines: "W09,W10,W11,W12,W13"}
+          - {model: veena, speaker: "vinaya@2", lines: "W01,W02,W03,W04"}
+          - {model: veena, speaker: "vinaya@2", lines: "W05,W06,W07,W08"}
+          - {model: veena, speaker: "vinaya@2", lines: "W09,W10,W11,W12,W13"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space

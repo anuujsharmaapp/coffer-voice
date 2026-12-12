@@ -1,5 +1,5 @@
 {
- "note": "Test 34 (12 Dec 2026 ~9:35 AM IST): Hinglish from Veena (Maya Research, Apache-2.0; Hindi + English + code-mixed, trained on Indian voices). Anuj 9:19 AM: \"Pronounciation of hinglish absolutely bad and inaccurate fix that. Make it sound more exciting and completely Human. It's sounding robotic and AI. ... You can check the open GitHub repositories to find any tools that can help you\". Mixed script as Veena's own model card writes it (Hindi in Devanagari, English in Latin); male voices agastya and vinaya, 2 seeds each. Then voice conversion to voice B's sound (vc.yml) and IndicF5 (voice-f5.yml) to compare.",
+ "note": "Test 34b (12 Dec 2026 ~9:50 AM IST): Veena again with every word in Devanagari (English words the way Hindi writes them) - a public test (Dhvani TTS model card) measured Veena's errors lower on Devanagari Hinglish (CER 0.026) than on Roman (0.039); Test 34's mixed-script takes said 'laptop' as 'lap-pop', 'ruko' as 'ko', ThinkPad as 'think pat', coffer dot gold as 'coffee'.",
  "voices": {
   "f3": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
   "f3d": "Mature male narrator in his 50s with an Indian accent. Very deep and heavy powerful voice, dominating and dramatic tone at high intensity, crisp clear diction, fast pacing. Persuasive and convincing, stressing the key words and numbers.",
@@ -48,68 +48,68 @@
  },
  "lines": [
   {
-   "id": "V01",
-   "text": "Axis Bank का card है, और Lenovo laptop लेने वाले हो?",
+   "id": "W01",
+   "text": "एक्सिस बैंक का कार्ड है, और लेनोवो लैपटॉप लेने वाले हो?",
    "max_tokens": 1200
   },
   {
-   "id": "V02",
-   "text": "एक second रुको! आपके five thousand rupees बच सकते हैं!",
+   "id": "W02",
+   "text": "एक सेकंड... रुको! आपके फ़ाइव थाउज़ेंड रुपीज़ बच सकते हैं!",
    "max_tokens": 1200
   },
   {
-   "id": "V03",
-   "text": "ये मैंने नहीं, Axis Bank ने खुद अपने offer terms में लिखा है.",
+   "id": "W03",
+   "text": "ये मैंने नहीं, एक्सिस बैंक ने खुद अपने ऑफ़र टर्म्स में लिखा है।",
    "max_tokens": 1200
   },
   {
-   "id": "V04",
-   "text": "Lenovo के अपने store पे, five thousand extra off!",
+   "id": "W04",
+   "text": "लेनोवो के अपने स्टोर पे, फ़ाइव थाउज़ेंड एक्स्ट्रा ऑफ़!",
    "max_tokens": 1200
   },
   {
-   "id": "V05",
-   "text": "और सबसे मस्त बात? ये debit card पे भी चलेगा!",
+   "id": "W05",
+   "text": "और सबसे मस्त बात? ये डेबिट कार्ड पे भी चलेगा!",
    "max_tokens": 1200
   },
   {
-   "id": "V06",
-   "text": "करना क्या है? Offer page के link से Lenovo की site खोलो.",
+   "id": "W06",
+   "text": "करना क्या है? ऑफ़र पेज के लिंक से लेनोवो की साइट खोलो।",
    "max_tokens": 1200
   },
   {
-   "id": "V07",
-   "text": "Laptop cart में डालो, और checkout पे ये code लगा दो.",
+   "id": "W07",
+   "text": "लैपटॉप कार्ट में डालो, और चेकआउट पे ये कोड लगा दो।",
    "max_tokens": 1200
   },
   {
-   "id": "V08",
-   "text": "बस दो चीज़ें याद रखना. Legion, Yoga और ThinkPad पे शायद ना मिले.",
+   "id": "W08",
+   "text": "बस दो चीज़ें याद रखना। लीजन, योगा और थिंकपैड पे शायद ना मिले।",
    "max_tokens": 1200
   },
   {
-   "id": "V09",
-   "text": "और UPI पे credit card से pay किया, तो नहीं चलेगा.",
+   "id": "W09",
+   "text": "और यूपीआई पे क्रेडिट कार्ड से पे किया, तो नहीं चलेगा।",
    "max_tokens": 1200
   },
   {
-   "id": "V10",
-   "text": "Offer thirty first December तक ही है.",
+   "id": "W10",
+   "text": "ऑफ़र थर्टी फ़र्स्ट दिसंबर तक ही है।",
    "max_tokens": 1200
   },
   {
-   "id": "V11",
+   "id": "W11",
    "text": "तो बाद में मत बोलना, किसी ने बताया नहीं!",
    "max_tokens": 1200
   },
   {
-   "id": "V12",
-   "text": "ऐसे सारे offers, bank के exact words में, coffer dot gold पे मिलेंगे.",
+   "id": "W12",
+   "text": "ऐसे सारे ऑफ़र्स, बैंक के एग्ज़ैक्ट वर्ड्स में, कॉफ़र डॉट गोल्ड पे मिलेंगे।",
    "max_tokens": 1200
   },
   {
-   "id": "V13",
-   "text": "और ये उस दोस्त को भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+   "id": "W13",
+   "text": "और ये उस दोस्त को भेजो, जो साल भर से बोल रहा है, अगले महीने लैपटॉप ले लूँगा!",
    "max_tokens": 1200
   }
  ],
