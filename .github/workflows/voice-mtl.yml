@@ -19,18 +19,18 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {ref: f2, variant: c, lines: "P01,P02,Q02,P03", accent: "n1"}
-          - {ref: f2, variant: c, lines: "P04,Q04,P05,P06", accent: "n1"}
-          - {ref: f2, variant: c, lines: "P07,P08,P09,P10", accent: "n1"}
-          - {ref: f2, variant: c, lines: "P11,P12,Q12,P13", accent: "n1"}
-          - {ref: f2, variant: g, lines: "P01,P02,Q02,P03", accent: "n1"}
-          - {ref: f2, variant: g, lines: "P04,Q04,P05,P06", accent: "n1"}
-          - {ref: f2, variant: g, lines: "P07,P08,P09,P10", accent: "n1"}
-          - {ref: f2, variant: g, lines: "P11,P12,Q12,P13", accent: "n1"}
-          - {ref: f2, variant: e, lines: "P01,P02,Q02,P03", accent: "n1"}
-          - {ref: f2, variant: e, lines: "P04,Q04,P05,P06", accent: "n1"}
-          - {ref: f2, variant: e, lines: "P07,P08,P09,P10", accent: "n1"}
-          - {ref: f2, variant: e, lines: "P11,P12,Q12,P13", accent: "n1"}
+          - {ref: f2, variant: c, lines: "B01,B02,B03", accent: "n1"}
+          - {ref: f2, variant: c, lines: "B04,B05,B06,B07", accent: "n1"}
+          - {ref: f2, variant: c, lines: "B08,B09,B10", accent: "n1"}
+          - {ref: f2, variant: c, lines: "B11,B12,B13", accent: "n1"}
+          - {ref: f2, variant: e, lines: "B01,B02,B03", accent: "n1"}
+          - {ref: f2, variant: e, lines: "B04,B05,B06,B07", accent: "n1"}
+          - {ref: f2, variant: e, lines: "B08,B09,B10", accent: "n1"}
+          - {ref: f2, variant: e, lines: "B11,B12,B13", accent: "n1"}
+          - {ref: f2, variant: h, lines: "B01,B02,B03", accent: "n1"}
+          - {ref: f2, variant: h, lines: "B04,B05,B06,B07", accent: "n1"}
+          - {ref: f2, variant: h, lines: "B08,B09,B10", accent: "n1"}
+          - {ref: f2, variant: h, lines: "B11,B12,B13", accent: "n1"}
     steps:
       - uses: actions/checkout@v4
       - name: Free disk space
@@ -80,7 +80,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: ['_M0', '_M1|_N']
+        part: ['_B0', '_B1']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

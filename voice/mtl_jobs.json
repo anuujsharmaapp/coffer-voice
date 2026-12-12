@@ -1,5 +1,5 @@
 {
- "note": "Test 35 (12 Dec 2026 ~11:20 AM IST): back to voice B for Hinglish. Anuj 11:15 AM: \"No. I want you to make the voice exactly like you did earlier we were so close on those voices and scripts\" (after 10:57 AM: \"Make the voice completley North Indian person speaking and fix pronounciations and excitements\"). Voice B only (f2 sound + n1 Delhi steering), variants c/g/e, 3 new seeds. Lessons: \"एक second... रुको!\" keeps ruko; Legion/ThinkPad/UPI in Devanagari; b-lines try Devanagari थाउज़ेंड (breathy th) and कॉफ़र डॉट गोल्ड.",
+ "note": "Test 40 (13 Dec 2026 ~12:10 AM IST): voice B told the way Shubh tells it. Anuj 13 Dec 12:01 AM: \"Can you not replicate as much possible from shubh to our voice B ? And then share it with me.\" Shubh's AUDIO is never a model input (Sarvam's licence bars using its output to make a rival voice, and we never clone a voice): voice B keeps its own sound (f2 + n1 Delhi steering) and takes Shubh's final SCRIPT (Test 39, voice/sarvam_final_t39.json), the word list's spellings, and Shubh's delivery as numbers only (per line: length, pitch range, pitch movement, loudness contrast, measured from the picked takes) to pick and pace the takes. Voice B spellings: Legion/Yoga/ThinkPad/UPI and thousand in Devanagari (breathy th), coffer dot gold in Devanagari.",
  "language": "hi",
  "refs": {
   "f2": "voice/ref/f2_10.wav",
@@ -12,92 +12,75 @@
    "cfg_weight": 0.3,
    "temperature": 0.8
   },
-  "z": {
-   "exaggeration": 1.0,
-   "cfg_weight": 0.0,
-   "temperature": 0.8
-  },
-  "g": {
-   "exaggeration": 1.1,
-   "cfg_weight": 0.3,
-   "temperature": 0.85
-  },
   "e": {
    "exaggeration": 1.2,
    "cfg_weight": 0.3,
    "temperature": 0.9
+  },
+  "h": {
+   "exaggeration": 1.3,
+   "cfg_weight": 0.25,
+   "temperature": 0.9
   }
  },
  "seeds": [
-  20261280,
-  20261281,
-  20261282
+  20261290,
+  20261291,
+  20261292
  ],
  "lines": [
   {
-   "id": "P01",
-   "text": "Axis Bank का card है, और Lenovo laptop लेने वाले हो?"
+   "id": "B01",
+   "text": "Axis Bank का card है? और Lenovo laptop लेने का plan है?"
   },
   {
-   "id": "P02",
-   "text": "एक second... रुको! आपके five thousand rupees बच सकते हैं!"
+   "id": "B02",
+   "text": "रुको यार! आपके पूरे फ़ाइव थाउज़ेंड रुपीज़ बच सकते हैं!"
   },
   {
-   "id": "Q02",
-   "text": "एक सेकंड... रुको! आपके फ़ाइव थाउज़ेंड रुपीज़ बच सकते हैं!"
+   "id": "B03",
+   "text": "और ये मैं नहीं बोल रहा... Axis Bank ने खुद अपने offer terms में लिखा है!"
   },
   {
-   "id": "P03",
-   "text": "ये मैंने नहीं, Axis Bank ने खुद अपने offer terms में लिखा है."
+   "id": "B04",
+   "text": "Lenovo के अपने online store पे... फ़ाइव थाउज़ेंड extra ऑफ़!"
   },
   {
-   "id": "P04",
-   "text": "Lenovo के अपने store पे, five thousand extra off!"
+   "id": "B05",
+   "text": "और सबसे मस्त बात? ये डेबिट कार्ड पे भी चलेगा!"
   },
   {
-   "id": "Q04",
-   "text": "Lenovo के अपने store पे, फ़ाइव थाउज़ेंड extra off!"
+   "id": "B06",
+   "text": "करना क्या है? बस offer page के link से Lenovo की site खोलो."
   },
   {
-   "id": "P05",
-   "text": "और सबसे मस्त बात? ये debit card पे भी चलेगा!"
+   "id": "B07",
+   "text": "Laptop कार्ट में डालो, और checkout पे ये कोड लगा दो. बस, हो गया!"
   },
   {
-   "id": "P06",
-   "text": "करना क्या है? Offer page के link से Lenovo की site खोलो."
+   "id": "B08",
+   "text": "पर दो चीज़ें ध्यान रखना! लीजन, योगा और थिंकपैड पे शायद ना मिले."
   },
   {
-   "id": "P07",
-   "text": "Laptop cart में डालो, और checkout पे ये code लगा दो."
+   "id": "B09",
+   "text": "और यूपीआई पे credit card से pay किया, तो नहीं चलेगा!"
   },
   {
-   "id": "P08",
-   "text": "बस दो चीज़ें याद रखना. लीजन, योगा और थिंकपैड पे शायद ना मिले."
+   "id": "B10",
+   "text": "और हाँ, offer सिर्फ़ thirty first December तक है!"
   },
   {
-   "id": "P09",
-   "text": "और यूपीआई पे credit card से pay किया, तो नहीं चलेगा."
-  },
-  {
-   "id": "P10",
-   "text": "Offer thirty first December तक ही है."
-  },
-  {
-   "id": "P11",
+   "id": "B11",
    "text": "तो बाद में मत बोलना, किसी ने बताया नहीं!"
   },
   {
-   "id": "P12",
-   "text": "ऐसे सारे offers, bank के exact words में, coffer dot gold पे मिलेंगे."
+   "id": "B12",
+   "text": "ऐसे सारे offers, bank के exact words में, कॉफ़र डॉट गोल्ड पे मिलेंगे!"
   },
   {
-   "id": "Q12",
-   "text": "ऐसे सारे offers, bank के exact words में, कॉफ़र डॉट गोल्ड पे मिलेंगे."
-  },
-  {
-   "id": "P13",
-   "text": "और ये उस दोस्त को भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!"
+   "id": "B13",
+   "text": "और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है... अगले महीने laptop ले लूँगा!"
   }
  ],
- "phon_match": "_[PQ]0[24]_"
+ "phon_match": "_B02_|_B04_"
 }
