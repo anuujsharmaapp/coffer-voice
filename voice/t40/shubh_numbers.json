@@ -1,0 +1,119 @@
+{
+ "S01": {
+  "file": "sarvam_v4flash-shubh_enhi_ads-p120-t80_S01-2.wav",
+  "speech_s": 2.54,
+  "rng": 12.041,
+  "mv": 3.456,
+  "med": 2.539,
+  "loud": 6.996,
+  "dur": 2.666
+ },
+ "S02": {
+  "file": "sarvam_v4flash-shubh_enhi_ads-p120-t80_S02-4.wav",
+  "speech_s": 2.56,
+  "rng": 15.843,
+  "mv": 3.693,
+  "med": 6.904,
+  "loud": 9.161,
+  "dur": 2.645
+ },
+ "S03": {
+  "file": "sarvam_v4flash-shubh_enhi_ads-p120-t90_S03-4.wav",
+  "speech_s": 3.44,
+  "rng": 14.3,
+  "mv": 3.492,
+  "med": 1.796,
+  "loud": 10.558,
+  "dur": 3.524
+ },
+ "S04": {
+  "file": "sarvam_v4flash-shubh_enhi_ads-p120-t80_S04-2.wav",
+  "speech_s": 2.85,
+  "rng": 13.24,
+  "mv": 2.736,
+  "med": 3.485,
+  "loud": 6.15,
+  "dur": 2.939
+ },
+ "S05": {
+  "file": "sarvam_v4flash-shubh_enhi_ads-p120-t80_S05-3.wav",
+  "speech_s": 1.92,
+  "rng": 9.463,
+  "mv": 2.518,
+  "med": 3.667,
+  "loud": 6.872,
+  "dur": 2.067
+ },
+ "S06": {
+  "file": "sarvam_v4flash-shubh_enhi_ads-p120-t100_S06-3.wav",
+  "speech_s": 3.08,
+  "rng": 11.554,
+  "mv": 3.432,
+  "med": 3.816,
+  "loud": 7.232,
+  "dur": 3.211
+ },
+ "S07": {
+  "file": "sarvam_v4flash-shubh_enhi_ads-p120-t100_S07-1.wav",
+  "speech_s": 3.28,
+  "rng": 16.969,
+  "mv": 3.387,
+  "med": 1.974,
+  "loud": 8.696,
+  "dur": 3.392
+ },
+ "S08": {
+  "file": "sarvam_v4flash-shubh_enhi_ads-p120-t90_S08-1.wav",
+  "speech_s": 4.49,
+  "rng": 17.628,
+  "mv": 3.372,
+  "med": 1.335,
+  "loud": 7.587,
+  "dur": 4.65
+ },
+ "S09": {
+  "file": "sarvam_v4flash-shubh_enhi_ads-p120-t80_S09-2.wav",
+  "speech_s": 2.48,
+  "rng": 13.847,
+  "mv": 2.435,
+  "med": 3.994,
+  "loud": 9.833,
+  "dur": 2.603
+ },
+ "S10": {
+  "file": "sarvam_v4flash-shubh_enhi_ads-p120-t80_S10-1.wav",
+  "speech_s": 2.31,
+  "rng": 13.168,
+  "mv": 3.622,
+  "med": 1.427,
+  "loud": 8.024,
+  "dur": 2.458
+ },
+ "S11": {
+  "file": "sarvam_v4flash-shubh_enhi_ads-p120-t90_S11-2.wav",
+  "speech_s": 1.49,
+  "rng": 10.532,
+  "mv": 2.875,
+  "med": 0.765,
+  "loud": 10.126,
+  "dur": 1.599
+ },
+ "S12": {
+  "file": "sarvam_v4flash-shubh_enhi_ads-p120-t80_S12-3.wav",
+  "speech_s": 3.21,
+  "rng": 13.971,
+  "mv": 3.466,
+  "med": 2.262,
+  "loud": 9.672,
+  "dur": 3.367
+ },
+ "S13": {
+  "file": "sarvam_v4flash-shubh_enhi_ads-p120-t80_S13-2.wav",
+  "speech_s": 3.94,
+  "rng": 11.778,
+  "mv": 3.417,
+  "med": 2.738,
+  "loud": 6.844,
+  "dur": 4.073
+ }
+}
