@@ -118,10 +118,10 @@ def main():
                 codes = torch.stack(frames, -1)
                 wav = mimi.decode(codes[None].long())[0][0, 0].float().numpy()
             fn = f"{outdir}/m2_{voice.id.lower()}-{style}_{line['id']}_s{seed}.wav"
-            sf.write(fn, wav, 24000)
+            sf.write(fn, wav, 24000, subtype="FLOAT")   # float: a loud decode is never clipped here (peak is set in the build)
             rec = {"file": os.path.basename(fn), "voice": voice.id, "style": style, "id": line["id"], "seed": seed,
                    "text": text, "frames": len(frames), "exp_frames": round(ef, 1), "cap": cap, "stop": reason,
-                   "audio_s": round(len(wav) / 24000, 2), "secs": round(time.time() - t1, 1)}
+                   "audio_s": round(len(wav) / 24000, 2), "peak": round(float(np.abs(wav).max()), 3), "secs": round(time.time() - t1, 1)}
             report.append(rec)
             print(json.dumps(rec, ensure_ascii=False), flush=True)
     json.dump(report, open(f"{outdir}/m2_{voice.id.lower()}-{style}_{ids.replace(',', '-')}.json", "w"),
