@@ -1,5 +1,5 @@
 {
- "note": "18 Dec reel (Zepto, Kotak vs IndusInd vs RBL) voiced by the main chat at the 3:00 PM relay, 12 Dec 2026 - the reels task cannot reach coffer-voice. Voice B (f2 sound + n1 Delhi steering, the voice Anuj called perfect 11 Dec 11:22 PM: \"Voice is perfect. Let's finalise this one.\"), English, one thought per part; thhousand = breathy th (Test 31b); R-B-L spelt out.",
+ "note": "18 Dec reel (Zepto, Kotak vs IndusInd vs RBL) voiced by the main chat at the 3:00 PM relay, 12 Dec 2026 - the reels task cannot reach coffer-voice. Voice B (f2 sound + n1 Delhi steering, the voice Anuj called perfect 11 Dec 11:22 PM: \"Voice is perfect. Let's finalise this one.\"), English, one thought per part; thhousand = breathy th (Test 31b); R-B-L spelt out. 36b retakes: IndusInd spelt Indus-Ind (base/small heard Indisindi, Intacine), Ko-tak (heard Kota/Kodak), coffer dot gold more seeds.",
  "refs": {
   "d": "voice/ref/d10.wav",
   "v3": "voice/ref/v3_10.wav",
@@ -47,47 +47,31 @@
   }
  },
  "seeds": [
-  20261290,
-  20261291,
-  20261292
+  20261293,
+  20261294,
+  20261295
  ],
  "lines": [
   {
-   "id": "Z01",
-   "text": "Ordering on Zepto tonight? Wait! Your credit card can take up to one hundred and twenty five rupees off... that order!"
+   "id": "Z02b",
+   "text": "Kotak, Indus-Ind and R-B-L all have a Zepto offer right now."
   },
   {
-   "id": "Z02",
-   "text": "Kotak, IndusInd and R-B-L all have a Zepto offer right now."
+   "id": "Z04b",
+   "text": "But make it twelve hundred and fifty... and Ko-tak gives you one hundred and twenty five!"
   },
   {
-   "id": "Z03",
-   "text": "We read all three banks' own pages. On a one thhousand rupee order, each one gives you a hundred off."
+   "id": "Z05b",
+   "text": "Indus-Ind's works just once per card, and only while stocks last."
   },
   {
-   "id": "Z04",
-   "text": "But make it twelve hundred and fifty... and Kotak gives you one hundred and twenty five!"
-  },
-  {
-   "id": "Z05",
-   "text": "IndusInd's works just once per card, and only while stocks last."
-  },
-  {
-   "id": "Z06",
-   "text": "So who wins? Kotak... and its offer runs till March!"
-  },
-  {
-   "id": "Z07",
-   "text": "Got IndusInd or R-B-L? Use it by New Year's Eve."
+   "id": "Z07b",
+   "text": "Got Indus-Ind or R-B-L? Use it by New Year's Eve."
   },
   {
    "id": "Z08",
    "text": "All three offers, word for word, are on coffer dot gold."
-  },
-  {
-   "id": "Z09",
-   "text": "Now send this to the friend who orders one packet of chips at a time on Zepto!"
   }
  ],
- "phon_match": "_Z03_"
+ "phon_match": "_Z99_"
 }
