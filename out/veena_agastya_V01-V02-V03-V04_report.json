@@ -1,0 +1,34 @@
+[
+ {
+  "file": "veena_agastya_V01.wav",
+  "tokens": 281,
+  "secs": 47.0,
+  "tok_per_s": 5.98,
+  "audio_s": 3.41,
+  "ended": true
+ },
+ {
+  "file": "veena_agastya_V02.wav",
+  "tokens": 274,
+  "secs": 45.8,
+  "tok_per_s": 5.98,
+  "audio_s": 3.33,
+  "ended": true
+ },
+ {
+  "file": "veena_agastya_V03.wav",
+  "tokens": 316,
+  "secs": 53.5,
+  "tok_per_s": 5.9,
+  "audio_s": 3.84,
+  "ended": true
+ },
+ {
+  "file": "veena_agastya_V04.wav",
+  "tokens": 253,
+  "secs": 42.2,
+  "tok_per_s": 5.99,
+  "audio_s": 3.07,
+  "ended": true
+ }
+]

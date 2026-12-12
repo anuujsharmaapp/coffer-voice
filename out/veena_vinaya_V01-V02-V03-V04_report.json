@@ -1,0 +1,34 @@
+[
+ {
+  "file": "veena_vinaya_V01.wav",
+  "tokens": 274,
+  "secs": 105.0,
+  "tok_per_s": 2.61,
+  "audio_s": 3.33,
+  "ended": true
+ },
+ {
+  "file": "veena_vinaya_V02.wav",
+  "tokens": 281,
+  "secs": 108.3,
+  "tok_per_s": 2.59,
+  "audio_s": 3.41,
+  "ended": true
+ },
+ {
+  "file": "veena_vinaya_V03.wav",
+  "tokens": 309,
+  "secs": 120.5,
+  "tok_per_s": 2.57,
+  "audio_s": 3.75,
+  "ended": true
+ },
+ {
+  "file": "veena_vinaya_V04.wav",
+  "tokens": 267,
+  "secs": 100.2,
+  "tok_per_s": 2.66,
+  "audio_s": 3.24,
+  "ended": true
+ }
+]
