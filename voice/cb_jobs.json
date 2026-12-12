@@ -1,5 +1,5 @@
 {
- "note": "Test 31b (11 Dec 2026 ~9:55 PM IST): Test 31's 'thousand' takes all start with a plain t (Praat: 20-45 ms of breath after the release; the old B takes Anuj called South Indian: 20-30 ms) - North Indian 'thousand' is 'thau-zend' with a breathy th. Spellings that put an h after the t: t-housand, t'housand, thhousand. The phon job now writes timed sounds (phon2.py).",
+ "note": "Test 35b (12 Dec 2026 ~11:20 AM IST): the F7 voice B model itself (English Chatterbox, f2 sound + n1 Delhi steering) reading the Hinglish script in Roman letters - the exact earlier voice (Anuj 11:15 AM). thhousand = breathy th (Test 31b); UPI as you-pee-eye (Test 23b).",
  "refs": {
   "d": "voice/ref/d10.wav",
   "v3": "voice/ref/v3_10.wav",
@@ -47,35 +47,63 @@
   }
  },
  "seeds": [
-  20261264,
-  20261265,
-  20261266
+  20261280,
+  20261281,
+  20261282
  ],
  "lines": [
   {
-   "id": "U02f",
-   "text": "Do this first... and save five t-housand rupees."
+   "id": "R01",
+   "text": "Axis Bank ka card hai, aur Lenovo laptop lene waale ho?"
   },
   {
-   "id": "U02g",
-   "text": "Do this first... and save five t'housand rupees."
+   "id": "R02",
+   "text": "Ek second... ruko! Aapke five thhousand rupees bach sakte hain!"
   },
   {
-   "id": "U02h",
-   "text": "Do this first... and save five thhousand rupees."
+   "id": "R03",
+   "text": "Ye maine nahin, Axis Bank ne khud apne offer terms mein likha hai."
   },
   {
-   "id": "U04f",
-   "text": "An extra five t-housand off, on Lenovo's own store..."
+   "id": "R04",
+   "text": "Lenovo ke apne store pe, five thhousand extra off!"
   },
   {
-   "id": "U04g",
-   "text": "An extra five t'housand off, on Lenovo's own store..."
+   "id": "R05",
+   "text": "Aur sabse mast baat? Ye debit card pe bhi chalega!"
   },
   {
-   "id": "U04h",
-   "text": "An extra five thhousand off, on Lenovo's own store..."
+   "id": "R06",
+   "text": "Karna kya hai? Offer page ke link se Lenovo ki site kholo."
+  },
+  {
+   "id": "R07",
+   "text": "Laptop cart mein daalo, aur checkout pe ye code laga do."
+  },
+  {
+   "id": "R08",
+   "text": "Bas do cheezein yaad rakhna. Legion, Yoga aur ThinkPad pe shaayad na mile."
+  },
+  {
+   "id": "R09",
+   "text": "Aur you-pee-eye pe credit card se pay kiya, toh nahin chalega."
+  },
+  {
+   "id": "R10",
+   "text": "Offer thirty first December tak hi hai."
+  },
+  {
+   "id": "R11",
+   "text": "Toh baad mein mat bolna, kisi ne bataaya nahin!"
+  },
+  {
+   "id": "R12",
+   "text": "Aise saare offers, bank ke exact words mein, coffer dot gold pe milenge."
+  },
+  {
+   "id": "R13",
+   "text": "Aur ye us dost ko bhejo, jo saal bhar se bol raha hai, agle mahine laptop le loonga!"
   }
  ],
- "phon_match": "_U0[24][f-h]_"
+ "phon_match": "_R0[24]_"
 }
