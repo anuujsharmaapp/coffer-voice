@@ -26,7 +26,7 @@ TOOLS = '/home/claude/content-generator/reel-kit/v8/tools'
 # the director's beats between the 13 lines (hook beat, warning shift, deadline punch ...)
 GAPS = '0.30,0.34,0.28,0.36,0.32,0.20,0.42,0.26,0.40,0.24,0.42,0.34'
 TEMPO = {'L03': 1.05, 'L06': 1.05}       # [faster, conversational]
-IGN = re.compile(r'^(pay|december->डिसंबर)$')
+IGN = re.compile(r'^(pay|december->डिसंबर|laptop->लैपटोप|laptop->लैप्टोप)$')   # spelling only, same sound
 
 
 def norm_words(t):
@@ -98,8 +98,8 @@ for p in sorted(glob.glob(os.path.join(CLIPS, 'm2_*_L??_s*.wav'))):
     heard = RB.get(f)
     if heard is None:
         continue
-    style = vs.split('-')[1]
-    expected = LINES[lid][style]
+    # every style is scored against the mix line (same words; number words and English words as the read-back writes them)
+    expected = LINES[lid]['mix']
     share, sl = slips.score(expected, heard)
     sl = [s for s in sl if not IGN.match(s)]
     if not tail_ok(expected, heard):

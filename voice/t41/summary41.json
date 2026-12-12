@@ -1,0 +1,56 @@
+{
+ "abhay-dev": {
+  "lines": 13,
+  "clean": 12,
+  "secs": 61.0,
+  "rng": 14.9,
+  "mv": 4.26,
+  "loud": 17.1,
+  "file": "/home/claude/t41/run/pick/abhay-dev.wav"
+ },
+ "abhay-mix": {
+  "lines": 13,
+  "clean": 11,
+  "secs": 64.2,
+  "rng": 16.5,
+  "mv": 4.43,
+  "loud": 17.3,
+  "file": "/home/claude/t41/run/pick/abhay-mix.wav"
+ },
+ "akshat-dev": {
+  "lines": 13,
+  "clean": 11,
+  "secs": 54.6,
+  "rng": 15.6,
+  "mv": 4.15,
+  "loud": 16.4,
+  "file": "/home/claude/t41/run/pick/akshat-dev.wav"
+ },
+ "akshat-mix": {
+  "lines": 13,
+  "clean": 10,
+  "secs": 55.0,
+  "rng": 14.5,
+  "mv": 4.33,
+  "loud": 16.3,
+  "file": "/home/claude/t41/run/pick/akshat-mix.wav"
+ },
+ "ritvik-mix": {
+  "lines": 13,
+  "clean": 12,
+  "secs": 44.7,
+  "rng": 12.7,
+  "mv": 3.69,
+  "loud": 14.0,
+  "file": "/home/claude/t41/run/pick/ritvik-mix.wav"
+ },
+ "shaunak-mix": {
+  "lines": 13,
+  "clean": 12,
+  "secs": 52.6,
+  "rng": 16.7,
+  "mv": 4.04,
+  "loud": 13.2,
+  "file": "/home/claude/t41/run/pick/shaunak-mix.wav"
+ }
+}

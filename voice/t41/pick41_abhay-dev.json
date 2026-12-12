@@ -1,0 +1,121 @@
+{
+ "L01": {
+  "file": "m2_abhay-dev_L01_s20261301.wav",
+  "slips": [],
+  "heard": "लेप्टॉप लेने जा रहे हो, रुको,",
+  "clean": "2/2",
+  "rng": 14.9,
+  "mv": 4.61,
+  "len": 3.12
+ },
+ "L02": {
+  "file": "m2_abhay-dev_L02_s20261302.wav",
+  "slips": [],
+  "heard": "Axis Bank का कार्ड है तो पूरे 5000 रुपीज बच सकते हैं",
+  "clean": "2/2",
+  "rng": 15.5,
+  "mv": 4.53,
+  "len": 5.52
+ },
+ "L03": {
+  "file": "m2_abhay-dev_L03_s20261302.wav",
+  "slips": [],
+  "heard": "और ये मैं नहीं कह रहा, Axis Bank ने खुद अपने Terms में लिखा है.",
+  "clean": "2/2",
+  "rng": 14.3,
+  "mv": 4.68,
+  "len": 5.3
+ },
+ "L04": {
+  "file": "m2_abhay-dev_L04_s20261302.wav",
+  "slips": [],
+  "heard": "Lenovo के अपने online store पे 5000 extra off",
+  "clean": "1/2",
+  "rng": 18.8,
+  "mv": 3.68,
+  "len": 4.19
+ },
+ "L05": {
+  "file": "m2_abhay-dev_L05_s20261301.wav",
+  "slips": [],
+  "heard": "और सबसे बड़ी बात डेबिट कार्ड पे भी चलेगा",
+  "clean": "2/2",
+  "rng": 15.6,
+  "mv": 5.19,
+  "len": 3.36
+ },
+ "L06": {
+  "file": "m2_abhay-dev_L06_s20261302.wav",
+  "slips": [],
+  "heard": "करना क्या है? ओफर पेज के लिंक से लेनोवो की साइट खोलो.",
+  "clean": "2/2",
+  "rng": 17.9,
+  "mv": 4.53,
+  "len": 5.28
+ },
+ "L07": {
+  "file": "m2_abhay-dev_L07_s20261302.wav",
+  "slips": [],
+  "heard": "लैप्टॉप कार्ट में डालो, चेकाउट पे कोड लगाओ, बस, हो गया.",
+  "clean": "1/2",
+  "rng": 13.1,
+  "mv": 3.74,
+  "len": 4.89
+ },
+ "L08": {
+  "file": "m2_abhay-dev_L08_s20261301.wav",
+  "slips": [
+   "thinkpad"
+  ],
+  "heard": "पर दो चीजें ध्यान रखना लीजन, योगा और थिंक पैट पे शायद ना मिले",
+  "clean": "0/2",
+  "rng": 15.7,
+  "mv": 3.95,
+  "len": 5.28
+ },
+ "L09": {
+  "file": "m2_abhay-dev_L09_s20261301.wav",
+  "slips": [],
+  "heard": "और UPI पे credit card से pay किया तो नहीं चलेगा",
+  "clean": "2/2",
+  "rng": 13.6,
+  "mv": 5.07,
+  "len": 4.08
+ },
+ "L10": {
+  "file": "m2_abhay-dev_L10_s20261301.wav",
+  "slips": [],
+  "heard": "Offer सिर्फ 31st December तक है",
+  "clean": "1/2",
+  "rng": 13.7,
+  "mv": 4.96,
+  "len": 2.92
+ },
+ "L11": {
+  "file": "m2_abhay-dev_L11_s20261302.wav",
+  "slips": [],
+  "heard": "तो बाद में मत कहना किसी ने बताया नहीं।",
+  "clean": "2/2",
+  "rng": 15.3,
+  "mv": 5.58,
+  "len": 3.46
+ },
+ "L12": {
+  "file": "m2_abhay-dev_L12_s20261301.wav",
+  "slips": [],
+  "heard": "ऐसे सारे offers bank के exact words में coffer.gold पे",
+  "clean": "2/2",
+  "rng": 14.1,
+  "mv": 4.03,
+  "len": 5.34
+ },
+ "L13": {
+  "file": "m2_abhay-dev_L13_s20261301.wav",
+  "slips": [],
+  "heard": "और ये उस दोस्त को जरूर भेजो, जो साल भर से बोल रहा है, अगले महीने लैप्टॉप ले लूँगा.",
+  "clean": "1/2",
+  "rng": 10.8,
+  "mv": 3.25,
+  "len": 5.76
+ }
+}
