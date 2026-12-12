@@ -1,0 +1,63 @@
+name: vc-knn
+# Test 34e (12 Dec 2026): kNN-VC (voice/gen_knn.py, bshall/knn-vc pinned, MIT) conversion of past runs' takes to voice B, using the
+# voice B pool on branch pool-b. branches is a space-separated list of clips branches; pattern picks the files. Started by hand
+# through the REST API. kNN-VC runs after the checkout drops its credentials. Results: branch vc-out-<this run id>.
+on:
+  workflow_dispatch:
+    inputs:
+      branches:
+        description: space-separated clips branches (voice-out-<run id> ...)
+        required: true
+      pattern:
+        description: file name regex
+        required: true
+      topk:
+        description: pool pieces averaged per 20 ms
+        required: false
+        default: '4'
+permissions:
+  contents: write
+jobs:
+  vc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Get clips and pool
+        env:
+          BRS: ${{ inputs.branches }}
+        run: |
+          mkdir -p clips/out
+          for br in $BRS; do
+            git fetch -q "https://github.com/${{ github.repository }}.git" "$br"
+            mkdir -p tmpc && GIT_INDEX_FILE=/tmp/vc-index git --work-tree=tmpc checkout FETCH_HEAD -- out && cp tmpc/out/*.wav clips/out/ && rm -rf tmpc
+          done
+          git fetch -q "https://github.com/${{ github.repository }}.git" pool-b
+          mkdir -p poolb && GIT_INDEX_FILE=/tmp/pool-index git --work-tree=poolb checkout FETCH_HEAD -- pool
+          ls clips/out | wc -l; ls poolb/pool | wc -l
+      - name: Install kNN-VC (CPU, pinned)
+        run: |
+          git init -q knnvc && cd knnvc
+          git fetch -q --depth 1 https://github.com/bshall/knn-vc.git c616845c4e309e24d5927f15adbdf277a3d65358
+          git checkout -q FETCH_HEAD
+          pip install -q torch==2.4.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q numpy==1.26.4 soundfile
+      - name: Convert
+        env:
+          PAT: ${{ inputs.pattern }}
+          TOPK: ${{ inputs.topk }}
+        run: python voice/gen_knn.py knnvc poolb/pool clips/out "$PAT" vcout "$TOPK"
+      - name: Push results
+        run: |
+          git init -q keep && mkdir -p keep/out && cp vcout/*.wav keep/out/ && cd keep
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out && git commit -qm "kNN-VC conversion (pool-b) of ${{ inputs.branches }} ($PAT)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/vc-out-${{ github.run_id }}
+        env:
+          PAT: ${{ inputs.pattern }}
