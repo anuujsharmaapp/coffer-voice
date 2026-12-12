@@ -1,0 +1,146 @@
+[
+ {
+  "file": "mtl_f2e-n1_B11_s20261290.wav",
+  "line": "B11",
+  "text": "तो बाद में मत बोलना, किसी ने बताया नहीं!",
+  "seed": 20261290,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 4.44,
+  "took": 51.5
+ },
+ {
+  "file": "mtl_f2e-n1_B12_s20261290.wav",
+  "line": "B12",
+  "text": "ऐसे सारे offers, bank के exact words में, कॉफ़र डॉट गोल्ड पे मिलेंगे!",
+  "seed": 20261290,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 6.48,
+  "took": 66.7
+ },
+ {
+  "file": "mtl_f2e-n1_B13_s20261290.wav",
+  "line": "B13",
+  "text": "और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है... अगले महीने laptop ले लूँगा!",
+  "seed": 20261290,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 6.28,
+  "took": 66.0
+ },
+ {
+  "file": "mtl_f2e-n1_B11_s20261291.wav",
+  "line": "B11",
+  "text": "तो बाद में मत बोलना, किसी ने बताया नहीं!",
+  "seed": 20261291,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 4.28,
+  "took": 49.8
+ },
+ {
+  "file": "mtl_f2e-n1_B12_s20261291.wav",
+  "line": "B12",
+  "text": "ऐसे सारे offers, bank के exact words में, कॉफ़र डॉट गोल्ड पे मिलेंगे!",
+  "seed": 20261291,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 5.6,
+  "took": 59.8
+ },
+ {
+  "file": "mtl_f2e-n1_B13_s20261291.wav",
+  "line": "B13",
+  "text": "और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है... अगले महीने laptop ले लूँगा!",
+  "seed": 20261291,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 6.24,
+  "took": 63.8
+ },
+ {
+  "file": "mtl_f2e-n1_B11_s20261292.wav",
+  "line": "B11",
+  "text": "तो बाद में मत बोलना, किसी ने बताया नहीं!",
+  "seed": 20261292,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 4.48,
+  "took": 52.2
+ },
+ {
+  "file": "mtl_f2e-n1_B12_s20261292.wav",
+  "line": "B12",
+  "text": "ऐसे सारे offers, bank के exact words में, कॉफ़र डॉट गोल्ड पे मिलेंगे!",
+  "seed": 20261292,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 6.36,
+  "took": 65.2
+ },
+ {
+  "file": "mtl_f2e-n1_B13_s20261292.wav",
+  "line": "B13",
+  "text": "और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है... अगले महीने laptop ले लूँगा!",
+  "seed": 20261292,
+  "ref": "f2",
+  "accent": "n1",
+  "variant": "e",
+  "settings": {
+   "exaggeration": 1.2,
+   "cfg_weight": 0.3,
+   "temperature": 0.9
+  },
+  "seconds": 6.56,
+  "took": 66.9
+ }
+]
