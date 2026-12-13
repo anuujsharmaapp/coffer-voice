@@ -1,0 +1,30 @@
+{
+ "used_requests": 3,
+ "budget": 3,
+ "report": [
+  {
+   "what": "speak W2 design:dost #1",
+   "status": 200,
+   "secs": 12.3,
+   "file": "gem_design-dost_W2_1.wav",
+   "bytes": 2045840,
+   "error": ""
+  },
+  {
+   "what": "speak W2 design:dost #2",
+   "status": 200,
+   "secs": 11.3,
+   "file": "gem_design-dost_W2_2.wav",
+   "bytes": 1946000,
+   "error": ""
+  },
+  {
+   "what": "speak W2 design:josh #1",
+   "status": 200,
+   "secs": 11.1,
+   "file": "gem_design-josh_W2_1.wav",
+   "bytes": 1882160,
+   "error": ""
+  }
+ ]
+}
