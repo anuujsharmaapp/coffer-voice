@@ -7,12 +7,16 @@ last 12 frames, controlled stop; depth temp 0.7, top-k 64, all 32 codebooks). fp
 
 The voices are the release's built-in synthetic personas (voices/voices.json) - nobody's voice is copied.
 
-usage: python voice/gen_m2.py <maya2-native dir> <voice name> <style: mix|dev> <outdir> "<line ids, comma>" [seeds]
-reads voice/m2_jobs.json {lines:[{id, mix, dev}], seeds:[...], sampling:{...}}
+usage: python voice/gen_m2.py <maya2-native dir> <voice name> <style> <outdir> "<line ids, comma>" [seeds] [cb0 temp]
+reads voice/m2_jobs.json {lines:[{id, <style>: text}], seeds:[...], sampling:{...}}; style = any text key of a line
+(mix, dev, mixT, devT ...). A cb0 temperature given on the command line (Test 42) is put in the file names (-t105).
+Inline style cues such as [excited] are the release's own (maya3/guards.py STYLE_TAGS); they are left out of the
+expected-length estimate.
 """
 import collections
 import json
 import os
+import re
 import sys
 import time
 
@@ -30,6 +34,11 @@ def main():
     seeds = [int(s) for s in sys.argv[6].split(",")] if len(sys.argv) > 6 and sys.argv[6] else jobs["seeds"]
     sp = {"cb0_temp": 0.9, "cb0_top_k": 64, "cb0_rep": 0.8, "cb0_rep_win": 12, "temp": 0.7, "top_k": 64, "q": 32}
     sp.update(jobs.get("sampling", {}))
+    ttag = ""
+    if len(sys.argv) > 7 and sys.argv[7].strip():
+        sp["cb0_temp"] = float(sys.argv[7])
+        ttag = f"-t{int(round(sp['cb0_temp'] * 100)):03d}"
+    print("sampling", sp, flush=True)
     want = [x.strip() for x in ids.split(",") if x.strip()]
     lines = [l for l in jobs["lines"] if l["id"] in want]
 
@@ -71,7 +80,7 @@ def main():
     report = []
     for line in lines:
         text = line[style]
-        ef, er = S.expected_frames(prior, "hi", len(text))
+        ef, er = S.expected_frames(prior, "hi", len(re.sub(r"\[[a-z _]+\]\s*", "", text)))
         cap = min(1500, int(2.0 * (ef + er) + 40))
         minimum = max(4, int(0.5 * ef))
         for seed in seeds:
@@ -117,14 +126,14 @@ def main():
                         print(f"  {line['id']} s{seed}: {(time.time() - t1) / 10:.2f}s per frame (first 10)", flush=True)
                 codes = torch.stack(frames, -1)
                 wav = mimi.decode(codes[None].long())[0][0, 0].float().numpy()
-            fn = f"{outdir}/m2_{voice.id.lower()}-{style}_{line['id']}_s{seed}.wav"
+            fn = f"{outdir}/m2_{voice.id.lower()}-{style}{ttag}_{line['id']}_s{seed}.wav"
             sf.write(fn, wav, 24000, subtype="FLOAT")   # float: a loud decode is never clipped here (peak is set in the build)
-            rec = {"file": os.path.basename(fn), "voice": voice.id, "style": style, "id": line["id"], "seed": seed,
+            rec = {"file": os.path.basename(fn), "voice": voice.id, "style": style, "cb0_temp": sp["cb0_temp"], "id": line["id"], "seed": seed,
                    "text": text, "frames": len(frames), "exp_frames": round(ef, 1), "cap": cap, "stop": reason,
                    "audio_s": round(len(wav) / 24000, 2), "peak": round(float(np.abs(wav).max()), 3), "secs": round(time.time() - t1, 1)}
             report.append(rec)
             print(json.dumps(rec, ensure_ascii=False), flush=True)
-    json.dump(report, open(f"{outdir}/m2_{voice.id.lower()}-{style}_{ids.replace(',', '-')}.json", "w"),
+    json.dump(report, open(f"{outdir}/m2_{voice.id.lower()}-{style}{ttag}_{ids.replace(',', '-')}_s{'-'.join(map(str, seeds))}.json", "w"),
               ensure_ascii=False, indent=1)
 
 

@@ -2,6 +2,7 @@ name: voice-m2
 # Test 41 (13 Dec 2026): Maya 2 Native (Maya Research, Apache-2.0) on GitHub's free CPU runners - voice/gen_m2.py runs the
 # release's plain-PyTorch decode (no CUDA). Matrix comes from voice/m2_jobs.json "matrix". Clips -> branch voice-out-<run id>,
 # Hindi read-back (Whisper large-v3-turbo) -> readback-<run id><part>.
+# Test 42: a matrix row may carry temp (cb0 temperature, put in the file names) and any text style of the line (mixT = with the release's style cues).
 on:
   push:
     branches: [main]
@@ -55,7 +56,7 @@ jobs:
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           TOKENIZERS_PARALLELISM: "false"
-        run: python voice/gen_m2.py m2 "${{ matrix.voice }}" "${{ matrix.style }}" out "${{ matrix.lines }}" "${{ matrix.seeds }}"
+        run: python voice/gen_m2.py m2 "${{ matrix.voice }}" "${{ matrix.style }}" out "${{ matrix.lines }}" "${{ matrix.seeds }}" "${{ matrix.temp }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
