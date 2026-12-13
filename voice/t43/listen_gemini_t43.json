@@ -1,0 +1,94 @@
+{
+ "model": "gemini-3.8-flash",
+ "gem_design-bhai_W1_1.wav": {
+  "heard": "अरे, लैपटॉप लेने जा रहे हो? रुको! Axis Bank का कार्ड है? तो पूरे five thousand rupees बच सकते हैं! और ये मैं नहीं बोल रहा, Axis Bank ने खुद अपने terms में लिखा है। Lenovo के अपने online store पे, five thousand extra off! और सबसे मज़े की बात? debit card पे भी चलेगा! करना क्या है? offer page के link से Lenovo की site खोलो, लैपटॉप cart में डालो, checkout पे code लगाओ, और बस, हो गया! पर दो चीज़ें ध्यान रखना। Legion, Yoga और ThinkPad पे शायद ना मिले। और UPI पे credit card से pay किया, तो नहीं चलेगा! Offer सिर्फ thirty first December तक है, तो बाद में मत कहना, किसी ने बताया नहीं! ऐसे सारे offers, bank के exact words में, coffer dot gold पे। और ये उस दोस्त को जरूर भेजो, जो साल भर से बोल रहा है, अगले महीने लैपटॉप ले लूँगा!",
+  "slips": [
+   {
+    "script": "Legion",
+    "heard_as": "लीजीयन (Lee-jee-an)",
+    "severity": "minor"
+   }
+  ],
+  "human": 9,
+  "exciting": 8,
+  "why": "The delivery is lively, natural, and well-paced for an Instagram reel with clear diction throughout."
+ },
+ "gem_design-dost_W1_1.wav": {
+  "heard": "अरे laptop लेने जा रहे हो? रुको! Axis Bank का card है? तो पूरे five thousand rupees बच सकते हैं! और ये मैं नहीं बोल रहा, Axis Bank ने ख़ुद अपने terms में लिखा है। Linovo के अपने online store पे five thousand extra off! और सबसे मज़े की बात? debit card पे भी चलेगा! करना क्या है? offer page के link से Linovo की site खोलो, laptop cart में डालो, checkout पे code लगाओ, और बस हो गया! पर दो चीज़ें ध्यान रखना। Legion, Yoga और ThinkPad पे शायद ना मिले। और UPI पे credit card से pay किया तो नहीं चलेगा! Offer सिर्फ़ thirty first December तक है, तो बाद में मत कहना किसी ने बताया नहीं! ऐसे सारे offers bank के exact words में coffer dot gold पे। और ये उस दोस्त को ज़रूर भेजो जो साल भर से बोल रहा है अगले महीने laptop ले लूँगा!",
+  "slips": [
+   {
+    "script": "लेनोवो",
+    "heard_as": "Linovo",
+    "severity": "minor"
+   },
+   {
+    "script": "लेनोवो",
+    "heard_as": "Linovo",
+    "severity": "minor"
+   }
+  ],
+  "human": 9,
+  "exciting": 9,
+  "why": "Extremely punchy, engaging, and conversational reel delivery with great pacing, with only minor 'Linovo' vowel shifts."
+ },
+ "gem_design-dost_W2_1.wav": {
+  "heard": "अरे, laptop लेने जा रहे हो? रुको! Axis Bank का card है? तो पूरे five thousand rupees बच सकते हैं! और ये मैं नहीं बोल रहा, Axis Bank ने खुद अपने terms में लिखा है। Lenovo के अपने online store पे, five thousand extra off! और सबसे मज़े की बात? debit card पे भी चलेगा! करना क्या है? offer page के link से Lenovo की site खोलो, laptop cart में डालो, checkout पे code लगाओ, और बस, हो गया! पर दो चीज़ें ध्यान रखना। Legion, Yoga और ThinkPad पे शायद ना मिले। और UPI पे credit card से pay किया, तो नहीं चलेगा! offer सिर्फ thirty first December तक है, तो बाद में मत कहना, किसी ने बताया नहीं! ऐसे सारे offers, bank के exact words में, coffer dot gold पे। और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+  "slips": [],
+  "human": 10,
+  "exciting": 9,
+  "why": "Clear, energetic, and engaging reel-style delivery with crisp Hinglish diction and natural pacing."
+ },
+ "gem_design-dost_W2_2.wav": {
+  "heard": "अरे, laptop लेने जा रहे हो? रुको! Axis Bank का card है? तो पूरे five thousand rupees बच सकते हैं! और ये मैं नहीं बोल रहा, Axis Bank ने ख़ुद अपने terms में लिखा है। Lenovo के अपने online store पे, five thousand extra off! और सबसे मज़े की बात? debit card पे भी चलेगा! करना क्या है? offer page के link से Lenovo की site खोलो, laptop cart में डालो, checkout पे code लगाओ, और बस, हो गया! पर दो चीज़ें ध्यान रखना। Legion, Yoga और ThinkPad पे शायद ना मिले। और UPI पे credit card से pay किया, तो नहीं चलेगा! offer सिर्फ़ thirty first December तक है, तो बाद में मत कहना, किसी ने बताया नहीं! ऐसे सारे offers, bank के exact words में, coffer dot gold पे। और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+  "slips": [],
+  "human": 10,
+  "exciting": 10,
+  "why": "Flawless, punchy delivery with great conversational dynamics, natural pauses, and engaging creator-style cadence."
+ },
+ "gem_design-dost_W3_1.wav": {
+  "heard": "अरे, laptop लेने जा रहे हो? रुको! Axis Bank का card है? तो पूरे five thousand rupees बच सकते हैं! और ये मैं नहीं बोल रहा, Axis Bank ने खुद अपने terms में लिखा है। Lenovo के अपने online store पे, five thousand extra off! और सबसे मज़े की बात? debit card पे भी चलेगा! करना क्या है? offer page के link से Lenovo की site खोलो, laptop cart में डालो, checkout पे code लगाओ, और बस, हो गया! पर दो चीज़ें ध्यान रखना। Legion, Yoga और ThinkPad पे शायद ना मिले। और UPI पे credit card से pay किया, तो नहीं चलेगा! offer सिर्फ thirty-first December तक है, तो बाद में मत कहना, किसी ने बताया नहीं! ऐसे सारे offers, bank के exact words में, coffer dot gold पे। और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+  "slips": [],
+  "human": 9,
+  "exciting": 9,
+  "why": "Clear, energetic, and natural delivery with flawless Hinglish pronunciation and great conversational pacing for a reel."
+ },
+ "gem_design-dost_W3_2.wav": {
+  "heard": "अरे, laptop लेने जा रहे हो? रुको! Axis Bank का card है? तो पूरे five thousand rupees बच सकते हैं! और ये मैं नहीं बोल रहा, Axis Bank ने ख़ुद अपने terms में लिखा है। Lenovo के अपने online store पे, five thousand extra off! और सबसे मज़े की बात? debit card पे भी चलेगा! करना क्या है? offer page के link से Lenovo की site खोलो, laptop cart में डालो, checkout पे code लगाओ, और बस, हो गया! पर दो चीज़ें ध्यान रखना। Legion, Yoga और ThinkPad पे शायद ना मिले। और UPI पे credit card से pay किया, तो नहीं चलेगा! offer सिर्फ़ thirty first December तक है, तो बाद में मत कहना, किसी ने बताया नहीं! ऐसे सारे offers, bank के exact words में, coffer dot gold पे। और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+  "slips": [],
+  "human": 9,
+  "exciting": 9,
+  "why": "Extremely energetic, natural, and persuasive delivery perfectly tailored for an Instagram reel."
+ },
+ "gem_design-josh_W1_1.wav": {
+  "heard": "अरे, laptop लेने जा रहे हो? रुको! Axis Bank का कार्ड है? तो पूरे five thousand rupees बच सकते हैं! और ये मैं नहीं बोल रहा, Axis Bank ने ख़ुद अपने terms में लिखा है। Lenovo के अपने online store पे, five thousand extra off! और सबसे मज़े की बात? debit card पे भी चलेगा! करना क्या है? offer page के link से Lenovo की site खोलो, laptop cart में डालो, checkout पे code लगाओ, और बस, हो गया! पर दो चीज़ें ध्यान रखना। Legion, Yoga और ThinkPad पे शायद ना मिले। और UPI पे credit card से pay किया, तो नहीं चलेगा! Offer सिर्फ़ thirty first December तक है, तो बाद में मत कहना, किसी ने बताया नहीं! ऐसे सारे offers, bank के exact words में, coffer dot gold पे। और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+  "slips": [],
+  "human": 10,
+  "exciting": 9,
+  "why": "Flawless, punchy delivery perfectly tailored for an Instagram reel with natural code-switching and great energetic pacing."
+ },
+ "gem_design-josh_W2_1.wav": {
+  "heard": "अरे laptop लेने जा रहे हो? रुको! Axis Bank का card है? तो पूरे five thousand rupees बच सकते हैं! और ये मैं नहीं बोल रहा, Axis Bank ने खुद अपने terms में लिखा है। Lenovo के अपने online store पे five thousand extra off! और सबसे मज़े की बात? debit card पे भी चलेगा! करना क्या है? offer page के link से Lenovo की site खोलो, laptop cart में डालो, checkout पे code लगाओ, और बस हो गया! पर दो चीज़ें ध्यान रखना। Legion, Yoga और ThinkPad पे शायद ना मिले। और UPI पे credit card से pay किया तो नहीं चलेगा! offer सिर्फ thirty first December तक है, तो बाद में मत कहना किसी ने बताया नहीं! ऐसे सारे offers bank के exact words में coffer dot gold पे। और ये उस दोस्त को ज़रूर भेजो जो साल भर से बोल रहा है अगले महीने laptop ले लूँगा!",
+  "slips": [],
+  "human": 10,
+  "exciting": 9,
+  "why": "Flawlessly paced, punchy Instagram reel delivery with natural Hinglish cadence and genuine excitement throughout."
+ },
+ "gem_prebuilt-fenrir_W1_1.wav": {
+  "heard": "अरे, laptop लेने जा रहे हो? रुको! Axis Bank का card है? तो पूरे five thousand rupees बच सकते हैं! और ये मैं नहीं बोल रहा, Axis Bank ने ख़ुद अपनी terms में लिखा है। Lenovo के अपनी online store पे, five thousand extra off! और सबसे मज़े की बात? debit card पे भी चलेगा! करना क्या है? Offer page के link से Lenovo की site खोलो, laptop cart में डालो, checkout पे code लगाओ, और बस, हो गया! पर दो चीज़ें ध्यान रखना। Legion, Yoga और ThinkPad पे शायद ना मिले। और UPI पे credit card से pay किया, तो नहीं चलेगा! Offer सिर्फ़ thirty first December तक है, तो बाद में मत कहना, किसी ने बताया नहीं! ऐसे सारे offers, bank के exact words में, coffer dot gold पे। और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+  "slips": [
+   {
+    "script": "अपने",
+    "heard_as": "अपनी",
+    "severity": "minor"
+   },
+   {
+    "script": "अपने",
+    "heard_as": "अपनी",
+    "severity": "minor"
+   }
+  ],
+  "human": 10,
+  "exciting": 10,
+  "why": "Extremely punchy, engaging, and conversational delivery that fits the fast-paced Instagram reel format perfectly."
+ }
+}

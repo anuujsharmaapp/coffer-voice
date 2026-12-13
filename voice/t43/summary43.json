@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-13",
+ "model": "gemini-3.8-flash-tts",
+ "designed_voices": {
+  "dost": "voice_icytaespwwbc",
+  "bhai": "voice_1k8yymi9uzcp",
+  "josh": "voice_vj0gx3pqq1tb"
+ },
+ "runs": {
+  "run1": 49094633371,
+  "run2": 49095855359,
+  "run3": 49096450081,
+  "listen": 49097091980
+ },
+ "free_requests_used_13_dec": "9 speak requests (designs did not count against the 10 a day)",
+ "picked": {
+  "COFFER voice - Dost.m4a": {
+   "take": "gem_design-dost_W2_2.wav",
+   "secs": 40.6,
+   "pitch_movement": 5.21,
+   "median_hz": 153,
+   "whisper": "Axis, Lenovo x2, 31st December, coffer.gold right; heard ThinkPad -pat / 'kret kart' (a soft final d)",
+   "gemini_listener": "human 10, exciting 10, no slips"
+  },
+  "COFFER voice - Josh.m4a": {
+   "take": "gem_design-josh_W2_1.wav",
+   "secs": 39.4,
+   "pitch_movement": 5.07,
+   "median_hz": 189,
+   "whisper": "Lenovo once 'Linuvo', ThinkPad -pat, card -> cart",
+   "gemini_listener": "human 10, exciting 9, no slips"
+  }
+ },
+ "rule": "a word counts as a slip only when both listeners (Whisper read-back and the Gemini listener) agree",
+ "agreed_slips": {
+  "dost_W1_1": "Lenovo -> Linovo",
+  "bhai_W1_1": "Legion -> Leejiyan",
+  "fenrir_W1_1": "apne -> apni"
+ }
+}
