@@ -31,13 +31,14 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          python voice/gen_gemini.py voice/gemini_jobs.json out
-          n=$(ls out 2>/dev/null | wc -l)
+          # gemout, not out: the repository keeps an out/ folder of older takes
+          python voice/gen_gemini.py voice/gemini_jobs.json gemout
+          n=$(ls gemout/*.wav 2>/dev/null | wc -l)
           echo "made=$([ "$n" -gt 0 ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
       - name: Keep the audio (branch voice-out-<run>)
         if: steps.gen.outputs.made == 'yes'
         run: |
-          git init -q keep && cp -r out keep/ && cp voice/gemini_jobs.json keep/out/ && cd keep
+          git init -q keep && cp -r gemout keep/ && cp voice/gemini_jobs.json keep/gemout/ && cd keep
           git config user.name "coffer-voice-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add . && git commit -qm "Gemini voices for run ${{ github.run_id }}"
@@ -55,9 +56,9 @@ jobs:
       - name: Read back (Hindi)
         run: |
           git fetch -q origin voice-out-${{ github.run_id }}
-          mkdir -p clips && GIT_INDEX_FILE=/tmp/rb-index git --work-tree=clips checkout FETCH_HEAD -- out
+          mkdir -p clips && GIT_INDEX_FILE=/tmp/rb-index git --work-tree=clips checkout FETCH_HEAD -- gemout
           pip install -q faster-whisper==1.1.1 requests
-          python voice/readback.py clips/out "gem_" rb.json hi
+          python voice/readback.py clips/gemout "^(gem|design)_" rb.json hi
           git init -q keep && cp rb.json keep/rb_gem.json && cd keep
           git config user.name "coffer-voice-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
