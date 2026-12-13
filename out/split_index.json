@@ -1,0 +1,71 @@
+{
+ "design-dost_W3_1": [
+  {
+   "file": "gemsp_design-dost_W3_1_p01.wav",
+   "start": 0.0,
+   "end": 5.82
+  },
+  {
+   "file": "gemsp_design-dost_W3_1_p02.wav",
+   "start": 5.82,
+   "end": 13.59
+  },
+  {
+   "file": "gemsp_design-dost_W3_1_p03.wav",
+   "start": 13.59,
+   "end": 20.03
+  },
+  {
+   "file": "gemsp_design-dost_W3_1_p04.wav",
+   "start": 20.03,
+   "end": 25.39
+  },
+  {
+   "file": "gemsp_design-dost_W3_1_p05.wav",
+   "start": 25.39,
+   "end": 30.75
+  },
+  {
+   "file": "gemsp_design-dost_W3_1_p06.wav",
+   "start": 30.75,
+   "end": 38.65
+  },
+  {
+   "file": "gemsp_design-dost_W3_1_p07.wav",
+   "start": 38.65,
+   "end": 44.33
+  }
+ ],
+ "design-dost_W3_2": [
+  {
+   "file": "gemsp_design-dost_W3_2_p01.wav",
+   "start": 0.0,
+   "end": 5.72
+  },
+  {
+   "file": "gemsp_design-dost_W3_2_p02.wav",
+   "start": 5.72,
+   "end": 13.34
+  },
+  {
+   "file": "gemsp_design-dost_W3_2_p03.wav",
+   "start": 13.34,
+   "end": 18.9
+  },
+  {
+   "file": "gemsp_design-dost_W3_2_p04.wav",
+   "start": 18.9,
+   "end": 24.41
+  },
+  {
+   "file": "gemsp_design-dost_W3_2_p05.wav",
+   "start": 24.41,
+   "end": 33.62
+  },
+  {
+   "file": "gemsp_design-dost_W3_2_p06.wav",
+   "start": 33.62,
+   "end": 42.29
+  }
+ ]
+}
