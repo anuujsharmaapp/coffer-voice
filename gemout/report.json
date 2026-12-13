@@ -1,0 +1,65 @@
+{
+ "used_requests": 7,
+ "budget": 9,
+ "report": [
+  {
+   "what": "list voices",
+   "status": 200,
+   "secs": 0.2,
+   "error": ""
+  },
+  {
+   "what": "design dost",
+   "status": 200,
+   "secs": 18.4,
+   "voice_id": "voice_icytaespwwbc",
+   "error": ""
+  },
+  {
+   "what": "design bhai",
+   "status": 200,
+   "secs": 17.9,
+   "voice_id": "voice_1k8yymi9uzcp",
+   "error": ""
+  },
+  {
+   "what": "design josh",
+   "status": 200,
+   "secs": 20.9,
+   "voice_id": "voice_vj0gx3pqq1tb",
+   "error": ""
+  },
+  {
+   "what": "speak W1 design:dost #1",
+   "status": 200,
+   "secs": 12.6,
+   "file": "gem_design-dost_W1_1.wav",
+   "bytes": 2198960,
+   "error": ""
+  },
+  {
+   "what": "speak W1 design:bhai #1",
+   "status": 200,
+   "secs": 12.0,
+   "file": "gem_design-bhai_W1_1.wav",
+   "bytes": 2100560,
+   "error": ""
+  },
+  {
+   "what": "speak W1 design:josh #1",
+   "status": 200,
+   "secs": 10.7,
+   "file": "gem_design-josh_W1_1.wav",
+   "bytes": 1744400,
+   "error": ""
+  },
+  {
+   "what": "speak W1 prebuilt:Fenrir #1",
+   "status": 200,
+   "secs": 11.7,
+   "file": "gem_prebuilt-fenrir_W1_1.wav",
+   "bytes": 1983440,
+   "error": ""
+  }
+ ]
+}

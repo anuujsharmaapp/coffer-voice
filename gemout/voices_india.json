@@ -1,0 +1,31 @@
+{
+ "count_all": 200,
+ "india": [
+  {
+   "id": "bn-in-assistant-1",
+   "type": "prebuilt",
+   "display_name": "Digital Assistant 1",
+   "language_code": "bn-IN",
+   "region_code": "IN",
+   "accent": "Bengali",
+   "persona": "Companion & Peer / Digital Assistant (Parent)",
+   "context": "Conversational / Edu",
+   "gender": "female",
+   "pitch": "medium",
+   "description": "45-year-old Parent from West Bengal, India. Speaks Bengali. Currently on the phone. Voice is conversational and casual."
+  },
+  {
+   "id": "bn-in-podcaster-1",
+   "type": "prebuilt",
+   "display_name": "Podcaster 1",
+   "language_code": "bn-IN",
+   "region_code": "IN",
+   "accent": "Bengali",
+   "persona": "News & Podcast Host / Podcaster (Journalist)",
+   "context": "Content & Media",
+   "gender": "male",
+   "pitch": "low",
+   "description": "Adult Journalist from West Bengal, India. Speaks Bengali. Currently sitting next to you on the bus. Voice is conversational and natural."
+  }
+ ]
+}
