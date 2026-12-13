@@ -1,0 +1,65 @@
+name: voice-gemini
+# Gemini 3.8 Flash TTS for COFFER reels (Test 43, 13 Dec 2026): voices DESIGNED for COFFER from words + prebuilt voices,
+# the whole reel read in one go, then the Hindi read-back. Needs the repository secret GEMINI_API_KEY (Anuj; never in
+# chat, never printed - GitHub masks it). Without it the job says so and stops (exit 0, no mail).
+# Free tier: 10 requests a day, 3 a minute (voice/gemini_jobs.json gap_s / max_requests keep under it).
+on:
+  push:
+    branches: [main]
+    paths: ['voice/gemini_jobs.json', 'voice/gen_gemini.py', '.github/workflows/voice-gemini.yml']
+  workflow_dispatch:
+concurrency:
+  group: voice-gemini
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  speak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      made: ${{ steps.gen.outputs.made }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Speak
+        id: gen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python voice/gen_gemini.py voice/gemini_jobs.json out
+          n=$(ls out 2>/dev/null | wc -l)
+          echo "made=$([ "$n" -gt 0 ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
+      - name: Keep the audio (branch voice-out-<run>)
+        if: steps.gen.outputs.made == 'yes'
+        run: |
+          git init -q keep && cp -r out keep/ && cp voice/gemini_jobs.json keep/out/ && cd keep
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "Gemini voices for run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/voice-out-${{ github.run_id }}
+  readback:
+    needs: speak
+    if: needs.speak.outputs.made == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Read back (Hindi)
+        run: |
+          git fetch -q origin voice-out-${{ github.run_id }}
+          mkdir -p clips && GIT_INDEX_FILE=/tmp/rb-index git --work-tree=clips checkout FETCH_HEAD -- out
+          pip install -q faster-whisper==1.1.1 requests
+          python voice/readback.py clips/out "gem_" rb.json hi
+          git init -q keep && cp rb.json keep/rb_gem.json && cd keep
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "Hindi read-back for Gemini run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/readback-${{ github.run_id }}_gem
