@@ -35,7 +35,7 @@ STRICT = [
     ('online', r'उनलाइन|ओनलाइन', 'SOFT', 'online vowel off'),
     ('Legion', r'लीजिन|लिजन|लीज़िन', 'SOFT', 'Legion said "leejin"'),
     ('checkout', r'चेकाउट', 'SOFT', 'checkout run together'),
-    ('laptop', r'लैपटाप', 'SOFT', 'laptop vowel off'),
+    ('laptop', r'लैप्?टाप', 'SOFT', 'laptop vowel off'),
 ]
 
 

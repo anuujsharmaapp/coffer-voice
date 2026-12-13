@@ -31,10 +31,21 @@ def env_db(y, sr, hop_s=0.01):
 
 
 def trim(y, sr, head=0.03, tail=0.07):
+    """cut the silence around the speech; a short blip (< 80 ms) cut off from the speech by >= 50 ms of quiet at either
+    edge is the codec's end click, not speech - it goes too"""
     e, hop = env_db(y, sr)
     on = np.where(e > np.percentile(e, 95) - 38)[0]
     if not len(on):
         return y
+    runs = np.split(on, np.where(np.diff(on) > 5)[0] + 1)        # gaps over 50 ms split the voiced frames into runs
+    n = len(e)
+    # a blip under 80 ms anywhere at the edge, or under 130 ms that runs into the very end/start of the file (the codec's
+    # end click is cut off by the file edge), is dropped
+    while len(runs) > 1 and (len(runs[-1]) < 8 or (len(runs[-1]) < 13 and runs[-1][-1] >= n - 3)):
+        runs = runs[:-1]
+    while len(runs) > 1 and (len(runs[0]) < 8 or (len(runs[0]) < 13 and runs[0][0] <= 2)):
+        runs = runs[1:]
+    on = np.concatenate(runs)
     a = max(0, on[0] * hop - int(head * sr)); b = min(len(y), (on[-1] + 1) * hop + int(tail * sr))
     out = y[a:b].copy(); f = int(0.006 * sr)
     out[:f] *= np.linspace(0, 1, f); out[-f:] *= np.linspace(1, 0, f)
