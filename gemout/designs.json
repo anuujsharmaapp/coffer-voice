@@ -1,0 +1,34 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "ids": {
+  "dost": "voice_icytaespwwbc",
+  "bhai": "voice_1k8yymi9uzcp",
+  "josh": "voice_vj0gx3pqq1tb"
+ },
+ "designs": [
+  {
+   "name": "dost",
+   "display_name": "COFFER Dost",
+   "gender": "male",
+   "language_code": "hi-IN",
+   "input": "A warm, confident North Indian man in his late 20s from Delhi, with a bright mid-low voice, a natural Delhi accent and easy, fluent Hinglish, like a friendly finance creator talking straight to camera.",
+   "voice_id": "voice_icytaespwwbc"
+  },
+  {
+   "name": "bhai",
+   "display_name": "COFFER Bhai",
+   "gender": "male",
+   "language_code": "hi-IN",
+   "input": "A charismatic North Indian man in his early 30s from Delhi NCR, with a rich, slightly deep voice, crisp diction and natural Hinglish, sounding like a trusted big brother who really knows money.",
+   "voice_id": "voice_1k8yymi9uzcp"
+  },
+  {
+   "name": "josh",
+   "display_name": "COFFER Josh",
+   "gender": "male",
+   "language_code": "hi-IN",
+   "input": "An energetic, upbeat North Indian man in his mid 20s from Delhi, with a lively, expressive voice and fast, natural Hinglish, like a popular Instagram creator who gets genuinely excited about a smart deal.",
+   "voice_id": "voice_vj0gx3pqq1tb"
+  }
+ ]
+}
