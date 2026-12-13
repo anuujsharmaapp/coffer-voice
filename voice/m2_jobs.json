@@ -1,5 +1,5 @@
 {
- "note": "Test 42 (13 Dec 2026 ~11:40 AM IST): Anuj 11:30 AM on 'New voice - Shaunak': 'Tune it more / It is still sounding robotic / Make it more human / Make it more emotional / Exciting / Convincing / Friendly / Influencing / And ensure the pronounciations are perfectly fine'. Changes vs Test 41: (1) the script talks like a friend (same facts, Axis Bank's own terms PDF): 'अरे', 'बोल रहा', 'सबसे मज़े की बात', no '...' stalls; (2) WHOLE breath groups in one go (7 chunks, 2-9 s) instead of 13 separate lines, so the tune carries across sentences like real talk (the release itself speaks pieces of up to 20 s); (3) the release's own inline STYLE cues (maya3/guards.py STYLE_TAGS: [excited] [happy] [cheerful] [serious]) on the T styles - style colour only, no sound effects; (4) livelier cb0 temperature 1.05 vs the engine default 0.9; (5) build: no per-line loudness levelling, short natural gaps, whole-track loudness + light compression, Shubh's pace. Alternates: Satvik (release: 'warm, friendly'), Nakul ('bright, youthful').",
+ "note": "Test 42 (13 Dec 2026 ~11:40 AM IST): Anuj 11:30 AM on 'New voice - Shaunak': 'Tune it more / It is still sounding robotic / Make it more human / Make it more emotional / Exciting / Convincing / Friendly / Influencing / And ensure the pronounciations are perfectly fine'. Changes vs Test 41: (1) the script talks like a friend (same facts, Axis Bank's own terms PDF): 'अरे', 'बोल रहा', 'सबसे मज़े की बात', no '...' stalls; (2) WHOLE breath groups in one go (7 chunks, 2-9 s) instead of 13 separate lines, so the tune carries across sentences like real talk (the release itself speaks pieces of up to 20 s); (3) the release's own inline STYLE cues (maya3/guards.py STYLE_TAGS: [excited] [happy] [cheerful] [serious]) on the T styles - style colour only, no sound effects; (4) livelier cb0 temperature 1.05 vs the engine default 0.9; (5) build: no per-line loudness levelling, short natural gaps, whole-track loudness + light compression, Shubh's pace. Alternates: Satvik (release: 'warm, friendly'), Nakul ('bright, youthful'). | Test 42b (~12:25 PM): run 49075105875 showed the all-Devanagari read (dev) says the English words the Indian way (लेनोवो, लैपटॉप, लीजन, चेक आउट) where the mix read slipped (लिनोवो, लाप्टॉप, लीजिन); the style cues made every take ~20% slower with 0.5-0.9 s stalls and no livelier pitch; Satvik/Nakul were livelier but mangled Lenovo/online. So: more Shaunak dev takes (8 more per chunk, cb0 temp 1.0 and 1.1) to pick the liveliest word-perfect take per chunk.",
  "seeds": [
   20261311
  ],
@@ -77,115 +77,59 @@
  "matrix": [
   {
    "voice": "Shaunak",
-   "style": "mix",
-   "temp": "0.9",
+   "style": "dev",
+   "temp": "1.0",
    "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261311"
-  },
-  {
-   "voice": "Shaunak",
-   "style": "mix",
-   "temp": "0.9",
-   "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261312"
-  },
-  {
-   "voice": "Shaunak",
-   "style": "mix",
-   "temp": "1.05",
-   "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261311"
-  },
-  {
-   "voice": "Shaunak",
-   "style": "mix",
-   "temp": "1.05",
-   "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261312"
-  },
-  {
-   "voice": "Shaunak",
-   "style": "mixT",
-   "temp": "0.9",
-   "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261311"
-  },
-  {
-   "voice": "Shaunak",
-   "style": "mixT",
-   "temp": "0.9",
-   "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261312"
-  },
-  {
-   "voice": "Shaunak",
-   "style": "mixT",
-   "temp": "1.05",
-   "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261311"
-  },
-  {
-   "voice": "Shaunak",
-   "style": "mixT",
-   "temp": "1.05",
-   "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261312"
+   "seeds": "20261313"
   },
   {
    "voice": "Shaunak",
    "style": "dev",
    "temp": "1.0",
    "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261311"
+   "seeds": "20261314"
   },
   {
    "voice": "Shaunak",
    "style": "dev",
    "temp": "1.0",
    "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261312"
+   "seeds": "20261315"
   },
   {
    "voice": "Shaunak",
-   "style": "devT",
+   "style": "dev",
    "temp": "1.0",
    "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261311"
+   "seeds": "20261316"
   },
   {
    "voice": "Shaunak",
-   "style": "devT",
-   "temp": "1.0",
+   "style": "dev",
+   "temp": "1.1",
    "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261312"
+   "seeds": "20261313"
   },
   {
-   "voice": "Satvik",
-   "style": "mix",
-   "temp": "1.0",
+   "voice": "Shaunak",
+   "style": "dev",
+   "temp": "1.1",
    "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261311"
+   "seeds": "20261314"
   },
   {
-   "voice": "Satvik",
-   "style": "mixT",
-   "temp": "1.0",
+   "voice": "Shaunak",
+   "style": "dev",
+   "temp": "1.1",
    "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261311"
+   "seeds": "20261315"
   },
   {
-   "voice": "Nakul",
-   "style": "mix",
-   "temp": "1.0",
+   "voice": "Shaunak",
+   "style": "dev",
+   "temp": "1.1",
    "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261311"
-  },
-  {
-   "voice": "Nakul",
-   "style": "mixT",
-   "temp": "1.0",
-   "lines": "C1,C2,C3,C4,C5,C6,C7",
-   "seeds": "20261311"
+   "seeds": "20261316"
   }
  ]
 }
