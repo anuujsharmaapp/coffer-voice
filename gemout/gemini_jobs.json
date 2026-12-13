@@ -1,0 +1,44 @@
+{
+ "note": "Test 43 (13 Dec 2026 ~3:20 PM IST): Anuj 2:53 PM 'No it's still not fine. Do a deep research on all the sounds in sarvam and every other way you can. Do it and then put all of that into our voices. Make sure it becomes completley human and make it perfect for our reels. It has to be influencing exciting and convincing'. Gemini 3.8 Flash TTS (#1 in blind tests) with three voices DESIGNED for COFFER from words (nobody's voice copied) + one prebuilt voice, the whole Lenovo x Axis read in one go (Test 42's friend-style words, same facts). Free tier: 10 requests a day, 3 a minute -> 22 s between requests, at most 9 used. | Run 2 (~3:45 PM): run 49094633371 made all 3 designs (Dost voice_icytaespwwbc, Bhai voice_1k8yymi9uzcp, Josh voice_vj0gx3pqq1tb) + 4 whole reads; the piece-by-piece read-back (run 49095353876) found Dost cleanest (Axis right, every line there; 'Lenovo' once heard 'Linovo', 'cart' heard 'card'), Josh liveliest but blurred at 36 s (coffer dot gold, 'dhyaan', mahine), Bhai said 'Access Bank', Fenrir 'ThinkPad' -> 'pat'. Run 2: laptop / Lenovo / cart in Devanagari (the Indian way), two Dost takes and one Josh take told not to rush; designs reused (no new requests). | Run 3 (~4:00 PM): round-2 piece read-backs: Dost W2_2 (40.4 s, liveliest: pitch movement 5.21) heard 'ThinkPad' as -pat and 'credit card' as 'kret kart'; Josh W2_2 clearer than W1 but Lenovo -> 'Linuvo', ThinkPad -> -pat; Dost W1_1 cleanest overall. Run 3: card / debit card / credit card / ThinkPad also in Devanagari (a clear Indian 'd'), Dost x2. If the free day's 10 are used up the run stops at the first 429 (costs nothing).",
+ "model": "gemini-3.8-flash-tts",
+ "list_voices": false,
+ "gap_s": 22,
+ "max_requests": 2,
+ "designs": [
+  {
+   "name": "dost",
+   "display_name": "COFFER Dost",
+   "gender": "male",
+   "language_code": "hi-IN",
+   "input": "A warm, confident North Indian man in his late 20s from Delhi, with a bright mid-low voice, a natural Delhi accent and easy, fluent Hinglish, like a friendly finance creator talking straight to camera.",
+   "voice_id": "voice_icytaespwwbc"
+  },
+  {
+   "name": "bhai",
+   "display_name": "COFFER Bhai",
+   "gender": "male",
+   "language_code": "hi-IN",
+   "input": "A charismatic North Indian man in his early 30s from Delhi NCR, with a rich, slightly deep voice, crisp diction and natural Hinglish, sounding like a trusted big brother who really knows money.",
+   "voice_id": "voice_1k8yymi9uzcp"
+  },
+  {
+   "name": "josh",
+   "display_name": "COFFER Josh",
+   "gender": "male",
+   "language_code": "hi-IN",
+   "input": "An energetic, upbeat North Indian man in his mid 20s from Delhi, with a lively, expressive voice and fast, natural Hinglish, like a popular Instagram creator who gets genuinely excited about a smart deal.",
+   "voice_id": "voice_vj0gx3pqq1tb"
+  }
+ ],
+ "takes": [
+  {
+   "id": "W3",
+   "text": "अरे, लैपटॉप लेने जा रहे हो? रुको! Axis Bank का कार्ड है? तो पूरे five thousand rupees बच सकते हैं! और ये मैं नहीं बोल रहा, Axis Bank ने ख़ुद अपने terms में लिखा है। लेनोवो के अपने online store पे, five thousand extra off! और सबसे मज़े की बात? डेबिट कार्ड पे भी चलेगा! करना क्या है? Offer page के link से लेनोवो की site खोलो, लैपटॉप कार्ट में डालो, checkout पे code लगाओ, और बस, हो गया! पर दो चीज़ें ध्यान रखना। Legion, Yoga और थिंकपैड पे शायद ना मिले। और UPI पे क्रेडिट कार्ड से पे किया, तो नहीं चलेगा! Offer सिर्फ़ thirty first December तक है, तो बाद में मत कहना, किसी ने बताया नहीं! ऐसे सारे offers, bank के exact words में, coffer dot gold पे। और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है, अगले महीने लैपटॉप ले लूँगा!",
+   "voices": [
+    "design:dost"
+   ],
+   "n": 2,
+   "style": "An exciting Instagram Reel voiceover, told like a friend who just found a great deal: fast, punchy and energetic, natural Delhi-style Hinglish, confident and convincing. Open with curiosity and urgency, lean in and slow down a little on the two warnings, warm and smiling on the sign-off. Crisp on numbers and brand names. No long pauses. Every word crisp and clear, especially Axis Bank, Lenovo, ThinkPad and 'coffer dot gold'."
+  }
+ ]
+}

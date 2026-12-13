@@ -1,0 +1,22 @@
+{
+ "used_requests": 2,
+ "budget": 2,
+ "report": [
+  {
+   "what": "speak W3 design:dost #1",
+   "status": 200,
+   "secs": 12.9,
+   "file": "gem_design-dost_W3_1.wav",
+   "bytes": 2135600,
+   "error": ""
+  },
+  {
+   "what": "speak W3 design:dost #2",
+   "status": 200,
+   "secs": 12.2,
+   "file": "gem_design-dost_W3_2.wav",
+   "bytes": 2037680,
+   "error": ""
+  }
+ ]
+}
