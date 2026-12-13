@@ -1,0 +1,48 @@
+name: listen-gemini
+# A second listener (Test 43, 13 Dec 2026): Gemini hears takes from a branch and lists words that sound wrong against the
+# script (voice/listen_gemini.py). Started by hand: branch, folder in it, file regex, script file in this repo.
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: branch holding the takes
+        required: true
+      folder:
+        description: folder in that branch
+        required: false
+        default: 'gemout'
+      pattern:
+        description: file name regex
+        required: false
+        default: '^gem_'
+      script:
+        description: intended script (file in this repo)
+        required: false
+        default: 'voice/t43/script_w3.txt'
+permissions:
+  contents: write
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Listen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BR: ${{ inputs.branch }}
+          FD: ${{ inputs.folder }}
+          PAT: ${{ inputs.pattern }}
+          SC: ${{ inputs.script }}
+        run: |
+          git fetch -q origin "$BR"
+          mkdir -p clips && GIT_INDEX_FILE=/tmp/ls-index git --work-tree=clips checkout FETCH_HEAD -- "$FD"
+          python voice/listen_gemini.py "clips/$FD" "$PAT" "$SC" listen.json
+          git init -q keep && cp listen.json keep/ && cd keep
+          git config user.name "coffer-voice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add listen.json && git commit -qm "Gemini listening check of $BR"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/listen-${{ github.run_id }}
