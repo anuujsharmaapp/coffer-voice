@@ -24,6 +24,32 @@ os.makedirs(OUT, exist_ok=True)
 JOBS = json.load(open('/home/claude/coffer-voice/voice/m2_jobs.json'))
 LINES = {l['id']: l for l in JOBS['lines']}
 IGN = re.compile(r'^(pay|december->डिसंबर|laptop->लैपटोप|laptop->लैप्टोप)$')   # spelling only, same sound
+# Anuj: "ensure the pronounciations are perfectly fine" - the read-back writes what it heard, so a wrong vowel shows up in its
+# spelling. HARD = the word came out wrong (never used); SOFT = a little off (used only when nothing better exists).
+STRICT = [
+    ('laptop', r'ला(?:प|प्)टॉ?प|लाप', 'HARD', 'laptop said "laaptop"'),
+    ('Lenovo', r'लिनो|लेनो(?!वो)|नोगो|लेनवो', 'HARD', 'Lenovo said wrong'),
+    ('ThinkPad', r'पैट', 'HARD', 'ThinkPad said "-pat"'),
+    ('credit card', r'क्रेडिट\s*कार्ट', 'HARD', 'credit card said "cart"'),
+    ('thirty first', r'^(?!.*(?:31st|first|फ़र्स्ट|फर्स्ट))', 'HARD', 'thirty first not clearly heard'),
+    ('online', r'उनलाइन|ओनलाइन', 'SOFT', 'online vowel off'),
+    ('Legion', r'लीजिन|लिजन|लीज़िन', 'SOFT', 'Legion said "leejin"'),
+    ('checkout', r'चेकाउट', 'SOFT', 'checkout run together'),
+    ('laptop', r'लैपटाप', 'SOFT', 'laptop vowel off'),
+]
+
+
+def strict(expected, heard):
+    hard, soft = [], []
+    for key, bad, kind, label in STRICT:
+        if key in expected and re.search(bad, heard):
+            (hard if kind == 'HARD' else soft).append(label)
+    # "पे" (as people talk) said as bookish "पर"
+    if heard.count('पर ') > expected.count('पर '):
+        soft.append('पे said as पर')
+    return hard, soft
+
+
 CUE_WORDS = re.compile(r'(excited|exciting|cheerful|serious|happy|एक्साइटेड|एक्साइटिड|चीयरफुल|चियरफुल|सीरियस|हैप्पी|हेप्पी)', re.I)
 
 
@@ -129,6 +155,8 @@ for p in sorted(glob.glob(os.path.join(CLIPS, 'm2_*_C?_s*.wav'))):
     sl = [s for s in sl if not IGN.match(s)]
     if not tail_ok(expected, heard):
         sl.append('extra words at the end')
+    hard, soft = strict(expected, heard)
+    sl += hard
     if CUE_WORDS.search(heard) and not CUE_WORDS.search(expected):
         sl.append('said the style cue out loud')
     if len(norm_words(heard)) > len(norm_words(expected)) + 3:
@@ -140,7 +168,7 @@ for p in sorted(glob.glob(os.path.join(CLIPS, 'm2_*_C?_s*.wav'))):
         sl.append('never stopped (cap)')
     ln, stalls, longest = speech_and_stalls(p)
     rate = syllables(expected) / max(ln, 0.3)
-    row = dict(file=f, voice=voice, style=style, temp=temp or '', seed=seed, slips=sl, heard=heard, share=share, len=ln,
+    row = dict(file=f, voice=voice, style=style, temp=temp or '', seed=seed, slips=sl, soft=soft, heard=heard, share=share, len=ln,
                rate=rate, stalls=stalls, longest=longest, **measure(p))
     groups.setdefault(voice, {}).setdefault(cid, []).append(row)
     fam.setdefault(f'{voice}-{style}-t{temp}', []).append(row)
@@ -166,14 +194,16 @@ for voice in sorted(groups):
                 r['z_' + k] = (r[k] - a.mean()) / sd
         for r in R:
             r['score'] = (r['z_rng'] + 1.2 * r['z_mv'] + 0.5 * r['z_loud'] + 0.8 * r['z_rate'] - 0.8 * r['stalls']
-                          - 0.4 * max(0, abs(r['med'] - allmed) - 1.5))
+                          - 0.4 * max(0, abs(r['med'] - allmed) - 1.5) - 1.5 * len(r['soft']))
         clean = [r for r in R if not r['slips']]
-        best = max(clean, key=lambda r: r['score']) if clean else min(R, key=lambda r: (len(r['slips']), -r['score']))
-        pick[cid] = dict(file=best['file'], slips=best['slips'], heard=best['heard'], clean=f"{len(clean)}/{len(R)}",
+        spotless = [r for r in clean if not r['soft']]          # every word exactly right beats a livelier take with a near-miss
+        best = max(spotless or clean, key=lambda r: r['score']) if clean else min(R, key=lambda r: (len(r['slips']), -r['score']))
+        pick[cid] = dict(file=best['file'], slips=best['slips'], soft=best['soft'], heard=best['heard'], clean=f"{len(clean)}/{len(R)}",
                          rng=round(best['rng'], 1), mv=round(best['mv'], 2), rate=round(best['rate'], 2),
                          len=round(best['len'], 2), stalls=int(best['stalls']), style=best['style'], temp=best['temp'])
         rep.append(f"  {cid}: {len(clean)}/{len(R)} clean -> {best['file']} range {best['rng']:.1f} move {best['mv']:.2f} "
                    f"syl/s {best['rate']:.2f} {best['len']:.2f}s stalls {best['stalls']}"
+                   + (f" soft {best['soft']}" if best['soft'] else '')
                    + (f" SLIPS {best['slips']} | heard: {best['heard']}" if best['slips'] else ''))
     json.dump(pick, open(os.path.join(OUT, f'pick42_{voice}.json'), 'w'), ensure_ascii=False, indent=1)
     print(voice)

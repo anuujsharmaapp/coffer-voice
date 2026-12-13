@@ -1,0 +1,121 @@
+{
+ "note": "Test 42c (13 Dec ~12:35 PM IST, runs beside 42b): the livelier built-in voices Nakul ('bright, youthful') and Satvik ('warm, friendly') moved their pitch more than Shaunak (5.1-5.2 vs 4.1-4.3) but mangled English words written in Latin (Lenovo, online). Here they read the all-Devanagari script (dev), which gave Shaunak the Indian way of saying them.",
+ "seeds": [
+  20261311
+ ],
+ "sampling": {},
+ "readback_parts": [
+  "_C[12]_",
+  "_C[34]_",
+  "_C[567]_"
+ ],
+ "lines": [
+  {
+   "id": "C1",
+   "mix": "अरे, laptop लेने जा रहे हो? रुको!",
+   "dev": "अरे, लैपटॉप लेने जा रहे हो? रुको!",
+   "mixT": "[excited] अरे, laptop लेने जा रहे हो? रुको!",
+   "devT": "[excited] अरे, लैपटॉप लेने जा रहे हो? रुको!",
+   "tag": "excited",
+   "cue": "hook, sharp, curious"
+  },
+  {
+   "id": "C2",
+   "mix": "Axis Bank का card है? तो पूरे five thousand rupees बच सकते हैं! और ये मैं नहीं बोल रहा, Axis Bank ने ख़ुद अपने terms में लिखा है।",
+   "dev": "ऐक्सिस बैंक का कार्ड है? तो पूरे फ़ाइव थाउज़ेंड रुपीज़ बच सकते हैं! और ये मैं नहीं बोल रहा, ऐक्सिस बैंक ने ख़ुद अपने टर्म्स में लिखा है।",
+   "mixT": "[excited] Axis Bank का card है? तो पूरे five thousand rupees बच सकते हैं! और ये मैं नहीं बोल रहा, Axis Bank ने ख़ुद अपने terms में लिखा है।",
+   "devT": "[excited] ऐक्सिस बैंक का कार्ड है? तो पूरे फ़ाइव थाउज़ेंड रुपीज़ बच सकते हैं! और ये मैं नहीं बोल रहा, ऐक्सिस बैंक ने ख़ुद अपने टर्म्स में लिखा है।",
+   "tag": "excited",
+   "cue": "conviction, lean in on poore five thousand; firm on Axis Bank ne khud"
+  },
+  {
+   "id": "C3",
+   "mix": "Lenovo के अपने online store पे, five thousand extra off! और सबसे मज़े की बात? Debit card पे भी चलेगा!",
+   "dev": "लेनोवो के अपने ऑनलाइन स्टोर पे, फ़ाइव थाउज़ेंड एक्स्ट्रा ऑफ़! और सबसे मज़े की बात? डेबिट कार्ड पे भी चलेगा!",
+   "mixT": "[happy] Lenovo के अपने online store पे, five thousand extra off! और सबसे मज़े की बात? Debit card पे भी चलेगा!",
+   "devT": "[happy] लेनोवो के अपने ऑनलाइन स्टोर पे, फ़ाइव थाउज़ेंड एक्स्ट्रा ऑफ़! और सबसे मज़े की बात? डेबिट कार्ड पे भी चलेगा!",
+   "tag": "happy",
+   "cue": "smile, big reveal; playful on maze ki baat"
+  },
+  {
+   "id": "C4",
+   "mix": "करना क्या है? Offer page के link से Lenovo की site खोलो, laptop cart में डालो, checkout पे code लगाओ, और बस, हो गया!",
+   "dev": "करना क्या है? ऑफ़र पेज के लिंक से लेनोवो की साइट खोलो, लैपटॉप कार्ट में डालो, चेकआउट पे कोड लगाओ, और बस, हो गया!",
+   "mixT": "[cheerful] करना क्या है? Offer page के link से Lenovo की site खोलो, laptop cart में डालो, checkout पे code लगाओ, और बस, हो गया!",
+   "devT": "[cheerful] करना क्या है? ऑफ़र पेज के लिंक से लेनोवो की साइट खोलो, लैपटॉप कार्ट में डालो, चेकआउट पे कोड लगाओ, और बस, हो गया!",
+   "tag": "cheerful",
+   "cue": "fast, conversational, easy"
+  },
+  {
+   "id": "C5",
+   "mix": "पर दो चीज़ें ध्यान रखना। Legion, Yoga और ThinkPad पे शायद ना मिले। और UPI पे credit card से pay किया, तो नहीं चलेगा!",
+   "dev": "पर दो चीज़ें ध्यान रखना। लीजन, योगा और थिंकपैड पे शायद ना मिले। और यूपीआई पे क्रेडिट कार्ड से पे किया, तो नहीं चलेगा!",
+   "mixT": "[serious] पर दो चीज़ें ध्यान रखना। Legion, Yoga और ThinkPad पे शायद ना मिले। और UPI पे credit card से pay किया, तो नहीं चलेगा!",
+   "devT": "[serious] पर दो चीज़ें ध्यान रखना। लीजन, योगा और थिंकपैड पे शायद ना मिले। और यूपीआई पे क्रेडिट कार्ड से पे किया, तो नहीं चलेगा!",
+   "tag": "serious",
+   "cue": "lean in, lower, careful"
+  },
+  {
+   "id": "C6",
+   "mix": "Offer सिर्फ़ thirty first December तक है, तो बाद में मत कहना, किसी ने बताया नहीं!",
+   "dev": "ऑफ़र सिर्फ़ थर्टी फ़र्स्ट दिसंबर तक है, तो बाद में मत कहना, किसी ने बताया नहीं!",
+   "mixT": "[serious] Offer सिर्फ़ thirty first December तक है, तो बाद में मत कहना, किसी ने बताया नहीं!",
+   "devT": "[serious] ऑफ़र सिर्फ़ थर्टी फ़र्स्ट दिसंबर तक है, तो बाद में मत कहना, किसी ने बताया नहीं!",
+   "tag": "serious",
+   "cue": "urgent, firm, commanding"
+  },
+  {
+   "id": "C7",
+   "mix": "ऐसे सारे offers, bank के exact words में, coffer dot gold पे। और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+   "dev": "ऐसे सारे ऑफ़र्स, बैंक के एग्ज़ैक्ट वर्ड्स में, कॉफ़र डॉट गोल्ड पे। और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है, अगले महीने लैपटॉप ले लूँगा!",
+   "mixT": "[cheerful] ऐसे सारे offers, bank के exact words में, coffer dot gold पे। और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है, अगले महीने laptop ले लूँगा!",
+   "devT": "[cheerful] ऐसे सारे ऑफ़र्स, बैंक के एग्ज़ैक्ट वर्ड्स में, कॉफ़र डॉट गोल्ड पे। और ये उस दोस्त को ज़रूर भेजो, जो साल भर से बोल रहा है, अगले महीने लैपटॉप ले लूँगा!",
+   "tag": "cheerful",
+   "cue": "warm, confident on coffer dot gold; playful like a friend at the end"
+  }
+ ],
+ "matrix": [
+  {
+   "voice": "Nakul",
+   "style": "dev",
+   "temp": "1.0",
+   "lines": "C1,C2,C3,C4,C5,C6,C7",
+   "seeds": "20261311"
+  },
+  {
+   "voice": "Nakul",
+   "style": "dev",
+   "temp": "1.0",
+   "lines": "C1,C2,C3,C4,C5,C6,C7",
+   "seeds": "20261312"
+  },
+  {
+   "voice": "Nakul",
+   "style": "dev",
+   "temp": "1.0",
+   "lines": "C1,C2,C3,C4,C5,C6,C7",
+   "seeds": "20261313"
+  },
+  {
+   "voice": "Satvik",
+   "style": "dev",
+   "temp": "1.0",
+   "lines": "C1,C2,C3,C4,C5,C6,C7",
+   "seeds": "20261311"
+  },
+  {
+   "voice": "Satvik",
+   "style": "dev",
+   "temp": "1.0",
+   "lines": "C1,C2,C3,C4,C5,C6,C7",
+   "seeds": "20261312"
+  },
+  {
+   "voice": "Satvik",
+   "style": "dev",
+   "temp": "1.0",
+   "lines": "C1,C2,C3,C4,C5,C6,C7",
+   "seeds": "20261313"
+  }
+ ]
+}
