@@ -1,0 +1,16 @@
+{
+ "model": "gemini-3.8-flash",
+ "gem_design-dost_R19_1.wav": {
+  "heard": "SBI card की due date एक दिन से miss हो गई? अरे relax! Fifteen thousand rupees के bill पे late fee होती nine hundred and fifty rupees! पर अभी लगी नहीं है, आपके पास अभी भी three days हैं! हमने SBI card के मैंने terms पढ़े हैं। Due date के बाद आपको three days का grace period मिलता है, बस पिछले bills overdue नहीं होने चाहिए। उन three days के अंदर pay कर दो और late fee लगेगी ही नहीं! तो date miss हो गई? आज ही पूरा bill pay करो, सिर्फ minimum नहीं। फिर autopay लगा दो ताकि ये दोबारा कभी ना हो। आपके अपने card के grace days और late fee, bank के exact words में, coffer dot gold पे। और ये उस दोस्त को ज़रूर भेजो जो हमेशा एक दिन late pay करता है!",
+  "slips": [
+   {
+    "script": "अपने",
+    "heard_as": "मैंने",
+    "severity": "serious"
+   }
+  ],
+  "human": 9,
+  "exciting": 8,
+  "why": "The delivery is lively, clear, and very natural with great conversational pacing, marred only by substituting 'मैंने' for 'अपने'."
+ }
+}
