@@ -1,0 +1,39 @@
+{
+ "note": "COFFER Dost - THE reel voice (Anuj, 13 Dec 2026 3:59 PM: \"Dost iş done. An we will keep improving it\"). Gemini 3.8 Flash TTS, a voice DESIGNED for COFFER from words (nobody's voice copied), stored a year in the GEMINI_API_KEY's project. How to WRITE a script so Dost SAYS it right, learned from Test 43 and the 19 Dec SBI Card reel with two listeners (Whisper large-v3-turbo Hindi read-back + the Gemini listener; a slip counts when both agree). 'always' is applied before a script is spoken; 'avoid' are ways of writing that made Dost slip; grow both with evidence (run ids), never from guesses.",
+ "voice": {
+  "name": "dost",
+  "display_name": "COFFER Dost",
+  "voice_id": "voice_icytaespwwbc",
+  "model": "gemini-3.8-flash-tts",
+  "design": "A warm, confident North Indian man in his late 20s from Delhi, with a bright mid-low voice, a natural Delhi accent and easy, fluent Hinglish, like a friendly finance creator talking straight to camera.",
+  "style_that_worked": "An exciting Instagram Reel voiceover, told like a friend sharing a money tip that saves you: open with a warm, reassuring '<hook>' energy, then confident and convincing on the <key figures>, clear and firm on what to do, warm and smiling on the sign-off. Natural Delhi-style Hinglish, punchy but never rushed. Every word crisp, especially the numbers, '<bank / card name>' and 'coffer dot gold'. No long pauses.",
+  "how": "the WHOLE reel in ONE request (most human); 22 s between requests (free tier: 3 a minute, 10 a day, resets 1:30 PM IST); never <sigh>/<laugh> tags"
+ },
+ "always": {
+  "laptop": "लैपटॉप",
+  "Lenovo": "लेनोवो",
+  "cart": "कार्ट",
+  "card": "कार्ड",
+  "Card": "कार्ड",
+  "ThinkPad": "थिंकपैड",
+  "debit card": "डेबिट कार्ड",
+  "credit card": "क्रेडिट कार्ड",
+  "coffer.gold": "coffer dot gold"
+ },
+ "numbers": "say every figure in English words (\"fifteen thousand rupees\", \"nine hundred and fifty rupees\", \"three days\", \"thirty first December\")",
+ "avoid": [
+  {
+   "what": "a first-person 'हमने' and 'अपने' in one clause (\"हमने SBI कार्ड के अपने terms पढ़े हैं\")",
+   "why": "Dost said मैंने for अपने; both listeners agreed (19 Dec take, runs 49098787823 / 49098933622 / 49098935913)",
+   "write": "\"हमने SBI कार्ड के terms पढ़े हैं\""
+  },
+  {
+   "what": "English brand or product words in Latin letters when the Indian way is wanted (Lenovo, laptop, cart, ThinkPad)",
+   "why": "Latin spelling slipped (Lenovo -> Linovo; ThinkPad -> -pat; cart heard card); Devanagari came out right (Test 43 runs 49094633371, 49095855359, 49096450081)"
+  }
+ ],
+ "evidence": {
+  "approved_take": "Test 43 W2_2 (run 49095855359; 'COFFER voice - Dost.m4a', 40.6 s, pitch movement 5.21, Gemini listener 10/10)",
+  "first_reel": "19 Dec SBI Card 3 days (run 49098787823; one slip cut out; Content-Generator ce81c6f)"
+ }
+}
