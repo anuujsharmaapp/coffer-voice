@@ -1,0 +1,130 @@
+{
+ "design-bhai": [
+  {
+   "file": "gemsp_design-bhai_p01.wav",
+   "start": 0.0,
+   "end": 6.2
+  },
+  {
+   "file": "gemsp_design-bhai_p02.wav",
+   "start": 6.2,
+   "end": 13.42
+  },
+  {
+   "file": "gemsp_design-bhai_p03.wav",
+   "start": 13.42,
+   "end": 23.19
+  },
+  {
+   "file": "gemsp_design-bhai_p04.wav",
+   "start": 23.19,
+   "end": 31.59
+  },
+  {
+   "file": "gemsp_design-bhai_p05.wav",
+   "start": 31.59,
+   "end": 38.47
+  },
+  {
+   "file": "gemsp_design-bhai_p06.wav",
+   "start": 38.47,
+   "end": 43.6
+  }
+ ],
+ "design-dost": [
+  {
+   "file": "gemsp_design-dost_p01.wav",
+   "start": 0.0,
+   "end": 6.39
+  },
+  {
+   "file": "gemsp_design-dost_p02.wav",
+   "start": 6.39,
+   "end": 12.13
+  },
+  {
+   "file": "gemsp_design-dost_p03.wav",
+   "start": 12.13,
+   "end": 17.48
+  },
+  {
+   "file": "gemsp_design-dost_p04.wav",
+   "start": 17.48,
+   "end": 22.96
+  },
+  {
+   "file": "gemsp_design-dost_p05.wav",
+   "start": 22.96,
+   "end": 32.11
+  },
+  {
+   "file": "gemsp_design-dost_p06.wav",
+   "start": 32.11,
+   "end": 41.28
+  },
+  {
+   "file": "gemsp_design-dost_p07.wav",
+   "start": 41.28,
+   "end": 45.65
+  }
+ ],
+ "design-josh": [
+  {
+   "file": "gemsp_design-josh_p01.wav",
+   "start": 0.0,
+   "end": 9.4
+  },
+  {
+   "file": "gemsp_design-josh_p02.wav",
+   "start": 9.4,
+   "end": 15.57
+  },
+  {
+   "file": "gemsp_design-josh_p03.wav",
+   "start": 15.57,
+   "end": 24.27
+  },
+  {
+   "file": "gemsp_design-josh_p04.wav",
+   "start": 24.27,
+   "end": 32.32
+  },
+  {
+   "file": "gemsp_design-josh_p05.wav",
+   "start": 32.32,
+   "end": 36.18
+  }
+ ],
+ "prebuilt-fenrir": [
+  {
+   "file": "gemsp_prebuilt-fenrir_p01.wav",
+   "start": 0.0,
+   "end": 5.51
+  },
+  {
+   "file": "gemsp_prebuilt-fenrir_p02.wav",
+   "start": 5.51,
+   "end": 11.17
+  },
+  {
+   "file": "gemsp_prebuilt-fenrir_p03.wav",
+   "start": 11.17,
+   "end": 19.66
+  },
+  {
+   "file": "gemsp_prebuilt-fenrir_p04.wav",
+   "start": 19.66,
+   "end": 28.15
+  },
+  {
+   "file": "gemsp_prebuilt-fenrir_p05.wav",
+   "start": 28.15,
+   "end": 36.76
+  },
+  {
+   "file": "gemsp_prebuilt-fenrir_p06.wav",
+   "start": 36.76,
+   "end": 41.16
+  }
+ ]
+}
